@@ -46,7 +46,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
 .brand { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 14px; text-decoration: none; }
 .brand img { width: 136px; height: auto; object-fit: contain; }
-.brand-name { color: var(--ink); font-size: 13px; font-weight: 800; letter-spacing: .08em; white-space: nowrap; }
+.nav .brand img { width: 54px; }
+.brand-name { display: grid; gap: 2px; color: var(--ink); font-family: Arial, "Segoe UI", sans-serif; font-size: 17px; font-weight: 800; letter-spacing: .06em; line-height: 1; white-space: nowrap; }
+.brand-name-main { font-size: 18px; line-height: 1; }
+.brand-name small { color: var(--green); font-family: inherit; font-size: 9px; font-weight: 700; letter-spacing: .34em; line-height: 1.2; }
+.footer-intro .brand { gap: 12px; }
+.footer-intro .brand img { width: 54px; }
+.footer-intro .brand-name { color: var(--white); }
 .nav-links { display: flex; align-items: center; gap: clamp(16px, 2.3vw, 32px); padding: 0; margin: 0; list-style: none; }
 .nav-links a { color: #34423a; text-decoration: none; font-size: 13px; font-weight: 700; }
 .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--orange); }
@@ -292,9 +298,9 @@ a:hover .arrow { transform: translateX(4px); }
   .topbar-note { gap: 7px; }
   .topbar-note .topbar-location { display: none; }
   .topbar-links { gap: 12px; }
-  .brand img { width: clamp(100px, 30vw, 124px); }
+  .nav .brand img, .footer-intro .brand img { width: 48px; }
   .brand { gap: 10px; }
-  .brand-name { font-size: 12px; }
+  .brand-name-main { font-size: 16px; }
   .nav-cta { min-height: 40px; padding-inline: 13px; font-size: 12px; }
   .hero { padding: 54px 0 60px; }
   .hero-grid, .page-hero-grid, .feature-grid, .contact-grid { grid-template-columns: 1fr; }
@@ -341,8 +347,8 @@ a:hover .arrow { transform: translateX(4px); }
 @media (max-width: 380px) {
   .nav { gap: 8px; }
   .brand { gap: 8px; }
-  .brand img { width: clamp(78px, 26vw, 98px); }
-  .brand-name { font-size: 11px; }
+  .nav .brand img, .footer-intro .brand img { width: 42px; }
+  .brand-name-main { font-size: 14px; }
   .nav-cta { padding-inline: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {

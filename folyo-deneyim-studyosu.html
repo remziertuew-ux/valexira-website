@@ -12,6 +12,7 @@
 
 
   <meta name="theme-color" content="#10172b">
+  <link rel="icon" type="image/png" href="/images/footerlogo.png">
 
   <title>Folyo Deneyim Stüdyosu | Valexira Dijital</title>
 
@@ -87,17 +88,20 @@ a { color: inherit; }
 }
 
 .brand-mark span { color: #fff; }
+.brand-mark-image { display: block; width: 54px; height: auto; object-fit: contain; }
 
 .brand-name {
   display: grid;
   gap: 2px;
-  font: 800 13px/1.1 "Manrope", sans-serif;
+  font: 800 17px/1 Arial, "Segoe UI", sans-serif;
   letter-spacing: 1.2px;
 }
 
+.brand-name-main { font-size: 18px; line-height: 1; }
+
 .brand-name small {
   color: #98a3bd;
-  font: 600 9px/1 "DM Sans", sans-serif;
+  font: 700 9px/1.2 Arial, "Segoe UI", sans-serif;
   letter-spacing: 2.4px;
 }
 
@@ -756,7 +760,7 @@ h1, h2, h3, p { overflow-wrap: break-word; }
 @media (max-width: 600px) {
   .topbar { min-height: 66px; padding-inline: 17px; gap: 10px; }
   .brand-mark { width: 35px; height: 35px; }
-  .brand-name { font-size: 11px; }
+  .brand-name-main { font-size: 15px; }
   .top-nav { display: none; }
   .top-contact { min-height: 38px; padding-inline: 10px; font-size: 11px; }
   .page-wrap { width: calc(100% - 28px); }
@@ -866,7 +870,10 @@ body {
 }
 
 .v-footer-col { min-width: 0; }
-.v-footer-logo { width: 150px; height: auto; display: block; }
+.v-footer-brand { display: flex; align-items: center; gap: 12px; color: #fff; font-family: Arial, "Segoe UI", sans-serif; }
+.v-footer-logo { width: 54px; height: auto; display: block; object-fit: contain; }
+.v-footer-wordmark { display: grid; gap: 2px; font-size: 17px; font-weight: 800; letter-spacing: 1px; line-height: 1; }
+.v-footer-wordmark small { color: #6fb493; font-size: 9px; letter-spacing: 3px; line-height: 1.2; }
 .v-footer-desc { max-width: 300px; margin: 18px 0 0; color: #aab5cb; font-size: 13px; line-height: 1.7; }
 .v-footer-head { margin: 4px 0 15px; font: 700 12px/1.3 "Manrope", sans-serif; letter-spacing: 1px; text-transform: uppercase; }
 .v-footer-head.pink { color: #f078b5; }
@@ -949,8 +956,8 @@ body {
 <body>
   <header class="topbar">
     <a class="brand" href="https://valexira.com/" aria-label="Valexira Dijital ana sayfa">
-      <span class="brand-mark" aria-hidden="true">V<span>X</span></span>
-      <span class="brand-name">VALEXIRA <small>DİJİTAL</small></span>
+      <img class="brand-mark-image" src="/images/footerlogo.png" width="54" height="39" alt="">
+      <span class="brand-name"><span class="brand-name-main">VALEXIRA</span><small>DİJİTAL</small></span>
     </a>
     <nav class="top-nav" aria-label="Sayfa içi gezinme">
       <a href="#studio">Folyo stüdyosu</a>
@@ -1142,7 +1149,7 @@ body {
     <div class="v-footer-flex">
 
         <div class="v-footer-col v-footer-col--wide">
-            <img src="/images/team-9.png" alt="Valexira Dijital Logo" class="v-footer-logo" loading="lazy" width="180">
+            <div class="v-footer-brand"><img src="/images/footerlogo.png" alt="" class="v-footer-logo" loading="lazy" width="54" height="39"><span class="v-footer-wordmark"><strong>VALEXIRA</strong><small>DİJİTAL</small></span></div>
             <p class="v-footer-desc">
                 Profesyonel <strong>grafik tasarım</strong>, yüksek kaliteli <strong>dijital baskı</strong> ve kurumsal <strong>matbaa</strong> çözümleriyle markanızı geleceğe taşıyoruz.
             </p>
