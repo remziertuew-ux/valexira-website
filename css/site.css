@@ -215,7 +215,8 @@ a:hover .arrow { transform: translateX(4px); }
 .print-calc-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 .print-calc-fields .print-calc-wide { grid-column: 1 / -1; }
 .print-calc-panel .field label { color: #b7c1ba; font-size: 12px; }
-.print-calc-panel .field input, .print-calc-panel .field select { border-color: #49425b; background: #191428; color: white; }
+.print-calc-panel .field input, .print-calc-panel .field select { border-color: #505b70; background: #30394a; color: white; }
+.print-calc-panel .field select option { background: #30394a; color: white; }
 .print-calc-panel input:focus-visible, .print-calc-panel select:focus-visible { outline-color: var(--orange-muted); }
 .print-calc-results { align-self: center; }
 .print-calc-row { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-bottom: 1px solid rgba(255,255,255,.1); color: #cbd4ce; font-size: 14px; }
@@ -462,6 +463,8 @@ a:hover .arrow { transform: translateX(4px); }
 :root[data-theme="dark"] .service-index a { border-color: var(--line); }
 :root[data-theme="dark"] .field input,
 :root[data-theme="dark"] .field select { border-color: var(--line); background: #191d26; color: var(--ink); }
+:root[data-theme="dark"] .print-calc-panel .field input,
+:root[data-theme="dark"] .print-calc-panel .field select { border-color: #505b70; background: #30394a; color: white; }
 :root[data-theme="dark"] .notice { color: var(--ink); }
 :root[data-theme="dark"] .nav-links {
   border-color: var(--line);
