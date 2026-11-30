@@ -236,7 +236,10 @@ a:hover .arrow { transform: translateX(4px); }
 .service-index { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .service-index a { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border: 1px solid var(--line); border-radius: 7px; background: white; font-weight: 750; text-decoration: none; }
 .service-index a:hover { border-color: var(--orange); }
+.service-index--services a { border-color: #C84D35; background: #C84D35; color: var(--white); transition: background-color .18s ease, border-color .18s ease; }
+.service-index--services a:hover { border-color: #B64025; background: #B64025; }
 .subsection-eyebrow { margin-top: 32px; }
+.service-area-note { margin: 14px 0 0; padding: 14px 18px; border-radius: 7px; background: var(--green); color: var(--white); font-weight: 700; }
 .float-top {
   position: fixed; z-index: 20; bottom: 24px; left: 22px; display: grid; width: 48px; height: 48px;
   place-items: center; border: 1px solid rgba(23,33,29,.1); border-radius: 50%; background: var(--orange);
