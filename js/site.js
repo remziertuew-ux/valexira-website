@@ -40,8 +40,18 @@
 
   const backToTop = document.querySelector(".float-top");
   if (backToTop) {
+    let updateScheduled = false;
+    let isVisible = false;
     const updateBackToTop = () => {
-      backToTop.classList.toggle("is-visible", window.scrollY > 420);
+      if (updateScheduled) return;
+      updateScheduled = true;
+      window.requestAnimationFrame(() => {
+        updateScheduled = false;
+        const shouldBeVisible = window.scrollY > 420;
+        if (shouldBeVisible === isVisible) return;
+        backToTop.classList.toggle("is-visible", shouldBeVisible);
+        isVisible = shouldBeVisible;
+      });
     };
     window.addEventListener("scroll", updateBackToTop, { passive: true });
     updateBackToTop();
