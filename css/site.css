@@ -136,7 +136,7 @@ a:hover .arrow { transform: translateX(4px); }
 .feature-copy h2 { margin: 0 0 22px; font-size: clamp(34px, 4vw, 52px); letter-spacing: -.035em; line-height: 1.12; }
 .feature-copy p { color: var(--muted); }
 .feature-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0; margin: 25px 0; list-style: none; }
-.feature-list li { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 13px; font-weight: 700; }
+.feature-list li { padding: 12px 0; border-bottom: 1px solid var(--line); color: #C84D35; font-size: 13px; font-weight: 700; }
 .feature-list li::before { content: "↗"; margin-right: 8px; color: var(--orange); }
 .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .process-card { padding-top: 18px; border-top: 1px solid rgba(255,255,255,.25); }
