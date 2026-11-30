@@ -304,8 +304,9 @@ a:hover .arrow { transform: translateX(4px); }
   .hero h1 { font-size: clamp(46px, 13vw, 68px); }
   .hero-visual { min-height: 300px; }
   .hero-photo { inset: 10px 14px 10px 0; width: calc(100% - 14px); height: calc(100% - 20px); }
-  .visual-tag { padding: 14px; }
-  .visual-tag strong { font-size: 20px; }
+  .visual-tag { width: min(210px, 48%); padding: 12px; border-width: 5px; }
+  .visual-tag strong { font-size: 19px; }
+  .visual-tag span { font-size: 11px; }
   .section { padding: 62px 0; }
   section[aria-labelledby="home-faq-title"] { padding-block: 40px; }
   .section-head { display: block; }
