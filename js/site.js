@@ -28,9 +28,11 @@
     });
   }
 
-  const currentPath = window.location.pathname.split("/").pop() || "index.html";
+  const normalizePath = (pathname) => pathname.replace(/\/index\.html$/i, "").replace(/\/+$/, "") || "/";
+  const currentPath = normalizePath(window.location.pathname);
   document.querySelectorAll(".nav-links a").forEach((link) => {
-    if (link.getAttribute("href") === currentPath) link.setAttribute("aria-current", "page");
+    const linkPath = normalizePath(new URL(link.href, window.location.href).pathname);
+    if (linkPath === currentPath) link.setAttribute("aria-current", "page");
   });
 
   const year = document.querySelector("[data-year]");
