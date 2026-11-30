@@ -6,7 +6,7 @@
 
   const applyTheme = (isDark) => {
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
-    if (themeColor) themeColor.content = isDark ? "#111815" : "#f5f6ef";
+    if (themeColor) themeColor.content = isDark ? "#1a1e27" : "#f5f6ef";
   };
 
   applyTheme(isDarkTheme);
