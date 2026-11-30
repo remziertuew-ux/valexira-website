@@ -92,6 +92,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .section-tight { padding-block: 62px; }
 section[aria-labelledby="home-faq-title"] { padding-block: 46px; }
 section[aria-labelledby="home-faq-title"] .section-head { margin-bottom: 24px; }
+section[aria-labelledby="home-faq-title"] .text-accent { color: var(--orange); }
 section[aria-labelledby="home-faq-title"] .service-card { min-height: 0; }
 .section-services { background: linear-gradient(180deg, var(--orange-soft), var(--paper) 78%); }
 .section-showcase { background: var(--orange-soft); }
@@ -227,7 +228,7 @@ a:hover .arrow { transform: translateX(4px); }
 .site-footer { padding: 58px 0 25px; background: var(--deep); color: white; }
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 34px; }
 .footer-intro p { max-width: 300px; color: #b7c1ba; font-size: 13px; }
-.footer-col h2 { margin: 0 0 13px; color: var(--orange-muted); font-size: 12px; letter-spacing: .09em; text-transform: uppercase; }
+.footer-col h3 { margin: 0 0 13px; color: var(--orange-muted); font-size: 12px; letter-spacing: .09em; text-transform: uppercase; }
 .footer-col ul { display: grid; gap: 8px; padding: 0; margin: 0; list-style: none; }
 .footer-col a { color: #e0e6e1; font-size: 13px; text-decoration: none; }
 .footer-col a:hover { color: var(--orange); }
