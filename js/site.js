@@ -1,4 +1,46 @@
 (() => {
+  const themeStorageKey = "valexira-theme";
+  const savedTheme = window.localStorage.getItem(themeStorageKey);
+  const isDarkTheme = savedTheme === "dark";
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+
+  const applyTheme = (isDark) => {
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    if (themeColor) themeColor.content = isDark ? "#111815" : "#f5f6ef";
+  };
+
+  applyTheme(isDarkTheme);
+
+  const navigation = document.querySelector(".nav");
+  if (navigation) {
+    const themeButton = document.createElement("button");
+    const themeIcon = document.createElement("span");
+    themeButton.type = "button";
+    themeButton.className = "theme-toggle";
+    themeButton.setAttribute("aria-pressed", String(isDarkTheme));
+    themeIcon.setAttribute("aria-hidden", "true");
+    themeButton.append(themeIcon);
+
+    const updateThemeButton = (isDark) => {
+      themeIcon.textContent = isDark ? "☀" : "☾";
+      themeButton.setAttribute("aria-label", isDark ? "Açık temaya geç" : "Koyu temaya geç");
+      themeButton.title = isDark ? "Açık temaya geç" : "Koyu temaya geç";
+      themeButton.setAttribute("aria-pressed", String(isDark));
+    };
+
+    updateThemeButton(isDarkTheme);
+    themeButton.addEventListener("click", () => {
+      const nextIsDark = document.documentElement.dataset.theme !== "dark";
+      applyTheme(nextIsDark);
+      window.localStorage.setItem(themeStorageKey, nextIsDark ? "dark" : "light");
+      updateThemeButton(nextIsDark);
+    });
+
+    const menuButton = navigation.querySelector(".nav-toggle");
+    if (menuButton) menuButton.after(themeButton);
+    else navigation.append(themeButton);
+  }
+
   const menuButton = document.querySelector(".nav-toggle");
   const menu = document.querySelector(".nav-links");
 
