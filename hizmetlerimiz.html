@@ -1,70 +1,21 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Hizmetlerimiz | Dijital Baskı, Matbaa ve Tasarım — Valexira Dijital</title>
-    <meta name="description" content="Valexira Dijital'in İstanbul'da sunduğu dijital baskı, matbaa, promosyon, levha ve grafik tasarım hizmetlerini inceleyin.">
-    <link rel="canonical" href="https://valexira.com/hizmetlerimiz">
-    <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Hizmetlerimiz | Dijital Baskı, Matbaa ve Tasarım — Valexira Dijital">
-    <meta property="og:description" content="Dijital baskıdan matbaaya, promosyondan tasarıma Valexira Dijital hizmetlerini keşfedin.">
-    <meta property="og:image" content="https://valexira.com/images/team-9.png">
-    <meta property="og:url" content="https://valexira.com/hizmetlerimiz">
-    <meta property="og:type" content="website">
-    <link rel="icon" type="image/png" href="/images/favicon.png">
-    <link rel="apple-touch-icon" href="/images/team-9.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/css/style.css">
-    <style>
-        #services-page { padding: 125px 20px 80px; color: #fff; }
-        .services-page__intro { max-width: 900px; margin: 0 auto 48px; text-align: center; }
-        .services-page__eyebrow { color: #00f2fe; font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; }
-        .services-page__title { margin: 12px 0 16px; font: 800 clamp(2.4rem, 7vw, 5rem)/1.05 'Space Grotesk', sans-serif; letter-spacing: -2px; }
-        .services-page__lead { max-width: 760px; margin: 0 auto; color: rgba(255,255,255,.72); font-size: clamp(16px, 2vw, 19px); line-height: 1.75; }
-        .services-page__content { width: 100%; max-width: 1200px; margin: 0 auto; }
-        .services-page__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; width: 100%; max-width: 1200px; margin: 0 auto; box-sizing: border-box; }
-        .services-page__card { --accent: #00f2fe; position: relative; display: flex; flex-direction: column; min-width: 0; min-height: 370px; overflow: hidden; border: 1px solid rgba(255,255,255,.12); border-top: 2px solid var(--accent); border-radius: 22px; background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025)); color: inherit; text-decoration: none; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
-        .services-page__card:nth-child(even) { --accent: #ff4d9d; }
-        .services-page__card:hover, .services-page__card:focus-visible { transform: translateY(-5px); border-color: var(--accent); box-shadow: 0 12px 35px rgba(0,0,0,.24), 0 0 22px color-mix(in srgb, var(--accent) 18%, transparent); outline: none; }
-        .services-page__card-image { display: block; width: 100%; height: 165px; object-fit: cover; background: #17102d; }
-        .services-page__card-body { display: flex; flex: 1; flex-direction: column; padding: 21px 23px 23px; }
-        .services-page__card h2 { margin: 12px 0 10px; font: 700 clamp(22px, 3vw, 28px)/1.2 'Space Grotesk', sans-serif; }
-        .services-page__card p { margin: 0; color: rgba(255,255,255,.68); font-size: 15px; line-height: 1.7; }
-        .services-page__link { margin-top: auto; padding-top: 25px; color: var(--accent); font-weight: 700; }
-        .services-page__extras { width: 100%; max-width: 1200px; margin: 60px auto 0; padding: 32px; box-sizing: border-box; border: 1px solid rgba(0,242,254,.18); border-radius: 22px; background: rgba(0,0,0,.18); }
-        .services-page__extras > h2 { margin-bottom: 24px; font: 700 clamp(21px, 3vw, 28px) 'Space Grotesk', sans-serif; }
-        .services-page__catalog { display: block; }
-        .services-page__group { min-width: 0; padding: 24px 0 0; border-top: 1px solid rgba(255,255,255,.12); }
-        .services-page__group:first-child { padding-top: 0; border-top: 0; }
-        .services-page__group + .services-page__group { margin-top: 26px; }
-        .services-page__group h3 { margin: 0 0 14px; color: #00f2fe; font: 700 18px/1.3 'Space Grotesk', sans-serif; }
-        .services-page__tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr)); gap: 14px; }
-        .services-page__tile { min-width: 0; overflow: hidden; border: 1px solid rgba(255,255,255,.1); border-radius: 14px; background: rgba(255,255,255,.045); color: #fff; text-decoration: none; transition: transform .2s ease, border-color .2s ease, background .2s ease; }
-        .services-page__tile:hover, .services-page__tile:focus-visible { transform: translateY(-3px); border-color: rgba(0,242,254,.55); background: rgba(0,242,254,.07); outline: none; }
-        .services-page__tile-image { display: block; width: 100%; height: 140px; aspect-ratio: 16 / 10; object-fit: cover; background: #17102d; }
-        .services-page__tile-title { display: flex; min-height: 54px; align-items: center; justify-content: space-between; gap: 8px; padding: 12px; font-size: 14px; font-weight: 700; line-height: 1.4; }
-        .services-page__tile-arrow { flex: 0 0 auto; color: #00f2fe; }
-        .services-page__cta { width: 100%; max-width: 1200px; margin: 30px auto 0; padding: 30px; box-sizing: border-box; border-radius: 22px; background: linear-gradient(110deg, rgba(0,242,254,.1), rgba(255,77,157,.1)); text-align: center; }
-        .services-page__cta p { margin-bottom: 18px; color: rgba(255,255,255,.78); }
-        .services-page__cta a { display: inline-block; padding: 12px 22px; border: 1px solid #ff4d9d; border-radius: 999px; color: #fff; font-weight: 700; text-decoration: none; }
-        @media (max-width: 900px) {
-            .services-page__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-        }
-        @media (max-width: 600px) {
-            #services-page { padding: 110px 15px 55px; }
-            .services-page__grid { grid-template-columns: 1fr; }
-            .services-page__card { min-height: 0; }
-            .services-page__card-image { height: 175px; }
-            .services-page__card-body { padding: 20px; }
-            .services-page__extras { padding: 24px 18px; }
-            .services-page__group { padding-top: 20px; }
-            .services-page__group + .services-page__group { margin-top: 20px; }
-        }
-    </style>
-    <script type="application/ld+json">
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://valexira.com/hizmetlerimiz">
+<meta name="description" content="Valexira Dijital'in İstanbul'da sunduğu dijital baskı, matbaa, promosyon, levha ve grafik tasarım hizmetlerini inceleyin.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Hizmetlerimiz | Dijital Baskı, Matbaa ve Tasarım — Valexira Dijital">
+<meta property="og:description" content="Dijital baskıdan matbaaya, promosyondan tasarıma Valexira Dijital hizmetlerini keşfedin.">
+<meta property="og:image" content="https://valexira.com/images/team-9.png">
+<meta property="og:url" content="https://valexira.com/hizmetlerimiz">
+<meta property="og:type" content="website">
+
+
+
+
+<title>Hizmetlerimiz | Dijital Baskı, Matbaa ve Tasarım — Valexira Dijital</title><meta name="theme-color" content="#f5f6ef"><link rel="icon" type="image/png" href="/images/team-9.png"><link rel="stylesheet" href="/css/site.css">
+
+
+
+<script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
@@ -80,8 +31,7 @@
       ]
     }
     </script>
-
-    <script type="application/ld+json">
+<script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
@@ -125,227 +75,4 @@
       ]
     }
     </script>
-</head>
-<body>
-    <div class="v-site-main">
-        <header class="navbar">
-            <div class="container nav-container">
-                <a href="/" class="logo-area" title="Valexira Dijital Ana Sayfa">
-                    <img src="/images/team-9.png" alt="Valexira Dijital Logo" class="logo-img" width="40" height="40">
-                    <span class="logo-text">DİJİTAL</span>
-                </a>
-                <nav class="nav-menu" id="navMenu" aria-label="Ana menü">
-                    <ul class="nav-links">
-                        <li><a href="/">Anasayfa</a></li>
-                        <li><a href="/hizmetlerimiz" aria-current="page">Hizmetlerimiz</a></li>
-                        <li><a href="/portfolyo">Portfolyo</a></li>
-                        <li><a href="/hakkimizda">Hakkımızda</a></li>
-                        <li><a href="/blog">Blog</a></li>
-                        <li><a href="/iletisim">İletişim</a></li>
-                    </ul>
-                </nav>
-                <div class="header-right">
-                    <button class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMenu()" aria-label="Menüyü Aç/Kapat" aria-expanded="false" aria-controls="navMenu">
-                        <span></span><span></span><span></span>
-                    </button>
-                    <a href="/iletisim" class="btn-quote desktop-only">Teklif Al</a>
-                </div>
-            </div>
-        </header>
-
-        <main id="services-page">
-            <header class="services-page__intro">
-                <p class="services-page__eyebrow">Valexira Dijital · İstanbul Zeytinburnu</p>
-                <h1 class="services-page__title">Hizmetlerimiz</h1>
-                <p class="services-page__lead">Markanızın ihtiyacına uygun tasarım, baskı ve uygulama çözümlerini tek noktada sunuyoruz. Tüm hizmetlerimizi inceleyin, projeniz için doğru çözümü birlikte belirleyelim.</p>
-            </header>
-
-            <div class="services-page__content">
-            <section class="services-page__grid" aria-label="Valexira Dijital hizmet kategorileri">
-                <a class="services-page__card" href="/dijital-baski">
-                    <img class="services-page__card-image" src="/images/branda-baski.webp" alt="İç ve dış mekân reklamları için geniş format dijital baskı" width="640" height="400" fetchpriority="high">
-                    <div class="services-page__card-body">
-                        <h2>Dijital Baskı</h2>
-                        <p>İç ve dış mekân reklamlarınız için canlı renkli, yüksek çözünürlüklü baskı ve profesyonel uygulama.</p>
-                        <span class="services-page__link">Dijital baskıyı keşfet <span aria-hidden="true">→</span></span>
-                    </div>
-                </a>
-                <a class="services-page__card" href="/matbaa">
-                    <img class="services-page__card-image" src="/images/mat-1.jpeg" alt="Matbaa hizmetleri için kartvizit baskı örneği" width="640" height="400" loading="lazy">
-                    <div class="services-page__card-body">
-                        <h2>Matbaa</h2>
-                        <p>Kartvizit, broşür, katalog ve kurumsal evraklarınızı markanıza uygun baskı kalitesiyle hazırlıyoruz.</p>
-                        <span class="services-page__link">Matbaa hizmetlerini keşfet <span aria-hidden="true">→</span></span>
-                    </div>
-                </a>
-                <a class="services-page__card" href="/promosyon">
-                    <img class="services-page__card-image" src="/images/pro-5.jpg" alt="Kurumsal tekstil ve promosyon baskı örneği" width="640" height="400" loading="lazy">
-                    <div class="services-page__card-body">
-                        <h2>Promosyon</h2>
-                        <p>Markanızı günlük hayata taşıyan logolu promosyon ve tanıtım ürünleriyle görünürlüğünüzü artırın.</p>
-                        <span class="services-page__link">Promosyon ürünlerini keşfet <span aria-hidden="true">→</span></span>
-                    </div>
-                </a>
-                <a class="services-page__card" href="/levha">
-                    <img class="services-page__card-image" src="/images/lev-2.jpg" alt="Pleksi levha üretim örneği" width="640" height="400" loading="lazy">
-                    <div class="services-page__card-body">
-                        <h2>Levha</h2>
-                        <p>İşletme, şantiye ve çalışma alanları için bilgilendirme, uyarı ve yönlendirme levhaları.</p>
-                        <span class="services-page__link">Levha çözümlerini keşfet <span aria-hidden="true">→</span></span>
-                    </div>
-                </a>
-                <a class="services-page__card" href="/tasarim">
-                    <img class="services-page__card-image" src="/images/tasa-3.jpeg" alt="Valexira kurumsal grafik tasarım çalışması" width="640" height="400" loading="lazy">
-                    <div class="services-page__card-body">
-                        <h2>Tasarım</h2>
-                        <p>Logo, kurumsal kimlik ve baskıya hazır grafik tasarımlarla markanızın görsel dilini oluşturuyoruz.</p>
-                        <span class="services-page__link">Tasarım hizmetlerini keşfet <span aria-hidden="true">→</span></span>
-                    </div>
-                </a>
-            </section>
-
-            <section class="services-page__extras" aria-labelledby="services-extras-title">
-                <h2 id="services-extras-title">Tüm hizmetlerimiz</h2>
-                <div class="services-page__catalog">
-                    <section class="services-page__group" aria-labelledby="services-print-title">
-                        <h3 id="services-print-title">Folyo, cam ve geniş format baskı</h3>
-                        <div class="services-page__tiles">
-                            <a class="services-page__tile" href="/folyo-baski"><img class="services-page__tile-image" src="/images/folyo-baski-uygulama.jpg" alt="Folyo baskı makinesinde Taşyapı logosu basımı" width="680" height="510" loading="lazy"><span class="services-page__tile-title">Folyo Baskı ve Uygulama <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/folyo-baski"><img class="services-page__tile-image" src="/images/folyo-kesim-vitrin.png" alt="Mağaza vitrininde folyo kesim uygulama örneği" width="596" height="510" loading="lazy"><span class="services-page__tile-title">Kesim Folyo <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/folyo-baski"><img class="services-page__tile-image" src="/images/baskı-4.jpg" alt="Camda kumlama ve buzlu folyo uygulaması" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Kumlama / Buzlu Cam Folyosu <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/one-way-vision"><img class="services-page__tile-image" src="/images/one-way-vision.webp" alt="One Way Vision delikli cam folyo uygulaması" width="640" height="400" loading="lazy"><span class="services-page__tile-title">One Way Vision (Delikli Folyo) <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/folyo-baski"><img class="services-page__tile-image" src="/images/Ekran Görüntüsü (2948).png" alt="Mavi zemin üzerine çiçek desenli duvar kağıdı" width="600" height="504" loading="lazy"><span class="services-page__tile-title">Duvar Kağıdı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/folyo-baski"><img class="services-page__tile-image" src="/images/baskı-5.png" alt="Vitrin ve cam folyo uygulaması" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Vitrin, Cam ve Araç Uygulaması <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/branda-baski"><img class="services-page__tile-image" src="/images/branda-baski.webp" alt="Dış mekân için branda baskı" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Branda Baskı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/afis-baski"><img class="services-page__tile-image" src="/images/afis-baski.webp" alt="Afiş ve poster baskı örneği" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Afiş ve Poster Baskı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/dijital-baski"><img class="services-page__tile-image" src="/images/baskı-3.jpeg" alt="Vinil ve dijital baskı üretimi" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Vinil Baskı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/dijital-baski"><img class="services-page__tile-image" src="/images/roll-up-banner-ornek.png" alt="Mağaza içi kampanya için roll-up banner baskı örneği" width="382" height="510" loading="lazy"><span class="services-page__tile-title">Roll-up ve Banner Baskı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                        </div>
-                    </section>
-
-                    <section class="services-page__group" aria-labelledby="services-printshop-title">
-                        <h3 id="services-printshop-title">Matbaa ve basılı ürünler</h3>
-                        <div class="services-page__tiles">
-                            <a class="services-page__tile" href="/matbaa"><img class="services-page__tile-image" src="/images/mat-1.jpeg" alt="Örnek kartvizit baskısı" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Kartvizit Baskı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/matbaa"><img class="services-page__tile-image" src="/images/tass.jpg" alt="Sevk fişi ve fason atölye üretim bilgi formu örnekleri" width="3729" height="1756" loading="lazy"><span class="services-page__tile-title">Sevk Fişi ve Üretim Formu Baskı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/matbaa"><img class="services-page__tile-image" src="/images/menu.jpg" alt="Restoran ve kafe için menü baskısı" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Menü ve Broşür Baskı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/matbaa"><img class="services-page__tile-image" src="/images/mat-4.jpeg" alt="Magnet ve mıknatıslı kartvizit baskısı" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Magnet ve Mıknatıslı Kartvizit <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/matbaa"><img class="services-page__tile-image" src="/images/etiket.jpeg" alt="Etiket ve sticker baskı örnekleri" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Etiket ve Sticker Baskı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                        </div>
-                    </section>
-
-                    <section class="services-page__group" aria-labelledby="services-sign-title">
-                        <h3 id="services-sign-title">Levha, tabela ve yönlendirme</h3>
-                        <div class="services-page__tiles">
-                            <a class="services-page__tile" href="/levha"><img class="services-page__tile-image" src="/images/lev-2.jpg" alt="Pleksi levha üretim örneği" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Pleksi, Dekota ve Alüminyum Levha <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/levha"><img class="services-page__tile-image" src="/images/UYARI.jpg" alt="İş güvenliği uyarı levhası" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Uyarı ve İş Güvenliği Levhaları <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/levha"><img class="services-page__tile-image" src="/images/TAH.jpg" alt="Acil durum tahliye planı" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Tahliye Planı ve Acil Durum Krokisi <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/levha"><img class="services-page__tile-image" src="/images/lev-4.jpg" alt="Elips ve yumurta tabela örneği" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Elips ve Yumurta Tabela <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/levha"><img class="services-page__tile-image" src="/images/lev-3.jpg" alt="İSG standartlarına uygun levha çözümleri" width="640" height="400" loading="lazy"><span class="services-page__tile-title">İSG Uyumlu Levha Çözümleri <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                        </div>
-                    </section>
-
-                    <section class="services-page__group" aria-labelledby="services-promo-title">
-                        <h3 id="services-promo-title">Promosyon, tekstil ve tasarım</h3>
-                        <div class="services-page__tiles">
-                            <a class="services-page__tile" href="/promosyon"><img class="services-page__tile-image" src="/images/pro1.jpg" alt="Ajanda ve kalem promosyon ürünleri" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Ajanda ve Kalem <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/promosyon"><img class="services-page__tile-image" src="/images/pro-3.jpg" alt="Kupa ve termos baskı örneği" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Kupa ve Termos <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/promosyon"><img class="services-page__tile-image" src="/images/pro-2.jpg" alt="Bloknot ve şapka promosyon ürünleri" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Bloknot ve Şapka <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/promosyon"><img class="services-page__tile-image" src="/images/pro-4.jpg" alt="Kurumsal çanta ve promosyon aksesuarları" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Çanta ve Aksesuar <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/promosyon"><img class="services-page__tile-image" src="/images/pro-5.jpg" alt="Tekstil ve tişört baskı örneği" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Tekstil ve Tişört Baskı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/tasarim"><img class="services-page__tile-image" src="/images/tasa-3.jpeg" alt="Logo ve grafik tasarım çalışması" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Logo ve Grafik Tasarım <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                            <a class="services-page__tile" href="/tasarim"><img class="services-page__tile-image" src="/images/tasa-1.jpeg" alt="Kurumsal kimlik ve banner tasarımı" width="640" height="400" loading="lazy"><span class="services-page__tile-title">Kurumsal Kimlik ve Banner Tasarımı <span class="services-page__tile-arrow" aria-hidden="true">→</span></span></a>
-                        </div>
-                    </section>
-
-                </div>
-            </section>
-
-            <section class="services-page__cta" aria-label="Teklif ve iletişim">
-                <p>İhtiyacınıza uygun çözüm ve fiyat bilgisi için bize ulaşın.</p>
-                <a href="/iletisim">Projeniz için teklif alın</a>
-            </section>
-            </div>
-        </main>
-
-<!-- ===================== İLETİŞİM ÇAĞRI ALANI ===================== -->
-<section class="v-contact-callout" aria-labelledby="contact-callout-title">
-    <div class="v-contact-callout__inner">
-        <div class="v-contact-callout__info">
-            <p class="v-contact-callout__kicker">İLETİŞİME GEÇİN</p>
-            <h2 id="contact-callout-title">Hayalinizdeki Projeyi Birlikte Başlatalım.</h2>
-            <p class="v-contact-callout__lead">Tasarımdan baskıya, ölçüden uygulamaya kadar ihtiyacınızı netleştirelim.</p>
-            <div class="v-contact-callout__links">
-                <a class="v-contact-callout__link" href="mailto:valexiradijital@gmail.com">
-                    <span class="v-contact-callout__symbol" aria-hidden="true">✉</span>
-                    <span><small>E-POSTA</small><strong>valexiradijital@gmail.com</strong></span>
-                </a>
-                <a class="v-contact-callout__link" href="tel:+905427412994">
-                    <span class="v-contact-callout__symbol" aria-hidden="true">☎</span>
-                    <span><small>TELEFON / WHATSAPP</small><strong>+90 542 741 29 94</strong></span>
-                </a>
-                <div class="v-contact-callout__link">
-                    <span class="v-contact-callout__symbol" aria-hidden="true">⌖</span>
-                    <span><small>STÜDYO OFİS</small><strong>Maltepe, Litros Yolu Sk. 2. Matbaacılar Sitesi B Blok, Kat: 5 No: 119, 34010 Zeytinburnu / İstanbul</strong></span>
-                </div>
-            </div>
-        </div>
-        <div class="v-contact-callout__action">
-            <p class="v-contact-callout__kicker">TEKLİF FORMU</p>
-            <h3>Projenizi Hızlıca Paylaşın</h3>
-            <p>İhtiyacınızı bize iletin; ölçü, malzeme ve teslimat için birlikte ilerleyelim.</p>
-            <div class="v-contact-callout__buttons">
-                <a href="https://wa.me/905427412994" target="_blank" rel="noopener noreferrer">WhatsApp ile Yazın</a>
-                <a class="v-contact-callout__secondary" href="/iletisim">İletişim Sayfası</a>
-            </div>
-        </div>
-    </div>
-</section>
-
-
-        <footer class="v-footer">
-            <div class="v-footer-glow" aria-hidden="true"></div>
-            <div class="v-footer-flex">
-                <div class="v-footer-col v-footer-col--wide">
-                    <img src="/images/team-9.png" alt="Valexira Dijital Logo" class="v-footer-logo" loading="lazy" width="180">
-                    <p class="v-footer-desc">Profesyonel <strong>grafik tasarım</strong>, yüksek kaliteli <strong>dijital baskı</strong> ve kurumsal <strong>matbaa</strong> çözümleriyle markanızı geleceğe taşıyoruz.</p>
-                </div>
-                <nav class="v-footer-col v-footer-col--md" aria-label="Kreatif hizmetler">
-                    <h2 class="v-footer-head pink">Kreatif</h2>
-                    <ul class="v-footer-list">
-                        <li><a class="v-footer-link" href="/tasarim">Logo Tasarımı</a></li>
-                        <li><a class="v-footer-link" href="/tasarim">Banner Tasarımı</a></li>
-                        <li><a class="v-footer-link" href="/afis-baski">Afiş &amp; Broşür</a></li>
-                        <li><a class="v-footer-link" href="/matbaa">Kurumsal Kimlik</a></li>
-                    </ul>
-                </nav>
-                <nav class="v-footer-col v-footer-col--md" aria-label="Hizmetler">
-                    <h2 class="v-footer-head cyan">Hizmetler</h2>
-                    <ul class="v-footer-list">
-                        <li><a class="v-footer-link" href="/branda-baski">Branda Baskı</a></li>
-                        <li><a class="v-footer-link" href="/folyo-baski">Folyo Uygulama</a></li>
-                        <li><a class="v-footer-link" href="/one-way-vision">One Way Vision</a></li>
-                        <li><a class="v-footer-link" href="/levha">Levha</a></li>
-                        <li class="v-footer-list__sep"><a class="v-footer-link" href="/metrekare-hesaplama">M² Hesaplama</a></li>
-                    </ul>
-                </nav>
-                <nav class="v-footer-col v-footer-col--sm" aria-label="Hizmet verilen lokasyonlar">
-                    <h2 class="v-footer-head cyan">Lokasyonlar</h2>
-                    <ul class="v-footer-list v-footer-list--sm">
-                <li><a class="v-footer-link" href="/zeytinburnu-reklamci">Zeytinburnu</a></li>
-                        <li><a class="v-footer-link" href="/aksaray-reklamci">Aksaray</a></li>
-                        <li><a class="v-footer-link" href="/bagcilar-reklamci">Bağcılar</a></li>
-                        <li><a class="v-footer-link" href="/bakirkoy-reklamci">Bakırköy</a></li>
-                        <li><a class="v-footer-link" href="/esenler-reklamci">Esenler</a></li>
-                        <li><a class="v-footer-link" href="/ikitelli-reklamci">İkitelli</a></li>
-                        <li><a class="v-footer-link" href="/mecidiyekoy-reklamci">Mecidiyeköy</a></li>
-                        <li><a class="v-footer-link" href="/sirinevler-reklamci">Şirinevler</a></li>
-                    </ul>
-                </nav>
-            </div>
-            <div class="v-footer-bottom v-footer-bottom--compact">&copy; 2026 <strong>Valexira Dijital</strong> | Tüm Hakları Saklıdır.</div>
-        </footer>
-    </div>
-    <script src="/js/main.js" defer></script>
-</body>
-</html>
+</head><body id="top"><a class="skip-link" href="#main">İçeriğe geç</a><header class="site-header"><div class="topbar"><div class="wrap topbar-inner"><p class="topbar-note"><span aria-hidden="true">●</span> İstanbul’da fikirden uygulamaya <span class="topbar-location">· Zeytinburnu merkezli hizmet</span></p><div class="topbar-links"><a href="tel:+905427412994">0542 741 29 94</a><a href="https://www.instagram.com/valexira_dijital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram’da Valexira Dijital’i takip edin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg> Instagram <span aria-hidden="true">↗</span></a></div></div></div><div class="wrap nav"><a class="brand" href="/" aria-label="Valexira Dijital ana sayfa"><img src="/images/team-9.png" width="40" height="40" alt=""><span class="brand-name">DİJİTAL</span></a><button class="nav-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="primary-menu"><span aria-hidden="true">☰</span></button><nav aria-label="Ana gezinme"><ul class="nav-links" id="primary-menu" data-open="false"><li><a href="/">Ana sayfa</a></li><li><a href="/hizmetlerimiz">Hizmetler</a></li><li><a href="/portfolyo">Portfolyo</a></li><li><a href="/hakkimizda">Hakkımızda</a></li><li><a href="/blog">Blog</a></li><li><a href="/iletisim">İletişim</a></li></ul></nav><a class="nav-cta" href="https://wa.me/905427412994" aria-label="WhatsApp üzerinden teklif al">Teklif al <span aria-hidden="true">↗</span></a></div></header><main id="main"><div><div class="wrap breadcrumb"><a href="/">Ana sayfa</a> <span aria-hidden="true">/</span> <a href="/hizmetlerimiz">Hizmetler</a> <span aria-hidden="true">/</span> Hizmetlerimiz</div></div><section class="page-hero"><div class="wrap page-hero-grid"><div><p class="eyebrow">Valexira Dijital · İstanbul</p><h1>Hizmetlerimiz</h1><p>Valexira Dijital&#x27;in İstanbul&#x27;da sunduğu dijital baskı, matbaa, promosyon, levha ve grafik tasarım hizmetlerini inceleyin.</p><a class="button button-dark" href="https://wa.me/905427412994">Projeniz için teklif alın <span aria-hidden="true">↗</span></a></div><div class="page-visual"><img src="/images/branda-baski.webp" width="900" height="650" fetchpriority="high" alt="Hizmetlerimiz için Valexira Dijital baskı ve uygulama örneği"></div></div></section><section class="section section-tight"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Tüm çözümler</p><h2>Tek bir çözüm ortağı. Her ihtiyaca uygun hizmet.</h2></div></div><div class="service-index"><a href="/dijital-baski">Dijital baskı <span aria-hidden="true">↗</span></a><a href="/folyo-baski">Folyo baskı <span aria-hidden="true">↗</span></a><a href="/branda-baski">Branda baskı <span aria-hidden="true">↗</span></a><a href="/afis-baski">Afiş ve poster <span aria-hidden="true">↗</span></a><a href="/one-way-vision">One Way Vision <span aria-hidden="true">↗</span></a><a href="/matbaa">Matbaa <span aria-hidden="true">↗</span></a><a href="/levha">Tabela ve levha <span aria-hidden="true">↗</span></a><a href="/promosyon">Promosyon <span aria-hidden="true">↗</span></a><a href="/tasarim">Grafik tasarım <span aria-hidden="true">↗</span></a></div><p class="eyebrow subsection-eyebrow">Hizmet bölgeleri</p><div class="service-index"><a href="/zeytinburnu-reklamci">Zeytinburnu <span aria-hidden="true">↗</span></a><a href="/bagcilar-reklamci">Bağcılar <span aria-hidden="true">↗</span></a><a href="/bakirkoy-reklamci">Bakırköy <span aria-hidden="true">↗</span></a><a href="/esenler-reklamci">Esenler <span aria-hidden="true">↗</span></a><a href="/aksaray-reklamci">Aksaray <span aria-hidden="true">↗</span></a><a href="/ikitelli-reklamci">İkitelli <span aria-hidden="true">↗</span></a><a href="/mecidiyekoy-reklamci">Mecidiyeköy <span aria-hidden="true">↗</span></a><a href="/sirinevler-reklamci">Şirinevler <span aria-hidden="true">↗</span></a></div></div></section><section class="section section-tight"><div class="wrap article-layout"><article class="article-body"><section class="article-block"><h2>Dijital Baskı</h2><p>İç ve dış mekân reklamlarınız için canlı renkli, yüksek çözünürlüklü baskı ve profesyonel uygulama.</p></section><section class="article-block"><h2>Matbaa</h2><p>Kartvizit, broşür, el ilanı ve kurumsal evraklarınızı markanıza uygun baskı kalitesiyle hazırlıyoruz.</p></section><section class="article-block"><h2>Promosyon</h2><p>Markanızı günlük hayata taşıyan logolu promosyon ve tanıtım ürünleriyle görünürlüğünüzü artırın.</p></section><section class="article-block"><h2>Levha</h2><p>İşletme, şantiye ve çalışma alanları için bilgilendirme, uyarı ve yönlendirme levhaları.</p></section><section class="article-block"><h2>Tasarım</h2><p>Logo, kurumsal kimlik ve baskıya hazır grafik tasarımlarla markanızın görsel dilini oluşturuyoruz.</p></section><section class="article-block"><h2>Tüm hizmetlerimiz</h2></section><section class="article-block"><h3>Folyo, cam ve geniş format baskı</h3></section><section class="article-block"><h3>Matbaa ve basılı ürünler</h3></section><section class="article-block"><h3>Levha, tabela ve yönlendirme</h3></section><section class="article-block"><h3>Promosyon, tekstil ve tasarım</h3><p>İhtiyacınıza uygun çözüm ve fiyat bilgisi için bize ulaşın.</p><p>İLETİŞİME GEÇİN</p></section><section class="article-block"><h2>Hayalinizdeki Projeyi Birlikte Başlatalım.</h2><p>Tasarımdan baskıya, ölçüden uygulamaya kadar ihtiyacınızı netleştirelim.</p><p>TEKLİF FORMU</p></section><section class="article-block"><h3>Projenizi Hızlıca Paylaşın</h3><p>İhtiyacınızı bize iletin; ölçü, malzeme ve teslimat için birlikte ilerleyelim.</p></section></article><aside class="article-aside"><h2>Bir sonraki adım</h2><p>İhtiyacınızı, ölçüleri ve uygulama yerini paylaşın. Size uygun çözümü birlikte belirleyelim.</p><a href="https://wa.me/905427412994">WhatsApp’tan teklif iste ↗</a><a href="/iletisim">İletişim bilgileri</a></aside></div></section><section class="section section-tight"><div class="wrap cta-band"><h2>İşinizi birlikte hayata geçirelim.</h2><a class="button button-dark" href="https://wa.me/905427412994">WhatsApp’tan ulaşın <span aria-hidden="true">↗</span></a></div></section></main><footer class="site-footer"><div class="wrap"><div class="footer-grid"><div class="footer-intro"><a class="brand" href="/"><img src="/images/team-9.png" width="40" height="40" alt=""><span class="brand-name">DİJİTAL</span></a><p>Markaların görünürlüğü için tasarım, baskı ve uygulama hizmetleri sunuyoruz.</p><a href="tel:+905427412994">0542 741 29 94</a></div><div class="footer-col"><h2>Hizmetler</h2><ul><li><a href="/dijital-baski">Dijital baskı</a></li><li><a href="/folyo-baski">Folyo baskı</a></li><li><a href="/branda-baski">Branda baskı</a></li><li><a href="/afis-baski">Afiş ve poster</a></li><li><a href="/one-way-vision">One Way Vision</a></li><li><a href="/matbaa">Matbaa</a></li><li><a href="/metrekare-hesaplama">M² hesaplama aracı</a></li><li><a href="/folyo-deneyim-studyosu">Folyo deneyim stüdyosu</a></li></ul></div><div class="footer-col"><h2>Hizmet bölgeleri</h2><ul><li><a href="/zeytinburnu-reklamci">Zeytinburnu</a></li><li><a href="/bagcilar-reklamci">Bağcılar</a></li><li><a href="/bakirkoy-reklamci">Bakırköy</a></li><li><a href="/esenler-reklamci">Esenler</a></li><li><a href="/aksaray-reklamci">Aksaray</a></li><li><a href="/ikitelli-reklamci">İkitelli</a></li><li><a href="/mecidiyekoy-reklamci">Mecidiyeköy</a></li><li><a href="/sirinevler-reklamci">Şirinevler</a></li></ul></div><div class="footer-col"><h2>Valexira</h2><ul><li><a href="/hakkimizda">Hakkımızda</a></li><li><a href="/portfolyo">Portfolyo</a></li><li><a href="/blog">Blog</a></li><li><a href="/iletisim">İletişim</a></li><li><a href="/gizlilik-politikasi">Gizlilik politikası</a></li><li><a href="https://www.instagram.com/valexira_dijital/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a></li></ul></div></div><div class="footer-bottom"><p>© <span data-year>2026</span> Valexira Dijital. Tüm hakları saklıdır.</p><p>Maltepe Mah. · Zeytinburnu, İstanbul</p></div></div></footer><script src="/js/site.js" defer></script><a class="float-top" href="#top" aria-label="Sayfanın başına çık"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a><a class="wa-assistant" href="https://wa.me/905427412994?text=Merhaba%2C%20bask%C4%B1%20projem%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" aria-label="Valexira baskı asistanına WhatsApp üzerinden yazın"><span class="wa-assistant-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5V3m6 2V3M8 5h8a4 4 0 0 1 4 4v7a3 3 0 0 1-3 3h-1l-4 3-4-3H7a3 3 0 0 1-3-3V9a4 4 0 0 1 4-4Z"/><circle cx="9" cy="11" r="1"/><circle cx="15" cy="11" r="1"/><path d="M9 15h6"/></svg></span><span class="wa-assistant-copy"><strong>Baskı asistanı</strong><span><i class="wa-assistant-status" aria-hidden="true"></i>WhatsApp’tan bize yazın</span></span></a></body></html>

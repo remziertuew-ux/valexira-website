@@ -1,0 +1,128 @@
+(() => {
+  const menuButton = document.querySelector(".nav-toggle");
+  const menu = document.querySelector(".nav-links");
+
+  if (menuButton && menu) {
+    const closeMenu = () => {
+      menu.dataset.open = "false";
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "Menüyü aç");
+    };
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = menu.dataset.open === "true";
+      menu.dataset.open = String(!isOpen);
+      menuButton.setAttribute("aria-expanded", String(!isOpen));
+      menuButton.setAttribute("aria-label", isOpen ? "Menüyü aç" : "Menüyü kapat");
+    });
+
+    menu.addEventListener("click", (event) => {
+      if (event.target instanceof HTMLAnchorElement) closeMenu();
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menu.dataset.open === "true") {
+        closeMenu();
+        menuButton.focus();
+      }
+    });
+  }
+
+  const currentPath = window.location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".nav-links a").forEach((link) => {
+    if (link.getAttribute("href") === currentPath) link.setAttribute("aria-current", "page");
+  });
+
+  const year = document.querySelector("[data-year]");
+  if (year) year.textContent = String(new Date().getFullYear());
+
+  const backToTop = document.querySelector(".float-top");
+  if (backToTop) {
+    const updateBackToTop = () => {
+      backToTop.classList.toggle("is-visible", window.scrollY > 420);
+    };
+    window.addEventListener("scroll", updateBackToTop, { passive: true });
+    updateBackToTop();
+  }
+
+  const widthInput = document.querySelector("#width");
+  const heightInput = document.querySelector("#height");
+  const quantityInput = document.querySelector("#quantity");
+  const result = document.querySelector("#area-result");
+
+  if (widthInput && heightInput && quantityInput && result) {
+    const updateArea = () => {
+      const width = Number(widthInput.value);
+      const height = Number(heightInput.value);
+      const quantity = Number(quantityInput.value);
+      if (width <= 0 || height <= 0 || quantity <= 0) {
+        result.textContent = "Lütfen sıfırdan büyük ölçüler girin.";
+        return;
+      }
+      result.textContent = `Toplam alan: ${((width * height * quantity) / 10000).toLocaleString("tr-TR", {
+        maximumFractionDigits: 2,
+      })} m²`;
+    };
+    [widthInput, heightInput, quantityInput].forEach((input) => input.addEventListener("input", updateArea));
+    updateArea();
+  }
+
+  const printWidthInput = document.querySelector("#print-calc-width");
+  const printHeightInput = document.querySelector("#print-calc-height");
+  const printMaterialInput = document.querySelector("#print-calc-material");
+  const printDpi = document.querySelector("#print-calc-dpi");
+  const printPixels = document.querySelector("#print-calc-pixels");
+  const printArea = document.querySelector("#print-calc-area");
+  const printType = document.querySelector("#print-calc-type");
+  const printError = document.querySelector("#print-calc-error");
+
+  if (printWidthInput && printHeightInput && printMaterialInput && printDpi && printPixels && printArea && printType && printError) {
+    const printMaterials = {
+      folyo: { dpi: 100, type: "Eko-Solvent Dijital Baskı" },
+      branda: { dpi: 72, type: "Solvent Büyük Format Baskı" },
+      oneway: { dpi: 100, type: "Eko-Solvent Dijital Baskı" },
+    };
+    const printNumberFormat = new Intl.NumberFormat("tr-TR", { maximumFractionDigits: 2 });
+    const updatePrintCalculation = () => {
+      const width = Number(printWidthInput.value);
+      const height = Number(printHeightInput.value);
+      const material = printMaterials[printMaterialInput.value];
+
+      if (!Number.isFinite(width) || !Number.isFinite(height) || width < 1 || height < 1 || width > 5000 || height > 5000) {
+        printDpi.textContent = "—";
+        printPixels.textContent = "—";
+        printArea.textContent = "—";
+        printType.textContent = "—";
+        printError.textContent = "Ölçüleri 1 ile 5.000 cm arasında girin.";
+        return;
+      }
+
+      if (!material) {
+        printDpi.textContent = "—";
+        printPixels.textContent = "—";
+        printArea.textContent = "—";
+        printType.textContent = "—";
+        printError.textContent = "Lütfen bir malzeme türü seçin.";
+        return;
+      }
+
+      printDpi.textContent = `${material.dpi} DPI`;
+      printPixels.textContent = `${printNumberFormat.format(Math.round((width / 2.54) * material.dpi))} x ${printNumberFormat.format(Math.round((height / 2.54) * material.dpi))} px`;
+      printArea.textContent = `${printNumberFormat.format((width * height) / 10000)} m²`;
+      printType.textContent = material.type;
+      printError.textContent = "";
+    };
+
+    [printWidthInput, printHeightInput].forEach((input) => input.addEventListener("input", updatePrintCalculation));
+    printMaterialInput.addEventListener("change", updatePrintCalculation);
+    updatePrintCalculation();
+  }
+
+  const finishSelect = document.querySelector("#finish");
+  const previewWindow = document.querySelector(".studio-window");
+  if (finishSelect && previewWindow) {
+    finishSelect.addEventListener("change", () => {
+      previewWindow.dataset.style = finishSelect.value;
+    });
+  }
+})();
