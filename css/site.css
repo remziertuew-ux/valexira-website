@@ -431,6 +431,8 @@ a:hover .arrow { transform: translateX(4px); }
 :root[data-theme="dark"] .hero-lead,
 :root[data-theme="dark"] .article-block p,
 :root[data-theme="dark"] .article-aside p { color: var(--muted); }
+:root[data-theme="dark"] .review-cta .button-dark,
+:root[data-theme="dark"] .home-solutions .hero-actions .button { color: #fff; }
 :root[data-theme="dark"] .button-dark { background: #30394a; }
 :root[data-theme="dark"] .button-dark:hover { background: #39465b; }
 :root[data-theme="dark"] .button:not(.button-dark) { color: #17211d; }
@@ -454,6 +456,9 @@ a:hover .arrow { transform: translateX(4px); }
 :root[data-theme="dark"] .portfolio-item,
 :root[data-theme="dark"] .service-index a,
 :root[data-theme="dark"] .wa-assistant { background: var(--white); }
+:root[data-theme="dark"] .service-index--services a { border-color: #a94431; background: #a94431; color: #fff; }
+:root[data-theme="dark"] .service-index--services a:hover { border-color: #B64025; background: #B64025; }
+:root[data-theme="dark"] .service-area-note { color: #fff; }
 :root[data-theme="dark"] .service-card:nth-child(3n + 1) .service-icon,
 :root[data-theme="dark"] .article-block h3 { color: var(--orange-muted); }
 :root[data-theme="dark"] .feature-list li { color: var(--orange-muted); }
