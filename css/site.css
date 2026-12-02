@@ -84,13 +84,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .hero-visual { position: relative; min-height: 430px; }
 .hero-visual::before { position: absolute; z-index: -1; top: -17px; right: 3px; width: 116px; height: 116px; border: 1px solid var(--orange); border-radius: 50%; content: ""; }
 .hero-photo { position: absolute; inset: 18px 22px 18px 0; width: calc(100% - 22px); height: calc(100% - 36px); border-radius: 12px 130px 12px 12px; object-fit: cover; }
-.visual-tag {
-  position: absolute; right: 0; bottom: 0; width: min(230px, 52%); padding: 20px;
-  border: 7px solid var(--paper); border-radius: 12px; background: var(--orange);
-}
-.visual-tag { color: #fff; }
-.visual-tag strong { display: block; font-size: 24px; line-height: 1.1; letter-spacing: -.04em; }
-.visual-tag span { display: block; margin-top: 7px; font-size: 12px; font-weight: 650; }
 .hero-note { display: flex; align-items: center; gap: 11px; margin-top: 26px; color: var(--muted); font-size: 12px; }
 .status-dot { width: 9px; height: 9px; flex: 0 0 auto; border-radius: 50%; background: var(--orange); }
 .hero .eyebrow { color: var(--green); }
@@ -313,9 +306,6 @@ a:hover .arrow { transform: translateX(4px); }
   .hero h1 { font-size: clamp(46px, 13vw, 68px); }
   .hero-visual { min-height: 300px; }
   .hero-photo { inset: 10px 14px 10px 0; width: calc(100% - 14px); height: calc(100% - 20px); }
-  .visual-tag { width: min(210px, 48%); padding: 12px; border-width: 5px; }
-  .visual-tag strong { font-size: 19px; }
-  .visual-tag span { font-size: 11px; }
   .section { padding: 62px 0; }
   section[aria-labelledby="home-faq-title"] { padding-block: 40px; }
   .section-head { display: block; }
@@ -437,7 +427,6 @@ a:hover .arrow { transform: translateX(4px); }
 :root[data-theme="dark"] .button-dark:hover { background: #39465b; }
 :root[data-theme="dark"] .button:not(.button-dark) { color: #17211d; }
 :root[data-theme="dark"] .cta-band { background: #a94431; }
-:root[data-theme="dark"] .visual-tag { background: #a94431; }
 :root[data-theme="dark"] .section-head p { color: var(--muted); }
 :root[data-theme="dark"] .section-dark .section-head p { color: #d0d4dd; }
 :root[data-theme="dark"] .stat span,
