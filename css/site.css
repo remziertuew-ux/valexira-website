@@ -391,6 +391,10 @@ a:hover .arrow { transform: translateX(4px); }
   letter-spacing: -.04em;
   line-height: 1.14;
 }
+.home-final-cta { background: var(--accent); }
+.home-final-cta h2 { color: #fff; }
+.home-final-cta .button-dark { border-color: #fff; background: #fff; color: var(--accent); }
+.home-final-cta .button-dark:hover { border-color: #f2f7ff; background: #f2f7ff; }
 .review-cta { background: #1d1d1f; }
 .review-cta h2 { color: #fff; }
 .review-cta .button-dark { background: var(--white); color: var(--ink); }
