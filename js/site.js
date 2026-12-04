@@ -6,7 +6,7 @@
 
   const applyTheme = (isDark) => {
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
-    if (themeColor) themeColor.content = isDark ? "#1a1e27" : "#f5f6ef";
+    if (themeColor) themeColor.content = isDark ? "#000000" : "#f5f6ef";
   };
 
   applyTheme(isDarkTheme);
@@ -172,11 +172,4 @@
     updatePrintCalculation();
   }
 
-  const finishSelect = document.querySelector("#finish");
-  const previewWindow = document.querySelector(".studio-window");
-  if (finishSelect && previewWindow) {
-    finishSelect.addEventListener("change", () => {
-      previewWindow.dataset.style = finishSelect.value;
-    });
-  }
 })();
