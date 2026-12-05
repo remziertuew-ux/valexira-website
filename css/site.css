@@ -949,6 +949,9 @@ a:hover .arrow { transform: translateX(4px); }
   object-position: center;
   transition: transform .55s cubic-bezier(.2,.7,.2,1);
 }
+.section-services:not(.home-solutions) .service-card[href="/matbaa"] .service-card-image {
+  object-position: center 35%;
+}
 .section-services:not(.home-solutions) .service-card:hover .service-card-image {
   transform: scale(1.045);
 }
