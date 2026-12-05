@@ -991,6 +991,123 @@ a:hover .arrow { transform: translateX(4px); }
   transform: translateX(4px);
 }
 
+.service-carousel { max-width: 1160px; margin-inline: auto; }
+.service-carousel-stage {
+  --service-radius: 380px;
+  position: relative;
+  height: 440px;
+  overflow: hidden;
+  border: 1px solid rgba(29,29,31,.08);
+  border-radius: 20px;
+  background: radial-gradient(ellipse at center, #fff 0%, #e8e8e8 100%);
+  perspective: 1300px;
+  perspective-origin: center 48%;
+}
+.service-carousel-ring {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform: rotateY(var(--active-angle, 0deg));
+  transition: transform .95s cubic-bezier(.2,.72,.2,1);
+}
+.service-carousel-card {
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: clamp(300px, 28vw, 350px);
+  height: clamp(180px, 18.5vw, 215px);
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: #d6d6d6;
+  box-shadow: 0 18px 34px rgba(0,0,0,.2);
+  color: #fff;
+  cursor: pointer;
+  text-align: left;
+  text-decoration: none;
+  transform: translate(-50%, -50%) rotateY(var(--card-angle, 0deg)) translateZ(var(--service-radius));
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+.service-carousel-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.service-carousel-card::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0,0,0,.72), transparent 58%);
+  content: "";
+}
+.service-carousel-card-number { position: absolute; z-index: 1; top: 16px; left: 18px; font-size: 12px; font-weight: 600; }
+.service-carousel-card-title {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: 50%;
+  width: calc(100% - 28px);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -.03em;
+  text-shadow: 0 2px 10px rgba(0,0,0,.85);
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.service-carousel-card.is-active { z-index: 4; box-shadow: 0 24px 48px rgba(0,0,0,.3); }
+.service-carousel-card.is-far { z-index: 2; filter: brightness(.82); }
+.service-carousel-card.is-hidden { z-index: 0; visibility: hidden; pointer-events: none; }
+.service-carousel-arrow {
+  position: absolute;
+  z-index: 5;
+  top: 50%;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgba(29,29,31,.12);
+  border-radius: 50%;
+  background: rgba(255,255,255,.88);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 20px;
+  transform: translateY(-50%);
+  transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.service-carousel-arrow:hover { border-color: var(--accent); background: var(--accent); color: #fff; }
+.service-carousel-prev { left: 20px; }
+.service-carousel-next { right: 20px; }
+.service-carousel-caption {
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: 24px;
+  max-width: 850px;
+  margin: 22px auto 0;
+}
+.service-carousel-count { color: var(--muted); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.service-carousel-count span { color: var(--accent); }
+.service-carousel-caption h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: -.03em; }
+.service-carousel-caption p { margin: 0; color: var(--muted); font-size: 14px; }
+.service-carousel-link { color: var(--accent); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.service-carousel-link:hover { text-decoration: underline; }
+.service-carousel-indicators { display: flex; justify-content: center; gap: 9px; margin-top: 20px; }
+.service-carousel-indicators button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #b7b7bd;
+  cursor: pointer;
+  transition: width .25s ease, border-radius .25s ease, background .25s ease;
+}
+.service-carousel-indicators button.is-active { width: 28px; border-radius: 8px; background: var(--accent); }
+
 .section-showcase:has(.portfolio-grid) {
   padding-block: clamp(76px, 8vw, 108px);
   background:
@@ -1077,6 +1194,14 @@ a:hover .arrow { transform: translateX(4px); }
 :root[data-theme="dark"] .section-services:not(.home-solutions) .service-icon {
   border-color: rgba(255,255,255,.18);
 }
+:root[data-theme="dark"] .service-carousel-stage {
+  border-color: var(--line);
+  background: radial-gradient(ellipse at center, #242428 0%, #101012 100%);
+}
+:root[data-theme="dark"] .service-carousel-arrow {
+  border-color: var(--line);
+  background: rgba(29,29,31,.9);
+}
 :root[data-theme="dark"] .section-showcase:has(.portfolio-grid) {
   background:
     radial-gradient(ellipse at 50% 100%, rgba(41,151,255,.1), transparent 52%),
@@ -1135,10 +1260,33 @@ a:hover .arrow { transform: translateX(4px); }
   .section-showcase:has(.portfolio-grid) .portfolio-item p { font-size: 19px; }
 }
 
+@media (max-width: 900px) {
+  .service-carousel-stage { --service-radius: 290px; height: 410px; }
+  .service-carousel-card { width: 280px; height: 172px; }
+}
+
+@media (max-width: 620px) {
+  .service-carousel-stage { --service-radius: 200px; height: 330px; border-radius: 16px; }
+  .service-carousel-card { width: min(58vw, 210px); height: min(36vw, 130px); }
+  .service-carousel-card.is-far { display: none; }
+  .service-carousel-prev { left: 10px; }
+  .service-carousel-next { right: 10px; }
+  .service-carousel-caption { grid-template-columns: auto 1fr; gap: 8px 14px; margin-top: 18px; }
+  .service-carousel-caption > div { grid-column: 2; }
+  .service-carousel-caption h3 { font-size: 18px; }
+  .service-carousel-caption p { font-size: 12px; }
+  .service-carousel-link { grid-column: 2; }
+  .service-carousel-indicators { margin-top: 16px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .hero-photo,
   .section-services:not(.home-solutions) .service-card,
   .section-services:not(.home-solutions) .service-card-image,
+  .service-carousel-ring,
+  .service-carousel-card,
+  .service-carousel-arrow,
+  .service-carousel-indicators button,
   .section-showcase:has(.portfolio-grid) .portfolio-item,
   .section-showcase:has(.portfolio-grid) .portfolio-item img,
   .section-showcase:has(.portfolio-grid) .portfolio-item p::after {

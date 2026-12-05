@@ -172,4 +172,70 @@
     updatePrintCalculation();
   }
 
+  const serviceCarousel = document.querySelector("[data-service-carousel]");
+  if (serviceCarousel) {
+    const serviceRing = serviceCarousel.querySelector("[data-service-ring]");
+    const serviceSlides = Array.from(serviceCarousel.querySelectorAll("[data-service-card]"));
+    const serviceIndicators = Array.from(serviceCarousel.querySelectorAll("[data-service-indicator]"));
+    const serviceTitle = serviceCarousel.querySelector("[data-service-title]");
+    const serviceDescription = serviceCarousel.querySelector("[data-service-description]");
+    const serviceLink = serviceCarousel.querySelector("[data-service-link]");
+    const serviceCount = serviceCarousel.querySelector("[data-service-count]");
+    let activeService = 0;
+
+    if (serviceRing && serviceSlides.length && serviceTitle && serviceDescription && serviceLink && serviceCount) {
+      serviceSlides.forEach((slide, index) => {
+        slide.style.setProperty("--card-angle", `${(index * 360) / serviceSlides.length}deg`);
+      });
+
+      const showService = (index) => {
+        activeService = (index + serviceSlides.length) % serviceSlides.length;
+        serviceRing.style.setProperty("--active-angle", `${(-activeService * 360) / serviceSlides.length}deg`);
+
+        serviceSlides.forEach((slide, slideIndex) => {
+          const offset = (slideIndex - activeService + serviceSlides.length) % serviceSlides.length;
+          const isActive = offset === 0;
+          const isFar = offset === 2 || offset === serviceSlides.length - 2;
+          const isHidden = offset === Math.floor(serviceSlides.length / 2);
+          slide.classList.toggle("is-active", isActive);
+          slide.classList.toggle("is-far", isFar);
+          slide.classList.toggle("is-hidden", isHidden);
+          slide.setAttribute("aria-hidden", String(isHidden));
+          slide.tabIndex = isHidden ? -1 : 0;
+        });
+
+        serviceIndicators.forEach((indicator, indicatorIndex) => {
+          const isActive = indicatorIndex === activeService;
+          indicator.classList.toggle("is-active", isActive);
+          indicator.setAttribute("aria-pressed", String(isActive));
+        });
+
+        const selectedSlide = serviceSlides[activeService];
+        serviceTitle.textContent = selectedSlide.dataset.title;
+        serviceDescription.textContent = selectedSlide.dataset.description;
+        serviceLink.href = selectedSlide.getAttribute("href");
+        serviceCount.textContent = String(activeService + 1).padStart(2, "0");
+      };
+
+      serviceIndicators.forEach((indicator, index) => indicator.addEventListener("click", () => showService(index)));
+
+      const previousButton = serviceCarousel.querySelector("[data-service-prev]");
+      const nextButton = serviceCarousel.querySelector("[data-service-next]");
+      if (previousButton) previousButton.addEventListener("click", () => showService(activeService - 1));
+      if (nextButton) nextButton.addEventListener("click", () => showService(activeService + 1));
+
+      serviceCarousel.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          showService(activeService - 1);
+        } else if (event.key === "ArrowRight") {
+          event.preventDefault();
+          showService(activeService + 1);
+        }
+      });
+
+      showService(0);
+    }
+  }
+
 })();
