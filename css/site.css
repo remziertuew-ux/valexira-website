@@ -557,6 +557,49 @@ a:hover .arrow { transform: translateX(4px); }
 .service-index a:hover { transform: translateY(-2px); border-color: var(--accent); background: #f5f9ff; }
 .service-index--services a { border-color: var(--line); background: var(--deep); color: var(--ink); }
 .service-index--services a:hover { border-color: var(--accent); background: #f5f9ff; }
+.service-index--services {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 20px;
+}
+.service-index--services a {
+  position: relative;
+  display: block;
+  min-height: 258px;
+  overflow: hidden;
+  padding: 208px 48px 16px 18px;
+  border-radius: 16px;
+  background: var(--white);
+  font-size: 17px;
+  font-weight: 650;
+}
+.service-index--services a::before {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 190px;
+  background-color: var(--deep);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  content: "";
+  transition: transform .4s ease;
+}
+.service-index--services a:hover::before { transform: scale(1.04); }
+.service-index--services a[href="/dijital-baski"]::before { background-image: url("/images/hizmet-branda-baski.webp"); }
+.service-index--services a[href="/folyo-baski"]::before { background-image: url("/images/hizmet-folyo-baski-uygulama.webp"); }
+.service-index--services a[href="/branda-baski"]::before { background-image: url("/images/hizmet-branda-baski.webp"); }
+.service-index--services a[href="/afis-baski"]::before { background-image: url("/images/hizmet-afis-baski.webp"); }
+.service-index--services a[href="/one-way-vision"]::before { background-image: url("/images/hizmet-one-way-vision.webp"); }
+.service-index--services a[href="/matbaa"]::before { background-image: url("/images/hizmet-mat-1.webp"); }
+.service-index--services a[href="/levha"]::before { background-image: url("/images/hizmet-lev-2.webp"); }
+.service-index--services a[href="/promosyon"]::before { background-image: url("/images/hizmet-pro-3.webp"); }
+.service-index--services a[href="/tasarim"]::before { background-image: url("/images/hizmet-tasa-3.webp"); }
+.service-index--services.service-gallery-grid a[href]::before { background-image: var(--service-card-image); }
+.service-index--services a span {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  color: var(--accent);
+}
 .service-area-note { margin: 14px 0 0; padding: 14px 18px; border-radius: 12px; background: var(--deep); color: var(--muted); font-weight: 500; }
 .notice { padding: 13px 16px; border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0; background: var(--deep); color: var(--ink); font-size: 13px; }
 
@@ -1303,6 +1346,10 @@ a:hover .arrow { transform: translateX(4px); }
   .service-carousel-caption h3 { font-size: 18px; }
   .service-carousel-caption p { font-size: 12px; }
   .service-carousel-indicators { margin-top: 16px; }
+  .service-index--services { gap: 12px; }
+  .service-index--services a { min-height: 218px; padding: 158px 40px 14px 14px; font-size: 14px; }
+  .service-index--services a::before { height: 145px; }
+  .service-index--services a span { right: 12px; bottom: 12px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
