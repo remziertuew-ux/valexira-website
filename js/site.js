@@ -180,23 +180,21 @@
     const serviceTitle = serviceCarousel.querySelector("[data-service-title]");
     const serviceDescription = serviceCarousel.querySelector("[data-service-description]");
     const serviceLink = serviceCarousel.querySelector("[data-service-link]");
-    const serviceCount = serviceCarousel.querySelector("[data-service-count]");
     let activeService = 0;
 
-    if (serviceRing && serviceSlides.length && serviceTitle && serviceDescription && serviceLink && serviceCount) {
-      serviceSlides.forEach((slide, index) => {
-        slide.style.setProperty("--card-angle", `${(index * 360) / serviceSlides.length}deg`);
-      });
+    if (serviceRing && serviceSlides.length && serviceTitle && serviceDescription && serviceLink) {
+      const previousButton = serviceCarousel.querySelector("[data-service-prev]");
+      const nextButton = serviceCarousel.querySelector("[data-service-next]");
 
       const showService = (index) => {
-        activeService = (index + serviceSlides.length) % serviceSlides.length;
-        serviceRing.style.setProperty("--active-angle", `${(-activeService * 360) / serviceSlides.length}deg`);
+        activeService = Math.max(0, Math.min(index, serviceSlides.length - 1));
 
         serviceSlides.forEach((slide, slideIndex) => {
-          const offset = (slideIndex - activeService + serviceSlides.length) % serviceSlides.length;
+          const offset = slideIndex - activeService;
           const isActive = offset === 0;
-          const isFar = offset === 2 || offset === serviceSlides.length - 2;
-          const isHidden = offset === Math.floor(serviceSlides.length / 2);
+          const isFar = Math.abs(offset) === 2;
+          const isHidden = Math.abs(offset) > 2;
+          slide.dataset.position = String(offset);
           slide.classList.toggle("is-active", isActive);
           slide.classList.toggle("is-far", isFar);
           slide.classList.toggle("is-hidden", isHidden);
@@ -214,23 +212,28 @@
         serviceTitle.textContent = selectedSlide.dataset.title;
         serviceDescription.textContent = selectedSlide.dataset.description;
         serviceLink.href = selectedSlide.getAttribute("href");
-        serviceCount.textContent = String(activeService + 1).padStart(2, "0");
+        if (previousButton) {
+          previousButton.disabled = activeService === 0;
+          previousButton.setAttribute("aria-disabled", String(activeService === 0));
+        }
+        if (nextButton) {
+          nextButton.disabled = activeService === serviceSlides.length - 1;
+          nextButton.setAttribute("aria-disabled", String(activeService === serviceSlides.length - 1));
+        }
       };
 
       serviceIndicators.forEach((indicator, index) => indicator.addEventListener("click", () => showService(index)));
 
-      const previousButton = serviceCarousel.querySelector("[data-service-prev]");
-      const nextButton = serviceCarousel.querySelector("[data-service-next]");
       if (previousButton) previousButton.addEventListener("click", () => showService(activeService - 1));
       if (nextButton) nextButton.addEventListener("click", () => showService(activeService + 1));
 
       serviceCarousel.addEventListener("keydown", (event) => {
         if (event.key === "ArrowLeft") {
           event.preventDefault();
-          showService(activeService - 1);
+          if (activeService > 0) showService(activeService - 1);
         } else if (event.key === "ArrowRight") {
           event.preventDefault();
-          showService(activeService + 1);
+          if (activeService < serviceSlides.length - 1) showService(activeService + 1);
         }
       });
 
