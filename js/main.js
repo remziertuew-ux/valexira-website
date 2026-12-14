@@ -818,3 +818,78 @@ function closeLightbox() {
 
     Array.prototype.forEach.call(items, function (el) { io.observe(el); });
 })();
+
+/* ==========================================================
+   Ana sayfa - animasyonlu hizmet arama alanı
+   Metin yazılır, silinir ve sıradaki hizmetle değiştirilir.
+   Hareket azaltılmışsa sabit bir örnek metin gösterilir.
+   ========================================================== */
+(function () {
+    'use strict';
+
+    var form = document.querySelector('.hero-search');
+    if (!form) { return; }
+
+    var typed = form.querySelector('.hero-search__typed');
+    var hiddenQuery = form.querySelector('input[name="q"]');
+    var reduce = window.matchMedia &&
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (!typed || !hiddenQuery) { return; }
+
+    var words = [
+        'dijital baskı',
+        'afiş',
+        'branda',
+        'kartvizit',
+        'tasarım',
+        'promosyon',
+        'vinil',
+        'etiket',
+        'magnet'
+    ];
+
+    if (reduce) {
+        typed.textContent = words[0];
+        hiddenQuery.value = words[0];
+        return;
+    }
+
+    var wordIndex = 0;
+    var charIndex = words[0].length;
+    var deleting = true;
+    var timer;
+
+    form.addEventListener('submit', function () {
+        hiddenQuery.value = words[wordIndex];
+    });
+
+    function tick() {
+        var word = words[wordIndex];
+        typed.textContent = word.slice(0, charIndex);
+        hiddenQuery.value = word.slice(0, charIndex);
+
+        if (deleting) {
+            charIndex--;
+            if (charIndex < 0) {
+                deleting = false;
+                wordIndex = (wordIndex + 1) % words.length;
+                charIndex = 0;
+                timer = window.setTimeout(tick, 280);
+                return;
+            }
+            timer = window.setTimeout(tick, 38);
+            return;
+        }
+
+        charIndex++;
+        if (charIndex > word.length) {
+            deleting = true;
+            timer = window.setTimeout(tick, 1050);
+            return;
+        }
+        timer = window.setTimeout(tick, 72);
+    }
+
+    timer = window.setTimeout(tick, 1050);
+})();
