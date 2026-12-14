@@ -220,9 +220,9 @@
 
                         </aside>
 
-                        <!-- SAĞ: İletişim Formu -->
+                        <!-- SAĞ: İletişim Formu (Formspree entegrasyonu korundu) -->
                         <div style="flex:1.5; min-width:min(100%,320px); background:rgba(255,255,255,0.02); padding:clamp(25px,5%,50px); border-radius:35px; border:1px solid rgba(255,255,255,0.08); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);">
-                            <form action="mailto:valexiradijital@gmail.com" method="POST" enctype="text/plain" accept-charset="UTF-8" aria-label="İletişim formu">
+                            <form action="https://formspree.io/f/mkowalvq" method="POST" aria-label="İletişim formu" novalidate>
 
                                 <div style="margin-bottom:20px;">
                                     <label for="form-name" style="display:block; font-size:13px; font-weight:600; color:rgba(255,255,255,0.6); margin-bottom:8px; text-transform:uppercase; letter-spacing:0.5px;">Ad Soyad</label>
@@ -233,7 +233,7 @@
 
                                 <div style="margin-bottom:20px;">
                                     <label for="form-email" style="display:block; font-size:13px; font-weight:600; color:rgba(255,255,255,0.6); margin-bottom:8px; text-transform:uppercase; letter-spacing:0.5px;">E-Posta</label>
-                                    <input type="email" id="form-email" name="email" required autocomplete="email"
+                                    <input type="email" id="form-email" name="_replyto" required autocomplete="email"
                                         placeholder="E-Posta Adresiniz"
                                         style="width:100%; padding:16px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:15px; color:white; outline:none; transition:0.3s; font-size:15px; font-family:'Poppins',sans-serif;">
                                 </div>
@@ -256,6 +256,9 @@
                                         placeholder="Mesajınızın detaylarını buraya yazabilirsiniz..."
                                         style="width:100%; padding:16px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:15px; color:white; outline:none; resize:none; transition:0.3s; font-size:15px; line-height:1.6; font-family:'Poppins',sans-serif;"></textarea>
                                 </div>
+
+                                <!-- Formspree honeypot — spam koruması -->
+                                <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true">
 
                                 <button type="submit"
                                     style="width:100%; padding:20px; background:linear-gradient(45deg,#00f2fe,#0072ff); border:none; border-radius:15px; color:#000; font-weight:800; cursor:pointer; text-transform:uppercase; letter-spacing:2px; transition:0.4s; box-shadow:0 10px 20px rgba(0,242,254,0.2); font-family:'Poppins',sans-serif; font-size:15px;">
