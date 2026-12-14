@@ -222,7 +222,10 @@
 
                         <!-- SAĞ: İletişim Formu -->
                         <div style="flex:1.5; min-width:min(100%,320px); background:rgba(255,255,255,0.02); padding:clamp(25px,5%,50px); border-radius:35px; border:1px solid rgba(255,255,255,0.08); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);">
-                            <form action="mailto:valexiradijital@gmail.com" method="POST" enctype="text/plain" accept-charset="UTF-8" aria-label="İletişim formu" novalidate>
+                            <form action="https://formsubmit.co/valexiradijital@gmail.com" method="POST" accept-charset="UTF-8" aria-label="İletişim formu">
+                                <input type="hidden" name="_subject" value="Valexira Web Sitesi - Yeni İletişim Mesajı">
+                                <input type="hidden" name="_template" value="table">
+                                <input type="hidden" name="_captcha" value="false">
 
                                 <div style="margin-bottom:20px;">
                                     <label for="form-name" style="display:block; font-size:13px; font-weight:600; color:rgba(255,255,255,0.6); margin-bottom:8px; text-transform:uppercase; letter-spacing:0.5px;">Ad Soyad</label>
@@ -233,7 +236,7 @@
 
                                 <div style="margin-bottom:20px;">
                                     <label for="form-email" style="display:block; font-size:13px; font-weight:600; color:rgba(255,255,255,0.6); margin-bottom:8px; text-transform:uppercase; letter-spacing:0.5px;">E-Posta</label>
-                                    <input type="email" id="form-email" name="_replyto" required autocomplete="email"
+                                    <input type="email" id="form-email" name="email" required autocomplete="email"
                                         placeholder="E-Posta Adresiniz"
                                         style="width:100%; padding:16px; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:15px; color:white; outline:none; transition:0.3s; font-size:15px; font-family:'Poppins',sans-serif;">
                                 </div>
