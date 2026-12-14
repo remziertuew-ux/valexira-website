@@ -976,7 +976,7 @@ html, body {
    doğrudan işlenmiştir, ayrı bir ezme bloğu yoktur.
    ===================================================================== */
 #vx-info {
- font-family:inherit;padding:64px 24px;box-sizing:border-box}
+ font-family:inherit;padding:44px 24px;box-sizing:border-box}
 #vx-info * {box-sizing:border-box}
 #vx-info .vx-head {flex-wrap:wrap;}
 #vx-info .vx-kicker {color:var(--cy);font-weight:700;letter-spacing:3px;font-size:14px}
@@ -2167,7 +2167,7 @@ main > section {
     width: 100%;
     max-width: none;
     margin: 0;
-    padding: 56px clamp(20px, 4vw, 60px);
+    padding: 40px clamp(20px, 4vw, 60px);
     border: 0;
     border-radius: 0;
     background: var(--vx-bg);
@@ -2326,8 +2326,8 @@ main > section {
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    gap: 12px;
-    margin-bottom: 32px;
+    gap: 10px;
+    margin-bottom: 22px;
     text-align: center;
 }
 #vx-info .vx-head > div:first-child {
@@ -2345,9 +2345,9 @@ main > section {
 .vx-process-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
+    gap: 16px;
     width: min(100%, 1180px);
-    margin: 0 auto 36px;
+    margin: 0 auto 28px;
     padding: 0;
     list-style: none;
 }
@@ -2356,11 +2356,11 @@ main > section {
     display: flex;
     min-width: 0;
     flex-direction: column;
-    gap: 14px;
-    padding: 24px;
+    gap: 0;
+    overflow: hidden;
     border: 1px solid #493867;
-    border-top: 3px solid var(--process-accent);
-    border-radius: 16px;
+    border-top: 1px solid var(--process-accent);
+    border-radius: 14px;
     background: #24183f;
     color: #fff;
 }
@@ -2372,23 +2372,35 @@ main > section {
 }
 .vx-process-card h3 {
     margin: 0;
+    padding: 15px 18px 0;
     color: #fff;
-    font-size: clamp(17px, 1.7vw, 21px);
+    font-size: clamp(16px, 1.55vw, 19px);
     line-height: 1.3;
 }
 .vx-process-card p {
     margin: 0;
+    padding: 7px 18px 17px;
     color: #e1dced;
-    font-size: 14px;
-    line-height: 1.65;
+    font-size: 13px;
+    line-height: 1.55;
 }
 .vx-process-card {
-    min-height: 330px;
+    min-height: 0;
 }
 .vx-process-diagram {
     width: 100%;
-    margin-top: auto;
-    padding-top: 10px;
+    order: -1;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 14px;
+    border-bottom: 1px solid rgba(197, 173, 255, 0.12);
+    background-color: #2b2044;
+    background-image:
+        linear-gradient(rgba(197, 173, 255, 0.12) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(197, 173, 255, 0.12) 1px, transparent 1px);
+    background-size: 24px 24px;
 }
 .vx-process-diagram svg {
     display: block;
@@ -2473,7 +2485,9 @@ main > section {
     }
     .vx-process-card {
         min-height: 0;
-        padding: 20px;
+    }
+    .vx-process-diagram {
+        min-height: 138px;
     }
 }
 /* Hizmet kartlarını masaüstünde tek sırada, küçük ekranda uyumlu göster */
