@@ -852,13 +852,14 @@ function closeLightbox() {
         'kupa',
         'bardak',
         'kalem',
+        'yuvarlak elips tabela',
         'vinil',
         'etiket',
         'magnet'
     ];
 
     if (reduce) {
-        typed.textContent = words[0];
+        typed.textContent = words[0].charAt(0).toLocaleUpperCase('tr-TR') + words[0].slice(1);
         hiddenQuery.value = words[0];
         return;
     }
@@ -874,7 +875,8 @@ function closeLightbox() {
 
     function tick() {
         var word = words[wordIndex];
-        typed.textContent = word.slice(0, charIndex);
+        var displayWord = word.charAt(0).toLocaleUpperCase('tr-TR') + word.slice(1);
+        typed.textContent = displayWord.slice(0, charIndex);
         hiddenQuery.value = word.slice(0, charIndex);
 
         if (deleting) {
