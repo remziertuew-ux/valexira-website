@@ -3938,8 +3938,15 @@ main > .vyr {
     .v-footer-bottom { padding: 10px 16px; font-size: 11px; }
 }
 @media (max-width: 390px) {
-    .v-footer .v-footer-flex { grid-template-columns: minmax(0, 1fr); }
-    .v-footer .v-footer-col--wide { grid-column: auto; }
+    .v-footer .v-footer-flex {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .v-footer .v-footer-col--wide {
+        grid-column: 1 / -1;
+    }
+    .v-footer .v-footer-col--sm {
+        grid-column: 1 / -1;
+    }
 }
 #scroll-top-btn {
     position: fixed;

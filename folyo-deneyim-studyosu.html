@@ -793,6 +793,8 @@ h1, h2, h3, p { overflow-wrap: break-word; }
   .footer-brand { transform: scale(.8); }
 }
 
+
+
 @media (max-width: 370px) {
   .topbar { padding-inline: 12px; }
   .top-contact span { display: none; }
@@ -827,6 +829,134 @@ body {
 
 .window-stage[data-material="white"][data-side="inside"] .film-layer {
   background: #ffffff;
+}
+
+.v-footer {
+  overflow: hidden;
+  padding: 0;
+  border-top: 1px solid rgba(255, 255, 255, .08);
+  background: #110b22;
+  color: #fff;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+.v-footer-glow { display: none; }
+.v-footer .v-footer-flex {
+  display: grid;
+  grid-template-columns: 1.35fr .95fr 1.05fr .75fr;
+  align-items: start;
+  column-gap: clamp(28px, 4.2vw, 64px);
+  row-gap: 24px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(28px, 3.5vw, 42px) clamp(15px, 3vw, 30px) 24px;
+}
+.v-footer .v-footer-col { min-width: 0; }
+.v-footer .v-footer-col--wide { min-width: min(100%, 280px); }
+.v-footer .v-footer-col--md { min-width: min(100%, 150px); }
+.v-footer .v-footer-col--sm { min-width: min(100%, 120px); }
+.v-footer-logo {
+  display: block;
+  width: 170px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 18px;
+}
+.v-footer-desc {
+  max-width: 230px;
+  margin: 0;
+  color: #d0c9df;
+  font-size: 14px;
+  line-height: 1.75;
+}
+.v-footer .v-footer-head {
+  position: relative;
+  margin: 0 0 16px;
+  padding: 0 0 10px;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.v-footer-head.pink { color: #ff6b9a; }
+.v-footer-head.cyan { color: #00f2fe; }
+.v-footer .v-footer-head::after {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 26px;
+  height: 2px;
+  background: currentColor;
+  content: "";
+}
+.v-footer .v-footer-list {
+  margin: 0;
+  padding: 0;
+  color: rgba(255, 255, 255, .6);
+  font-size: 14px;
+  line-height: 1.7;
+  list-style: none;
+}
+.v-footer .v-footer-list li,
+.v-footer .v-footer-list .v-footer-link {
+  margin: 0;
+  padding: 4px 0;
+  line-height: 1.25;
+}
+.v-footer .v-footer-link {
+  display: block;
+  border-bottom: 1px solid transparent;
+  color: rgba(255, 255, 255, .7);
+  text-decoration: none;
+}
+.v-footer .v-footer-link:hover,
+.v-footer .v-footer-link:focus-visible {
+  border-bottom-color: rgba(0, 242, 254, .24);
+  color: #00f2fe;
+}
+.v-footer .v-footer-list__sep {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, .08);
+}
+.v-footer-bottom {
+  margin: 0;
+  padding: 12px 20px;
+  border-top: 1px solid rgba(255, 255, 255, .08);
+  color: #c7b9d9;
+  font-size: clamp(12px, 1.5vw, 14px);
+  text-align: center;
+}
+
+@media (max-width: 980px) {
+  .v-footer .v-footer-flex {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 38px 28px;
+    padding: 48px 24px 34px;
+  }
+  .v-footer .v-footer-list--sm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .v-footer .v-footer-flex {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 18px;
+    padding: 24px 16px 18px;
+  }
+  .v-footer .v-footer-col--wide { grid-column: 1 / -1; }
+  .v-footer .v-footer-col--sm { grid-column: 1 / -1; }
+  .v-footer-desc { max-width: 420px; }
+  .v-footer .v-footer-head { margin-bottom: 12px; }
+  .v-footer .v-footer-list li,
+  .v-footer .v-footer-list .v-footer-link {
+    padding: 3px 0;
+    font-size: 13px;
+  }
+  .v-footer-bottom { padding: 10px 16px; font-size: 11px; }
 }
 </style>
 
@@ -1062,40 +1192,6 @@ body {
     </section>
   </main>
 
-  <!-- ===================== İLETİŞİM ÇAĞRI ALANI ===================== -->
-<section class="v-contact-callout" aria-labelledby="contact-callout-title">
-    <div class="v-contact-callout__inner">
-        <div class="v-contact-callout__info">
-            <p class="v-contact-callout__kicker">İLETİŞİME GEÇİN</p>
-            <h2 id="contact-callout-title">Hayalinizdeki Projeyi Birlikte Başlatalım.</h2>
-            <p class="v-contact-callout__lead">Tasarımdan baskıya, ölçüden uygulamaya kadar ihtiyacınızı netleştirelim.</p>
-            <div class="v-contact-callout__links">
-                <a class="v-contact-callout__link" href="mailto:valexiradijital@gmail.com">
-                    <span class="v-contact-callout__symbol" aria-hidden="true">✉</span>
-                    <span><small>E-POSTA</small><strong>valexiradijital@gmail.com</strong></span>
-                </a>
-                <a class="v-contact-callout__link" href="tel:+905427412994">
-                    <span class="v-contact-callout__symbol" aria-hidden="true">☎</span>
-                    <span><small>TELEFON / WHATSAPP</small><strong>+90 542 741 29 94</strong></span>
-                </a>
-                <div class="v-contact-callout__link">
-                    <span class="v-contact-callout__symbol" aria-hidden="true">⌖</span>
-                    <span><small>STÜDYO OFİS</small><strong>Maltepe, Litros Yolu Sk. 2. Matbaacılar Sitesi B Blok, Kat: 5 No: 119, 34010 Zeytinburnu / İstanbul</strong></span>
-                </div>
-            </div>
-        </div>
-        <div class="v-contact-callout__action">
-            <p class="v-contact-callout__kicker">TEKLİF FORMU</p>
-            <h3>Projenizi Hızlıca Paylaşın</h3>
-            <p>İhtiyacınızı bize iletin; ölçü, malzeme ve teslimat için birlikte ilerleyelim.</p>
-            <div class="v-contact-callout__buttons">
-                <a href="https://wa.me/905427412994" target="_blank" rel="noopener noreferrer">WhatsApp ile Yazın</a>
-                <a class="v-contact-callout__secondary" href="/iletisim">İletişim Sayfası</a>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- ===================== FOOTER ===================== -->
 <footer class="v-footer">
     <div class="v-footer-glow" aria-hidden="true"></div>
@@ -1135,6 +1231,7 @@ body {
             <ul class="v-footer-list v-footer-list--sm">
                 <li><a class="v-footer-link" href="/aksaray-reklamci">Aksaray</a></li>
                 <li><a class="v-footer-link" href="/bagcilar-reklamci">Bağcılar</a></li>
+                <li><a class="v-footer-link" href="/zeytinburnu-reklamci">Zeytinburnu</a></li>
                 <li><a class="v-footer-link" href="/bakirkoy-reklamci">Bakırköy</a></li>
                 <li><a class="v-footer-link" href="/esenler-reklamci">Esenler</a></li>
                 <li><a class="v-footer-link" href="/ikitelli-reklamci">İkitelli</a></li>
