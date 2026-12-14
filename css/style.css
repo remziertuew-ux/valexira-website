@@ -2701,7 +2701,7 @@ main > section {
     position: relative;
     z-index: 1;
     display: flex;
-    width: min(100%, 460px);
+    width: min(100%, 572px);
     height: 58px;
     align-items: center;
     gap: 12px;
