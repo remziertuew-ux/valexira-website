@@ -3192,6 +3192,16 @@ body:not(:has(.v-top-notice)) .hero {
     letter-spacing: 0.5px;
     font-family: 'Plus Jakarta Sans', sans-serif;
 }
+.v-cta-buttons > a.v-cta-btn:nth-child(2) {
+    border: 1px solid #b797ff;
+    background: transparent;
+    box-shadow: none;
+}
+.v-cta-buttons > a.v-cta-btn:nth-child(2):hover,
+.v-cta-buttons > a.v-cta-btn:nth-child(2):focus-visible {
+    background: rgba(183, 151, 255, 0.10);
+    box-shadow: 0 8px 22px rgba(183, 151, 255, 0.16);
+}
 /* Footer: ana flex kapsayıcı ve sütunlar */
 /* Footer linkleri (eski onmouseover/onmouseout yerine :hover) */
 /* Footer iletişim bloğu */
