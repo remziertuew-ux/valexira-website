@@ -3193,12 +3193,25 @@ body:not(:has(.v-top-notice)) .hero {
     font-family: 'Plus Jakarta Sans', sans-serif;
 }
 .v-cta-buttons > a.v-cta-btn:nth-child(2) {
+    border: 0;
+    background: #E1306C;
+    box-shadow: 0 8px 22px rgba(225, 48, 108, 0.25);
+}
+.v-cta-buttons > a.v-cta-btn:nth-child(2):hover,
+.v-cta-buttons > a.v-cta-btn:nth-child(2):focus-visible {
+    background: #C42A5E;
+    box-shadow: 0 10px 24px rgba(225, 48, 108, 0.34);
+}
+.v-cta-buttons > a.v-cta-btn:nth-child(1),
+.v-cta-buttons > a.v-cta-btn:nth-child(3) {
     border: 1px solid #b797ff;
     background: transparent;
     box-shadow: none;
 }
-.v-cta-buttons > a.v-cta-btn:nth-child(2):hover,
-.v-cta-buttons > a.v-cta-btn:nth-child(2):focus-visible {
+.v-cta-buttons > a.v-cta-btn:nth-child(1):hover,
+.v-cta-buttons > a.v-cta-btn:nth-child(1):focus-visible,
+.v-cta-buttons > a.v-cta-btn:nth-child(3):hover,
+.v-cta-buttons > a.v-cta-btn:nth-child(3):focus-visible {
     background: rgba(183, 151, 255, 0.10);
     box-shadow: 0 8px 22px rgba(183, 151, 255, 0.16);
 }
