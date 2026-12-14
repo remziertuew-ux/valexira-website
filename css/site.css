@@ -199,6 +199,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   align-items: center;
   gap: clamp(44px, 7vw, 100px);
 }
+.page-hero-grid.page-hero-grid--text-only { grid-template-columns: minmax(0, 1fr); }
 .hero h1, .page-hero h1 {
   max-width: 720px;
   margin: 0;
@@ -594,6 +595,7 @@ a:hover .arrow { transform: translateX(4px); }
 .service-index--services a[href="/promosyon"]::before { background-image: url("/images/pro-5.webp"); }
 .service-index--services a[href="/tasarim"]::before { background-image: url("/images/web.webp"); }
 .service-index--services.service-gallery-grid a[href]::before { background-image: var(--service-card-image); }
+.service-index--services.service-gallery-grid a[style*="elips-tabela.webp"]::before { background-position: center 40%; }
 .service-index--services a span {
   position: absolute;
   right: 16px;
