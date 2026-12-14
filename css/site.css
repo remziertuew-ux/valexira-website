@@ -584,15 +584,15 @@ a:hover .arrow { transform: translateX(4px); }
   transition: transform .4s ease;
 }
 .service-index--services a:hover::before { transform: scale(1.04); }
-.service-index--services a[href="/dijital-baski"]::before { background-image: url("/images/hizmet-branda-baski.webp"); }
-.service-index--services a[href="/folyo-baski"]::before { background-image: url("/images/hizmet-folyo-baski-uygulama.webp"); }
-.service-index--services a[href="/branda-baski"]::before { background-image: url("/images/hizmet-branda-baski.webp"); }
-.service-index--services a[href="/afis-baski"]::before { background-image: url("/images/hizmet-afis-baski.webp"); }
-.service-index--services a[href="/one-way-vision"]::before { background-image: url("/images/hizmet-one-way-vision.webp"); }
-.service-index--services a[href="/matbaa"]::before { background-image: url("/images/hizmet-mat-1.webp"); }
-.service-index--services a[href="/levha"]::before { background-image: url("/images/hizmet-lev-2.webp"); }
-.service-index--services a[href="/promosyon"]::before { background-image: url("/images/hizmet-pro-3.webp"); }
-.service-index--services a[href="/tasarim"]::before { background-image: url("/images/hizmet-tasa-3.webp"); }
+.service-index--services a[href="/dijital-baski"]::before { background-image: url("/images/folyo-baski.webp"); }
+.service-index--services a[href="/folyo-baski"]::before { background-image: url("/images/port8.jpg"); }
+.service-index--services a[href="/branda-baski"]::before { background-image: url("/images/hizmet-bask-5.webp"); }
+.service-index--services a[href="/afis-baski"]::before { background-image: url("/images/afis-baski.webp"); }
+.service-index--services a[href="/one-way-vision"]::before { background-image: url("/images/cam-vitrin-folyo.png"); }
+.service-index--services a[href="/matbaa"]::before { background-image: url("/images/hizmet-mat-4.webp"); }
+.service-index--services a[href="/levha"]::before { background-image: url("/images/tabela-ve-levha.webp"); }
+.service-index--services a[href="/promosyon"]::before { background-image: url("/images/pro-5.webp"); }
+.service-index--services a[href="/tasarim"]::before { background-image: url("/images/web.webp"); }
 .service-index--services.service-gallery-grid a[href]::before { background-image: var(--service-card-image); }
 .service-index--services a span {
   position: absolute;
