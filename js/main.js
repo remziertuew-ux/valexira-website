@@ -1,4 +1,5 @@
-// === UZAY YILDIZ ANİMASYONU ===
+// === UZAY YILDIZ ANİMASYONU DEVRE DISI ===
+/*
 (function () {
     var canvas = document.getElementById('space-canvas');
     if (!canvas) return;
@@ -166,6 +167,7 @@
     }
     resize(); init(); draw();
 })();
+*/
 
 // === MOBİL MENÜ ===
 function _menuClose() {
