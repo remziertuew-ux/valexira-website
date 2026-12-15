@@ -4016,3 +4016,51 @@ main > .vyr {
         transition: none;
     }
 }
+
+.location-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 0 18px;
+}
+.location-strip__item {
+    display: inline-flex;
+    align-items: center;
+    min-height: 30px;
+    padding: 6px 11px;
+    border: 1px solid rgba(255,255,255,.14);
+    border-radius: 8px;
+    background: rgba(255,255,255,.035);
+    color: rgba(255,255,255,.68);
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .07em;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+.location-strip__item[aria-current="location"] {
+    border-color: rgba(0,242,254,.55);
+    background: rgba(0,242,254,.11);
+    color: #00f2fe;
+}
+.location-strip__item[aria-current="location"]::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    margin-right: 7px;
+    border-radius: 50%;
+    background: #00f2fe;
+    box-shadow: 0 0 0 3px rgba(0,242,254,.12);
+}
+@media (max-width: 480px) {
+    .location-strip {
+        gap: 6px;
+    }
+    .location-strip__item {
+        min-height: 28px;
+        padding: 5px 9px;
+        font-size: .62rem;
+    }
+}
