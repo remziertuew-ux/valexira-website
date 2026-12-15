@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 
-    <title>Bakırköy Reklamcı | Folyo, Branda ve Dijital Baskı Hizmetleri</title>
-    <meta name="description" content="Bakırköy reklamcı arayan işletmeler için vitrin folyosu, cam reklamı, branda, afiş, tabela, kartvizit ve magnet baskı hizmetleri. Ataköy, Yeşilköy ve Florya'ya yerinde uygulama.">
+    <title>Bakırköy Reklamcı | Dijital Baskı, Matbaa ve Folyo</title>
+    <meta name="description" content="Bakırköy'de dijital baskı, folyo, branda, afiş, matbaa, kartvizit, broşür ve uyarı levhası hizmetleri. Ataköy, Yeşilköy ve Florya'ya tasarım ve uygulama.">
     <link rel="canonical" href="https://valexira.com/bakirkoy-reklamci">
     <meta name="robots" content="index, follow">
 
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="apple-touch-icon" href="/images/team-9.png">
 
-  <meta property="og:title" content="Bakırköy Reklamcı | Folyo, Branda ve Dijital Baskı Hizmetleri">
-  <meta property="og:description" content="Bakırköy'de vitrin giydirme, cam folyo, dijital baskı, branda ve kurumsal reklam çözümleri.">
+  <meta property="og:title" content="Bakırköy Reklamcı | Dijital Baskı, Matbaa ve Folyo">
+  <meta property="og:description" content="Bakırköy'de dijital baskı, folyo, branda, afiş, matbaa, kartvizit, broşür ve uyarı levhası çözümleri.">
   <meta property="og:image" content="https://valexira.com/images/team-9.png">
   <meta property="og:url" content="https://valexira.com/bakirkoy-reklamci">
   <meta property="og:type" content="website">
@@ -526,6 +526,21 @@
 .bk-pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:28px}
 .bk-pills a{font-size:.78rem;font-weight:700;text-decoration:none;color:rgba(255,255,255,.7);padding:7px 16px;border-radius:50px;border:1px solid rgba(255,255,255,.14);transition:.25s}
 .bk-pills a:hover{border-color:#00f2fe;color:#00f2fe}
+.bk-carousel{position:relative;margin-top:clamp(30px,5vw,52px)}
+.bk-carousel__head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:18px}
+.bk-carousel__head h2{margin-bottom:4px}
+.bk-carousel__head p{margin:0;max-width:620px;font-size:.88rem}
+.bk-carousel__controls{display:flex;gap:10px;flex-shrink:0}
+.bk-carousel__control{width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,242,254,.45);background:rgba(0,242,254,.07);color:#00f2fe;font-size:1.5rem;line-height:1;cursor:pointer;transition:.25s}
+.bk-carousel__control:hover,.bk-carousel__control:focus-visible{background:#00f2fe;color:#09001d;outline:none}
+.bk-carousel__track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 0 10px}
+.bk-carousel__track::-webkit-scrollbar{display:none}
+.bk-carousel__slide{position:relative;flex:0 0 min(82%,760px);margin:0;overflow:hidden;border-radius:20px;border:1px solid rgba(255,255,255,.12);background:#09091a;scroll-snap-align:center}
+.bk-carousel__slide img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.bk-carousel__caption{position:absolute;inset:auto 0 0;padding:42px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.92));color:#fff;font-size:.86rem;font-weight:700;line-height:1.45}
+.bk-carousel__dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.bk-carousel__dot{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.28);cursor:pointer}
+.bk-carousel__dot[aria-current="true"]{background:#E1306C;transform:scale(1.25)}
 .bk-head{margin-bottom:30px;max-width:720px}
 .bk-row{display:grid;grid-template-columns:90px 1fr auto;gap:18px;align-items:start;padding:24px 8px;border-top:1px solid rgba(255,255,255,.08)}
 .bk-row:last-child{border-bottom:1px solid rgba(255,255,255,.08)}
@@ -549,6 +564,12 @@
 .bk-trio>div{padding:26px;border-right:1px solid rgba(255,255,255,.08)}
 .bk-trio>div:last-child{border:none}
 .bk-trio p{margin:0;font-size:.88rem}
+.bk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.bk-card{padding:24px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(255,255,255,.025)}
+.bk-card h3{color:#00f2fe;font-size:1.05rem}
+.bk-card:nth-child(even) h3{color:#E1306C}
+.bk-card p{margin:0;font-size:.88rem}
+.bk-note{margin-top:22px;padding:18px 20px;border-left:3px solid #00f2fe;background:rgba(0,242,254,.05);font-size:.88rem}
 .bk-sector{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .bk-sector>div{padding:6px 0 6px 18px;border-left:3px solid #E1306C}
 .bk-sector>div:nth-child(even){border-color:#00f2fe}
@@ -570,23 +591,64 @@
 .bk-faq details p{padding:0 4px 18px;margin:0;font-size:.9rem}
 .bk-cta{border-left:4px solid #E1306C;padding:clamp(26px,5vw,48px);background:linear-gradient(90deg,rgba(225,48,108,.12),transparent);border-radius:0 22px 22px 0}
 .bk-cta .bk-btns{justify-content:flex-start}
-@media(max-width:800px){.bk-split,.bk-trio,.bk-sector,.bk-areas{grid-template-columns:1fr}.bk-trio>div{border-right:none;border-bottom:1px solid rgba(255,255,255,.08)}.bk-row{grid-template-columns:60px 1fr}.bk-tags{display:none}.bk-num{font-size:2rem}}
+@media(max-width:800px){.bk-split,.bk-trio,.bk-grid,.bk-sector,.bk-areas{grid-template-columns:1fr}.bk-trio>div{border-right:none;border-bottom:1px solid rgba(255,255,255,.08)}.bk-row{grid-template-columns:60px 1fr}.bk-tags{display:none}.bk-num{font-size:2rem}}
 @media(max-width:600px){.bk-tw{border:none;overflow:visible}.bk table{min-width:0;display:block}.bk thead{display:none}.bk tbody,.bk tr,.bk td{display:block}.bk tr{border:1px solid rgba(255,255,255,.12);border-radius:14px;margin-bottom:12px;padding:6px 0}.bk td{border:none;padding:8px 16px}.bk td::before{content:attr(data-label);display:block;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:#00f2fe;margin-bottom:2px}.bk td:first-child{font-size:1rem}.bk td:first-child::before{display:none}}
-@media(max-width:480px){.bk-btns a{width:100%;max-width:300px;text-align:center}}
+@media(max-width:800px){.bk-carousel__slide{flex-basis:72%}}
+@media(max-width:480px){.bk-btns a{width:100%;max-width:300px;text-align:center}.bk-carousel__head{align-items:flex-start;flex-direction:column}.bk-carousel__slide{flex-basis:92%}.bk-carousel__controls{align-self:flex-end}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Bakırköy'de montaj hizmeti veriyor musunuz?", "acceptedAnswer": {"@type": "Answer", "text": "Montaj gereken vitrin, cam ve cephe işlerinde ölçü ve tasarım bilgileri netleştikten sonra adreste uygulama yapıyoruz. Bakırköy merkez, Ataköy, Yeşilköy ve Florya çevresine hizmet veriyoruz."}}, {"@type": "Question", "name": "Mağaza vitrini için hangi folyo seçilmeli?", "acceptedAnswer": {"@type": "Answer", "text": "Dışarıdan görsel, içeriden görüş istiyorsanız one way vision uygundur. Tam renkli logo veya kampanya için folyo baskı, gizlilik içinse kumlu folyo tercih edilir."}}, {"@type": "Question", "name": "Branda baskı ölçüsü nasıl belirlenir?", "acceptedAnswer": {"@type": "Answer", "text": "Ölçü, asılacağı cephe veya çerçeve genişliğine göre belirlenir. Kenar, ilik ve montaj detayı yerleşim alanına göre planlanır."}}, {"@type": "Question", "name": "Camlara folyo kaplama kaç adımda tamamlanır?", "acceptedAnswer": {"@type": "Answer", "text": "Süreç ölçü, tasarım onayı, baskı ve uygulama olmak üzere dört adımdan oluşur. Süre ürün türüne ve cam sayısına göre değişir."}}, {"@type": "Question", "name": "Kendi hazırladığım tasarımı gönderebilir miyim?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Dosyanızı baskı ölçüsü, çözünürlük ve renk açısından kontrol ediyoruz. Hazır tasarımınız yoksa logo ve içeriğinize göre hazırlıyoruz."}}, {"@type": "Question", "name": "Kumlu folyo klinik ve ofislerde kullanılır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. Toplantı odası, muayene odası ve ofis bölmelerinde mahremiyet sağlar. Logo veya desen kesimiyle markaya uyarlanabilir."}}, {"@type": "Question", "name": "Bakırköy reklam fiyatları nasıl hesaplanır?", "acceptedAnswer": {"@type": "Answer", "text": "Fiyat; ürün türü, ölçü, adet, malzeme, tasarım ve uygulama şartlarına göre belirlenir. Ürün ve yaklaşık ölçüyü paylaşırsanız net teklif veririz."}}]}</script>
 <div class="bk">
 
         <section class="wrap bk-hero">
             <span class="cat-label lc">Bakırköy · Ataköy · Yeşilköy · Florya</span>
-            <h1>Bakırköy Reklamcı: Vitrin, Folyo ve Baskı Çözümleri</h1>
-            <p>Bakırköy'deki mağaza, klinik, ofis ve kafelere <strong>vitrin giydirme</strong>, <strong>cam folyo</strong>, <strong>branda</strong>, afiş, tasarım ve baskı hizmetleri sunuyoruz. Ölçü ve tasarım bilgileri netleştikten sonra, montaj gereken işleri adreste tamamlıyoruz.</p>
+            <h1>Bakırköy Reklamcı: Dijital Baskı, Matbaa ve Folyo</h1>
+            <p>Bakırköy'deki mağaza, klinik, ofis, kafe ve toptan satış işletmelerine <strong>dijital baskı</strong>, <strong>folyo baskı</strong>, <strong>cam kaplama</strong>, branda, afiş, tabela, kurumsal matbaa ve uyarı levhası hizmetleri sunuyoruz. Ölçü, yüzey ve kullanım amacı netleştikten sonra tasarım, baskı ve montaj kapsamını ayrı ayrı planlıyoruz.</p>
             <p style="margin-top:16px;font-size:.9rem;">İlgili hizmetler: <a href="/folyo-baski">Folyo baskı</a>, <a href="/branda-baski">Branda baskı</a>, <a href="/afis-baski">Afiş baskı</a>, <a href="/matbaa">Matbaa</a> ve <a href="/levha">Levha</a>.</p>
             <div class="bk-btns">
                 <a class="btn-outline btn-cyan" href="https://wa.me/905427412994?text=Merhaba%2C%20Bak%C4%B1rk%C3%B6y%20i%C3%A7in%20bask%C4%B1%20ve%20reklam%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp'tan Teklif Al</a>
                 <a class="btn-outline btn-pink" href="#baski">Branda ve Afiş</a>
             </div>
-            <nav class="bk-pills" aria-label="Sayfa içi bağlantılar"><a href="#vitrin">Vitrin ve Cam</a><a href="#folyo-rehberi">Folyo Rehberi</a><a href="#baski">Branda ve Afiş</a><a href="#matbaa">Matbaa</a><a href="#surec">Süreç</a><a href="#sss">SSS</a></nav>
+            <nav class="bk-pills" aria-label="Sayfa içi bağlantılar"><a href="#vitrin">Vitrin ve Cam</a><a href="#folyo-rehberi">Folyo Rehberi</a><a href="#baski">Dijital Baskı</a><a href="#matbaa">Matbaa</a><a href="#uyari-levha">Uyarı Levhaları</a><a href="#surec">Süreç</a><a href="#sss">SSS</a></nav>
+        </section>
+
+        <hr class="neon">
+
+        <section class="wrap bk-sec" aria-labelledby="bakirkoy-galeri-h">
+            <div class="bk-carousel">
+                <div class="bk-carousel__head">
+                    <div>
+                        <h2 id="bakirkoy-galeri-h">Bakırköy Reklam Uygulama Örnekleri</h2>
+                        <p>Vitrin, cam, tabela, branda ve mağaza içi reklam uygulamalarına ait örnek görseller.</p>
+                    </div>
+                    <div class="bk-carousel__controls">
+                        <button class="bk-carousel__control" type="button" data-carousel-prev aria-label="Önceki görsel">‹</button>
+                        <button class="bk-carousel__control" type="button" data-carousel-next aria-label="Sonraki görsel">›</button>
+                    </div>
+                </div>
+                <div class="bk-carousel__track" data-carousel-track tabindex="0" aria-label="Bakırköy uygulama görsel carousel'i">
+                    <figure class="bk-carousel__slide">
+                        <img src="images/AABkmLf1wsCgal0EFdJl7SVCdi6T_DWZ.webp" alt="Çoklu mağaza vitrinlerinde tabela ve cam reklam uygulaması" width="1024" height="768" loading="lazy">
+                        <figcaption class="bk-carousel__caption">Çoklu vitrin ve cam reklam uygulaması</figcaption>
+                    </figure>
+                    <figure class="bk-carousel__slide">
+                        <img src="images/AABkmLcRBvHGY7MqDfw5HMizZG7kcX5S.webp" alt="Miss Poem mağaza vitrini için büyük tabela ve cam reklamı" width="819" height="768" loading="lazy">
+                        <figcaption class="bk-carousel__caption">Mağaza cephesi ve vitrin uygulama örneği</figcaption>
+                    </figure>
+                    <figure class="bk-carousel__slide">
+                        <img src="images/AABkmLdE2hda_mscNLycgdgpExis_K0k.webp" alt="Mağaza cephesine yerleştirilmiş kırmızı indirim branda baskısı" width="1024" height="768" loading="lazy">
+                        <figcaption class="bk-carousel__caption">Dış mekan duyuru branda baskısı</figcaption>
+                    </figure>
+                    <figure class="bk-carousel__slide">
+                        <img src="images/AABkmLe58BKFT5y2UHutPzrAOKLapyvs.webp" alt="Paket Chef catering için hazırlanan turuncu dış mekan reklam panosu" width="1081" height="768" loading="lazy">
+                        <figcaption class="bk-carousel__caption">Dış mekan reklam panosu örneği</figcaption>
+                    </figure>
+                    <figure class="bk-carousel__slide">
+                        <img src="images/AABkmLeJIA4Oo79V6VU4BciXo7mxf_Um.webp" alt="Mağaza içindeki Miss Poem indirim kampanyası için yerleştirilen baskılı stand" width="768" height="1024" loading="lazy">
+                        <figcaption class="bk-carousel__caption">Mağaza içi kampanya standı baskı örneği</figcaption>
+                    </figure>
+                </div>
+                <div class="bk-carousel__dots" data-carousel-dots aria-label="Carousel sayfa seçimi"></div>
+            </div>
         </section>
 
         <hr class="neon">
@@ -617,26 +679,49 @@
         <section class="wrap bk-sec" id="baski" aria-labelledby="baski-h">
             <div class="bk-split">
                 <div>
-                    <h2 id="baski-h">Bakırköy Branda Baskı ve Afiş Baskı</h2>
-                    <p>Açılış, indirim dönemi veya cephe tanıtımı için <strong>branda baskı</strong>; iç mekân kampanyaları için <strong>afiş baskı</strong> hazırlıyoruz. Ölçüyü asılacak alana göre belirliyor, montaj planını önceden netleştiriyoruz.</p>
-                    <p>Hazır dosyanız varsa baskıya uygunluğunu kontrol ediyor, yoksa içeriğinizden tasarım çıkarıyoruz.</p>
+                    <h2 id="baski-h">Bakırköy Dijital Baskı Ürünleri</h2>
+                    <p>Mağaza, etkinlik, şantiye ve dış mekan projeleri için <strong>Bakırköy dijital baskı</strong> hizmetinde afiş, branda, vinil, folyo, roll-up ve banner ürünlerini yüzey, ölçü ve kullanım süresine göre planlıyoruz.</p>
+                    <p>Hazır dosyanız varsa baskıya uygunluğunu kontrol ediyor, tasarımınız yoksa logo ve kampanya içeriğinize göre görsel hazırlıyoruz.</p>
                 </div>
-                <div class="bk-panel" role="list" aria-label="Geniş format ürünleri"><ul>
-                    <li>Cephe ve açılış brandaları</li><li>Kampanya afişi ve poster</li><li>Roll-up ve X-banner</li><li>PVC, dekota ve alüminyum levha</li><li>Tabela ve yönlendirme baskıları</li>
+                <div class="bk-panel" role="list" aria-label="Dijital baskı ürünleri"><ul>
+                    <li>Branda ve vinil baskı</li><li>Afiş, poster ve kampanya baskısı</li><li>Folyo ve cam baskısı</li><li>Roll-up, X-banner ve banner</li><li>PVC, dekota ve alüminyum levha</li>
                 </ul></div>
             </div>
+            <div class="bk-grid">
+                <article class="bk-card"><h3>Bakırköy Branda Baskı</h3><p>Cephe, açılış, şantiye ve etkinlik için ölçüye göre branda baskı; kenar, ilik ve montaj detayı yüzeye göre belirlenir.</p></article>
+                <article class="bk-card"><h3>Bakırköy Afiş Baskı</h3><p>Mağaza içi, kampanya ve etkinlik afişleri için kağıt veya dış mekan malzemesi; baskı boyutu ve kullanım alanına göre seçilir.</p></article>
+                <article class="bk-card"><h3>Bakırköy Folyo Baskı</h3><p>Vitrin, cam, kapı, duvar ve uygun yüzeylerde tam renk folyo baskı; one way vision, kumlu folyo ve örtücü folyo seçenekleriyle hazırlanır.</p></article>
+                <article class="bk-card"><h3>Roll-up ve Banner Baskı</h3><p>Fuar, mağaza içi ve organizasyonlar için roll-up, X-banner ve banner sistemi ölçüsüne uygun baskı hazırlanır.</p></article>
+            </div>
+            <p class="bk-note">Dijital baskı malzeme, ölçü ve uygulama seçeneklerini ayrıntılı incelemek için <a class="tl" href="/dijital-baski">dijital baskı hizmetlerimiz</a> sayfasını ziyaret edebilirsiniz.</p>
         </section>
 
         <hr class="neon">
 
         <section class="wrap bk-sec" id="matbaa" aria-labelledby="matbaa-h">
-            <div class="bk-head"><h2 id="matbaa-h">Kartvizit, Broşür ve Magnet Baskı</h2><p>İletişim bilgileriniz her temasta kurumsal görünsün.</p></div>
-            <div class="bk-trio">
-                <div><h3>Kartvizit Baskı</h3><p>Farklı kâğıt ve yüzey seçenekleriyle marka kimliğinize uygun kartvizitler.</p></div>
-                <div><h3>Broşür Baskı</h3><p>Tek yaprak veya kırımlı broşürler; dağıtım şekline uygun kâğıt önerisi.</p></div>
-                <div><h3>Magnet Baskı</h3><p>Servis aracı ve saha ekipleri için renkli, pratik tanıtım magnetleri.</p></div>
+            <div class="bk-head"><h2 id="matbaa-h">Bakırköy Matbaa Ürünleri</h2><p>Kurumsal iletişim, satış ve dağıtım ihtiyaçlarınız için kartvizit, broşür, etiket, sticker, magnet ve fiyat listesi baskıları.</p></div>
+            <div class="bk-grid">
+                <article class="bk-card"><h3>Bakırköy Kartvizit Baskı</h3><p>Logo, iletişim bilgileri ve kurumsal renklerle çift taraflı kartvizit; kâğıt gramajı, kaplama ve yüzey seçeneğine göre hazırlanır.</p></article>
+                <article class="bk-card"><h3>Bakırköy Broşür Baskı</h3><p>Tek yaprak, bifold veya trifold broşür; ürün tanıtımı, hizmet bilgisi ve dağıtım amacına uygun kâğıt ve düzen seçilir.</p></article>
+                <article class="bk-card"><h3>Fiyat Listesi ve Katalog Baskı</h3><p>Güncel ürün ve fiyat bilgileriniz için okunaklı fiyat listesi, katalog ve kurumsal tanıtım dokümanları hazırlanır.</p></article>
+                <article class="bk-card"><h3>Etiket ve Sticker Baskı</h3><p>Ürün, paketleme, barkod ve sevkiyat etiketleri için ölçü, yüzey, yapışkan tipi ve özel kesim bilgileri belirlenir.</p></article>
+                <article class="bk-card"><h3>Magnet Baskı</h3><p>Servis aracı, saha ekibi ve müşteri iletişimi için ölçüye göre araç magneti veya kurumsal magnet baskısı hazırlanır.</p></article>
+                <article class="bk-card"><h3>El İlanı ve Davetiye Baskı</h3><p>Mağaza kampanyaları, açılışlar ve özel etkinlikler için ölçü, kâğıt ve adet bilgisine göre el ilanı veya davetiye baskısı yapılır.</p></article>
             </div>
-            <p style="margin-top:18px;font-size:.88rem;">Güvenlik ve iş sağlığı ihtiyacı için <a class="tl" href="levha">uyarı levhası</a> ve kroki desteği de sunuyoruz.</p>
+            <p class="bk-note"><a class="tl" href="/matbaa">Bakırköy matbaa hizmetleri</a> için tasarım, kâğıt, kaplama, kesim ve adet seçeneklerini birlikte planlıyoruz.</p>
+        </section>
+
+        <hr class="neon">
+
+        <section class="wrap bk-sec" id="uyari-levha" aria-labelledby="uyari-h">
+            <div class="bk-head"><h2 id="uyari-h">Bakırköy Uyarı Levhası ve İş Güvenliği Levhaları</h2><p>İşveren veya iş güvenliği sorumlusunun belirlediği metin, sembol ve ölçüye göre yangın, acil çıkış, uyarı ve yönlendirme levhalarını iç/dış mekan kullanımına uygun malzemeyle hazırlıyoruz.</p></div>
+            <div class="bk-grid">
+                <article class="bk-card"><h3>Yangın ve Acil Çıkış Levhaları</h3><p>Yangın alarmı, söndürme ekipmanı, acil çıkış, kaçış yönü ve tahliye bilgileri için ölçüye göre levha baskısı hazırlanır.</p></article>
+                <article class="bk-card"><h3>İş Güvenliği Uyarı Levhaları</h3><p>Koruyucu donanım, ekipman, yetki ve tehlike uyarıları için okunaklı, dayanıklı levha ve iş güvenliği yönlendirmeleri.</p></article>
+                <article class="bk-card"><h3>Yönlendirme ve Tahliye Levhaları</h3><p>Kat, kapı, depo, üretim alanı, güvenli bölge ve tahliye yönü için yönlendirme levhaları ve acil durum kroki baskıları.</p></article>
+                <article class="bk-card"><h3>Özel Ölçü Levha ve Montaj</h3><p>Standart ölçülerin yanı sıra yüzeye göre özel ölçü levha; gerekirse montaj ve yerinde uygulama planlanır.</p></article>
+            </div>
+            <p class="bk-note">Levha metni, sembol ve ölçü; iş güvenliği sorumlusu veya ilgili uzman tarafından onaylanmalıdır. Baskı, verilen bilgilere göre hazırlanır. Ayrıntılar için <a class="tl" href="/levha">levha hizmetleri</a> sayfasını inceleyebilirsiniz.</p>
         </section>
 
         <hr class="neon">
@@ -743,7 +828,7 @@
     <div class="v-footer-flex">
 
         <div class="v-footer-col v-footer-col--wide">
-            <img src="/images/team-9.png" alt="Valexira Dijital Logo" class="v-footer-logo" loading="lazy" width="180">
+            <img src="images/team-9.png" alt="Valexira Dijital Logo" class="v-footer-logo" loading="lazy" decoding="async" width="180" height="69">
             <p class="v-footer-desc">
                 Profesyonel <strong>grafik tasarım</strong>, yüksek kaliteli <strong>dijital baskı</strong> ve kurumsal <strong>matbaa</strong> çözümleriyle markanızı geleceğe taşıyoruz.
             </p>
@@ -775,11 +860,11 @@
             <ul class="v-footer-list v-footer-list--sm">
                 <li><a class="v-footer-link" href="/aksaray-reklamci">Aksaray</a></li>
                 <li><a class="v-footer-link" href="/bagcilar-reklamci">Bağcılar</a></li>
-                <li><a class="v-footer-link" href="/zeytinburnu-reklamci">Zeytinburnu</a></li>
+                <li><a class="v-footer-link" href="/besiktas-reklamci">Beşiktaş</a></li>
                 <li><a class="v-footer-link" href="/bakirkoy-reklamci">Bakırköy</a></li>
                 <li><a class="v-footer-link" href="/esenler-reklamci">Esenler</a></li>
                 <li><a class="v-footer-link" href="/ikitelli-reklamci">İkitelli</a></li>
-                <li><a class="v-footer-link" href="/kadikoy-reklamci">Kadıköy</a></li>
+                <li><a class="v-footer-link" href="/mecidiyekoy-reklamci">Mecidiyeköy</a></li>
                 <li><a class="v-footer-link" href="/sirinevler-reklamci">Şirinevler</a></li>
             </ul>
         </nav>
@@ -811,6 +896,56 @@ document.addEventListener('click', function(e) {
         btn.setAttribute('aria-expanded','false');
     }
 });
+
+(function() {
+    var track = document.querySelector('[data-carousel-track]');
+    var slides = track ? Array.prototype.slice.call(track.querySelectorAll('.bk-carousel__slide')) : [];
+    var dotsWrap = document.querySelector('[data-carousel-dots]');
+    var prev = document.querySelector('[data-carousel-prev]');
+    var next = document.querySelector('[data-carousel-next]');
+    if (!track || !slides.length || !dotsWrap) return;
+
+    slides.forEach(function(slide, index) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'bk-carousel__dot';
+        dot.setAttribute('aria-label', (index + 1) + '. görsele git');
+        dot.addEventListener('click', function() {
+            slide.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        });
+        dotsWrap.appendChild(dot);
+    });
+
+    var dots = Array.prototype.slice.call(dotsWrap.querySelectorAll('.bk-carousel__dot'));
+    function updateDots() {
+        var trackRect = track.getBoundingClientRect();
+        var trackCenter = trackRect.left + trackRect.width / 2;
+        var closest = 0;
+        var distance = Infinity;
+        slides.forEach(function(slide, index) {
+            var slideRect = slide.getBoundingClientRect();
+            var slideCenter = slideRect.left + slideRect.width / 2;
+            var nextDistance = Math.abs(trackCenter - slideCenter);
+            if (nextDistance < distance) {
+                distance = nextDistance;
+                closest = index;
+            }
+        });
+        dots.forEach(function(dot, index) {
+            dot.setAttribute('aria-current', index === closest ? 'true' : 'false');
+        });
+    }
+    function move(direction) {
+        var current = dots.findIndex(function(dot) { return dot.getAttribute('aria-current') === 'true'; });
+        var target = current < 0 ? 0 : (current + direction + slides.length) % slides.length;
+        slides[target].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    }
+    if (prev) prev.addEventListener('click', function() { move(-1); });
+    if (next) next.addEventListener('click', function() { move(1); });
+    track.addEventListener('scroll', updateDots, { passive: true });
+    window.addEventListener('resize', updateDots);
+    updateDots();
+})();
 </script>
 </body>
 </html>

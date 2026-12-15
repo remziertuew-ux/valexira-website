@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 
-    <title>Aksaray Reklamcı | Folyo, Dijital Baskı ve Vitrin Reklamı</title>
-    <meta name="description" content="Aksaray reklamcı arayan işletmelere folyo kaplama, cam reklamı, branda, afiş, kartvizit ve kurumsal baskı hizmetleri. Fatih, Beyazıt ve Laleli'ye yerinde uygulama.">
+    <title>Aksaray Reklamcı | Folyo, Cam Kaplama ve Matbaa | Valexira</title>
+    <meta name="description" content="Aksaray reklamcı hizmeti: folyo, cam kaplama, tabela, branda, dijital baskı ve matbaa. Aksaray, Laleli, Beyazıt ve çevresi için ölçüye göre teklif.">
     <link rel="canonical" href="https://valexira.com/aksaray-reklamci">
     <meta name="robots" content="index, follow">
 
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="apple-touch-icon" href="/images/team-9.png">
 
-    <meta property="og:title" content="Aksaray Reklamcı | Folyo, Dijital Baskı ve Vitrin Reklamı">
-    <meta property="og:description" content="Aksaray'da vitrin folyosu, cam reklamı, dijital baskı, branda ve kurumsal reklam çözümleri.">
+    <meta property="og:title" content="Aksaray Reklamcı | Folyo, Cam Kaplama ve Matbaa | Valexira">
+    <meta property="og:description" content="Aksaray'da folyo, cam kaplama, tabela, branda, dijital baskı ve matbaa hizmetleri.">
     <meta property="og:image" content="https://valexira.com/images/team-9.png">
     <meta property="og:url" content="https://valexira.com/aksaray-reklamci">
     <meta property="og:type" content="website">
@@ -416,6 +416,44 @@
         .cat-header h2 { font-size: clamp(1.4rem,3.2vw,2.2rem); font-weight: 900; margin: 0 0 8px; }
         .cat-header > p { color: rgba(255,255,255,0.52); font-size: 0.9rem; margin: 0; }
 
+        /* ── AKSARAY UYGULAMA GALERİSİ ── */
+        .aksaray-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: clamp(14px, 2.5vw, 24px);
+        }
+        .aksaray-gallery__item {
+            position: relative;
+            margin: 0;
+            overflow: hidden;
+            border-radius: 18px;
+            border: 1px solid rgba(255,255,255,0.12);
+            background: rgba(255,255,255,0.03);
+        }
+        .aksaray-gallery__item img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            transition: transform 0.35s ease;
+        }
+        .aksaray-gallery__item:hover img { transform: scale(1.025); }
+        .aksaray-gallery__caption {
+            position: absolute;
+            inset: auto 0 0;
+            padding: 42px 18px 16px;
+            background: linear-gradient(transparent, rgba(0,0,0,0.92));
+            color: #fff;
+            font-size: clamp(0.76rem, 1.6vw, 0.88rem);
+            font-weight: 700;
+            line-height: 1.45;
+        }
+        @media (max-width: 700px) {
+            .aksaray-gallery { grid-template-columns: 1fr; }
+            .aksaray-gallery__item { border-radius: 14px; }
+        }
+
         /* ── HİZMET SATIRI ── */
         .svc-list { display: flex; flex-direction: column; }
         .svc-row {
@@ -727,11 +765,13 @@
 
         <!-- ── HERO ── -->
         <section class="hero-area wrap">
-            <h1>Aksaray Reklamcı<br>Merkezi İşletmeler İçin Etkili Reklam Çözümleri</h1>
+            <h1>Aksaray Reklamcı<br>Folyo, Cam Kaplama ve Dijital Baskı</h1>
             <p>
-                Mağaza, ofis ve işletmeler için <strong>folyo kaplama</strong>, cam reklamı,
-                branda, afiş, kurumsal baskı çözümleri hazırlıyoruz.
-                Tasarımdan uygulamaya kadar süreci ihtiyacınıza göre planlıyoruz.
+                Aksaray Meydanı çevresi, Laleli, Beyazıt ve Ordu Caddesi hattındaki mağaza,
+                ofis ve toptan satış işletmelerine <strong>folyo baskı</strong>, <strong>cam kaplama</strong>,
+                tabela, branda, afiş, broşür ve kartvizit hizmetleri sunuyoruz.
+                Yüzeyin kullanım amacı, ölçüsü ve uygulama erişimi belirlendikten sonra tasarım,
+                baskı ve montaj kapsamını ayrı ayrı planlıyoruz.
             </p>
             <p style="margin-top:16px;font-size:.9rem;">İlgili hizmetler: <a href="/folyo-baski">Folyo baskı</a>, <a href="/branda-baski">Branda baskı</a>, <a href="/afis-baski">Afiş baskı</a>, <a href="/matbaa">Matbaa</a> ve <a href="/levha">Levha</a>.</p>
             <div class="hero-btns">
@@ -747,6 +787,67 @@
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/></svg>
                      Çalışmaları Gör
                 </a>
+            </div>
+        </section>
+
+        <hr class="neon">
+
+        <!-- ── AKSARAY UYGULAMA GALERİSİ ── -->
+        <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="aksaray-galeri">
+            <div class="wrap">
+                <div class="cat-header">
+                    <span class="cat-label lp">Aksaray Uygulama Örnekleri</span>
+                    <h2 id="aksaray-galeri">Vitrin, Cam ve Cephe Çalışmaları</h2>
+                    <p>Mağaza vitrinleri, cam yüzeyleri ve dış mekan reklam uygulamalarına ait örnek görseller.</p>
+                </div>
+                <div class="aksaray-gallery">
+                    <figure class="aksaray-gallery__item">
+                        <img src="images/AABkmLf1wsCgal0EFdJl7SVCdi6T_DWZ.webp" alt="Çoklu mağaza vitrinlerinde uygulanmış tabela ve cam reklamları" width="1024" height="768" loading="lazy">
+                        <figcaption class="aksaray-gallery__caption">Çoklu vitrin ve cam reklam uygulaması</figcaption>
+                    </figure>
+                    <figure class="aksaray-gallery__item">
+                        <img src="images/AABkmLdE2hda_mscNLycgdgpExis_K0k.webp" alt="Mağaza cephesine yerleştirilmiş kırmızı indirim ve kapanış duyuru branda baskısı" width="1024" height="768" loading="lazy">
+                        <figcaption class="aksaray-gallery__caption">Dış mekan duyuru branda baskısı örneği</figcaption>
+                    </figure>
+                    <figure class="aksaray-gallery__item">
+                        <img src="images/AABkmLewAsQ4ezJCnl9hhzUM4sc-MxwS.webp" alt="Mağaza vitrininde sergilenen peruk ve afro beauty reklam görselleri" width="1024" height="768" loading="lazy">
+                        <figcaption class="aksaray-gallery__caption">Vitrin camı ve ürün reklam uygulaması</figcaption>
+                    </figure>
+                    <figure class="aksaray-gallery__item">
+                        <img src="images/AABkmLcRBvHGY7MqDfw5HMizZG7kcX5S.webp" alt="Miss Poem mağaza vitrini için uygulanan büyük tabela ve cam reklamı" width="819" height="768" loading="lazy">
+                        <figcaption class="aksaray-gallery__caption">Mağaza cephesi ve vitrin uygulama örneği</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <hr class="neon">
+
+        <!-- ── AKSARAY YÜZEY VE UYGULAMA ── -->
+        <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="aksaray-plan">
+            <div class="wrap">
+                <div class="cat-header">
+                    <span class="cat-label lc">Aksaray'a Özel Çalışma Planı</span>
+                    <h2 id="aksaray-plan">Aksaray'daki İşyerleri İçin Yüzey ve Uygulama Planı</h2>
+                    <p>Aksaray'ın yoğun yaya trafiği ve çevredeki ticaret hatları, vitrin ile tabela görünürlüğünü ön plana çıkarır. Proje başlamadan önce yüzey fotoğrafı, ölçü ve erişim bilgisi alınır.</p>
+                </div>
+                <div class="matbaa-grid">
+                    <div class="matbaa-item">
+                        <span class="matbaa-num">01</span>
+                        <h3>Vitrin ve cam yüzeyleri</h3>
+                        <p>Mağaza vitrini, showroom camı veya ofis bölmesi için one way vision, kumlu folyo ve tam kapama folyo seçeneklerini camın kullanım amacıyla eşleştiriyoruz.</p>
+                    </div>
+                    <div class="matbaa-item">
+                        <span class="matbaa-num">02</span>
+                        <h3>Cephe, tabela ve dış mekan</h3>
+                        <p>Metal cephe, panel, branda ve tabela için yüzeyin yapısı, rüzgar etkisi, montaj noktası ve kullanım süresi birlikte değerlendirilir.</p>
+                    </div>
+                    <div class="matbaa-item">
+                        <span class="matbaa-num">03</span>
+                        <h3>Ölçü, teslimat ve montaj</h3>
+                        <p>Baskı üretimi merkezimizde hazırlanır. Aksaray'daki uygulama adresi, iş günü, erişim şartı ve yüksekliği önceden netleştirilerek montaj randevusu planlanır.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -824,6 +925,37 @@
 
         <hr class="neon">
 
+        <!-- ── AKSARAY'DA PLANLANAN İŞLER ── -->
+        <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="aksaray-isler">
+            <div class="wrap">
+                <div class="cat-header">
+                    <span class="cat-label lp">Aksaray'da Hizmet Kapsamı</span>
+                    <h2 id="aksaray-isler">Aksaray'da Yapılan İş Türleri</h2>
+                    <p>Aksaray'daki işletmeler için planlanan işlerde yüzey, ölçü, malzeme ve uygulama bilgileri birlikte değerlendirilir.</p>
+                </div>
+                <div class="other-grid">
+                    <div class="other-item oc">
+                        <h3>Mağaza vitrini ve cam uygulaması</h3>
+                        <p>Vitrin ölçüsü, camın içeri görünürlüğü ve kampanya süresine göre one way vision, kumlu folyo veya tam kapama folyo seçilebilir.</p>
+                    </div>
+                    <div class="other-item op">
+                        <h3>Cephe, tabela ve branda baskısı</h3>
+                        <p>Yüzeyin yapısı ve kullanım süresine göre tabela, cephe folyosu veya branda baskısı için malzeme ve montaj yöntemi belirlenir.</p>
+                    </div>
+                    <div class="other-item oc">
+                        <h3>Matbaa ve kurumsal baskı</h3>
+                        <p>Afiş, broşür, kartvizit, etiket, sticker ve roll-up ürünleri için ölçü, adet, kâğıt veya malzeme seçimi işin kullanım amacıyla planlanır.</p>
+                    </div>
+                    <div class="other-item op">
+                        <h3>Yönlendirme ve iş güvenliği levhaları</h3>
+                        <p>İç mekân yönlendirme, acil çıkış, uyarı ve güvenlik levhalarında metin, ölçü ve yüzeye uygun malzeme birlikte belirlenir.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="neon">
+
         <!-- ── DİJİTAL BASKI & BRANDA ── -->
         <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="dijital-baslik">
             <div class="wrap">
@@ -847,6 +979,35 @@
                                 <rect x="6" y="14" width="12" height="8"/>
                             </svg>
                             <span style="font-size:0.72rem;color:rgba(0,242,254,0.4);letter-spacing:0.12em;text-transform:uppercase;font-weight:700;">Solvent Baskı · Geniş Format · Branda</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="neon">
+
+        <!-- ── AKSARAY FİYATLANDIRMA ── -->
+        <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="aksaray-fiyat">
+            <div class="wrap">
+                <div class="feature-split">
+                    <div class="feature-text">
+                        <span class="cat-label lc">Aksaray'a Özel Teklif</span>
+                        <h2 id="aksaray-fiyat">Aksaray Folyo, Cam ve Dijital Baskı Fiyatlandırması</h2>
+                        <p>Fiyat; yüzey ölçüsü, baskı adedi, malzeme türü, tasarım ihtiyacı, uygulama yüksekliği ve montaj erişimiyle belirlenir. Aynı ölçüdeki farklı malzemeler kullanım süresi ve dış mekân dayanıklılığı açısından farklı fiyatlandırılabilir.</p>
+                        <ul class="feature-checklist">
+                            <li>Yaklaşık ölçü ve yüzey fotoğrafı</li>
+                            <li>İç veya dış mekân kullanım amacı</li>
+                            <li>Tek veya çoklu yüzey/adet bilgisi</li>
+                            <li>Tasarım, baskı ve montaj kapsamı</li>
+                        </ul>
+                    </div>
+                    <div class="feature-visual" aria-hidden="true">
+                        <div class="feature-visual-inner">
+                            <svg width="68" height="68" viewBox="0 0 24 24" fill="none" stroke="rgba(225,48,108,0.55)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                            <span style="font-size:0.72rem;color:rgba(225,48,108,0.55);letter-spacing:0.12em;text-transform:uppercase;font-weight:700;">Ölçü · Malzeme · Adet · Uygulama</span>
                         </div>
                     </div>
                 </div>
@@ -1108,7 +1269,7 @@
     <div class="v-footer-flex">
 
         <div class="v-footer-col v-footer-col--wide">
-            <img src="/images/team-9.png" alt="Valexira Dijital Logo" class="v-footer-logo" loading="lazy" width="180">
+            <img src="images/team-9.png" alt="Valexira Dijital Logo" class="v-footer-logo" loading="lazy" decoding="async" width="180" height="69">
             <p class="v-footer-desc">
                 Profesyonel <strong>grafik tasarım</strong>, yüksek kaliteli <strong>dijital baskı</strong> ve kurumsal <strong>matbaa</strong> çözümleriyle markanızı geleceğe taşıyoruz.
             </p>
@@ -1140,11 +1301,11 @@
             <ul class="v-footer-list v-footer-list--sm">
                 <li><a class="v-footer-link" href="/aksaray-reklamci">Aksaray</a></li>
                 <li><a class="v-footer-link" href="/bagcilar-reklamci">Bağcılar</a></li>
-                <li><a class="v-footer-link" href="/zeytinburnu-reklamci">Zeytinburnu</a></li>
+                <li><a class="v-footer-link" href="/besiktas-reklamci">Beşiktaş</a></li>
                 <li><a class="v-footer-link" href="/bakirkoy-reklamci">Bakırköy</a></li>
                 <li><a class="v-footer-link" href="/esenler-reklamci">Esenler</a></li>
                 <li><a class="v-footer-link" href="/ikitelli-reklamci">İkitelli</a></li>
-                <li><a class="v-footer-link" href="/kadikoy-reklamci">Kadıköy</a></li>
+                <li><a class="v-footer-link" href="/mecidiyekoy-reklamci">Mecidiyeköy</a></li>
                 <li><a class="v-footer-link" href="/sirinevler-reklamci">Şirinevler</a></li>
             </ul>
         </nav>
@@ -1176,6 +1337,7 @@ document.addEventListener('click', function(e) {
         btn.setAttribute('aria-expanded','false');
     }
 });
+
 </script>
 </body>
 </html>

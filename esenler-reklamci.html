@@ -4,16 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
 
-    <title>Esenler Reklamcı | Dijital Baskı, Tabela ve Folyo Uygulama</title>
-    <meta name="description" content="Esenler reklamcı arayan işletmelere branda, tabela, afiş, folyo kaplama, cam reklamı, kartvizit ve kurumsal baskı hizmetleri. Valexira Dijital'den hızlı teklif ve profesyonel uygulama.">
+    <title>Esenler Reklamcı | Dijital Baskı, Matbaa ve Tabela</title>
+    <meta name="description" content="Esenler'de dijital baskı, folyo, branda, tabela, afiş, matbaa, kartvizit, broşür ve uyarı levhası hizmetleri. Davutpaşa, Menderes ve çevresine tasarım ve uygulama.">
     <link rel="canonical" href="https://valexira.com/esenler-reklamci">
     <meta name="robots" content="index, follow">
 
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="apple-touch-icon" href="/images/team-9.png">
 
-  <meta property="og:title" content="Esenler Reklamcı | Dijital Baskı, Tabela ve Folyo Uygulama">
-  <meta property="og:description" content="Esenler ve çevresinde tabela, branda, afiş, cam reklamı, folyo kaplama ve kurumsal baskı çözümleri.">
+  <meta property="og:title" content="Esenler Reklamcı | Dijital Baskı, Matbaa ve Tabela">
+  <meta property="og:description" content="Esenler'de dijital baskı, folyo, branda, tabela, afiş, matbaa, kartvizit, broşür ve uyarı levhası çözümleri.">
   <meta property="og:image" content="https://valexira.com/images/team-9.png">
   <meta property="og:url" content="https://valexira.com/esenler-reklamci">
   <meta property="og:type" content="website">
@@ -263,6 +263,37 @@
         .cat-header h2 { font-size:clamp(1.4rem,3.2vw,2.2rem);font-weight:900;margin:0 0 8px; }
         .cat-header > p { color:rgba(255,255,255,0.52);font-size:0.9rem;margin:0; }
 
+        .esenler-carousel { position:relative;margin-top:clamp(30px,5vw,52px); }
+        .esenler-carousel__head { display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:18px; }
+        .esenler-carousel__head h2 { margin-bottom:4px; }
+        .esenler-carousel__head p { margin:0;max-width:620px;font-size:.88rem; }
+        .esenler-carousel__controls { display:flex;gap:10px;flex-shrink:0; }
+        .esenler-carousel__control { width:44px;height:44px;border-radius:50%;border:1px solid rgba(0,242,254,.45);background:rgba(0,242,254,.07);color:#00f2fe;font-size:1.5rem;line-height:1;cursor:pointer;transition:.25s; }
+        .esenler-carousel__control:hover,.esenler-carousel__control:focus-visible { background:#00f2fe;color:#09001d;outline:none; }
+        .esenler-carousel__track { display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 0 10px; }
+        .esenler-carousel__track::-webkit-scrollbar { display:none; }
+        .esenler-carousel__slide { position:relative;flex:0 0 min(82%,760px);margin:0;overflow:hidden;border-radius:20px;border:1px solid rgba(255,255,255,.12);background:#09091a;scroll-snap-align:center; }
+        .esenler-carousel__slide img { display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover; }
+        .esenler-carousel__caption { position:absolute;inset:auto 0 0;padding:42px 18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.92));color:#fff;font-size:.86rem;font-weight:700;line-height:1.45; }
+        .esenler-carousel__dots { display:flex;justify-content:center;gap:8px;margin-top:14px; }
+        .esenler-carousel__dot { width:9px;height:9px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.28);cursor:pointer; }
+        .esenler-carousel__dot[aria-current="true"] { background:#E1306C;transform:scale(1.25); }
+        .esenler-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px; }
+        .esenler-card { padding:26px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(255,255,255,.03); }
+        .esenler-card h3 { color:#00f2fe; }
+        .esenler-card:nth-child(even) h3 { color:#E1306C; }
+        .esenler-card p { font-size:.88rem;color:rgba(255,255,255,.68);line-height:1.68;margin:0; }
+        .esenler-note { margin-top:22px;padding:18px 20px;border-left:3px solid #00f2fe;background:rgba(0,242,254,.05);font-size:.88rem;color:rgba(255,255,255,.75); }
+        .esenler-route { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px;counter-reset:route; }
+        .esenler-route__item { position:relative;min-height:240px;padding:28px 22px;border:1px solid rgba(255,255,255,.11);border-radius:22px;background:linear-gradient(145deg,rgba(0,242,254,.055),rgba(225,48,108,.035));counter-increment:route;overflow:hidden; }
+        .esenler-route__item::before { content:"0" counter(route);position:absolute;right:16px;top:8px;font-size:4.2rem;font-weight:900;line-height:1;color:rgba(255,255,255,.045); }
+        .esenler-route__item:nth-child(even) { border-color:rgba(225,48,108,.22); }
+        .esenler-route__label { display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#00f2fe;margin-bottom:18px; }
+        .esenler-route__item:nth-child(even) .esenler-route__label { color:#E1306C; }
+        .esenler-route__item h3 { font-size:1.02rem;margin-bottom:10px; }
+        .esenler-route__item p { font-size:.84rem;line-height:1.65;color:rgba(255,255,255,.68);margin:0 0 14px; }
+        .esenler-route__product { display:block;padding-top:13px;border-top:1px solid rgba(255,255,255,.09);font-size:.78rem;font-weight:700;color:#fff; }
+
         .svc-list { display:flex;flex-direction:column; }
         .svc-row { display:grid;grid-template-columns:48px 1fr auto;gap:0 22px;align-items:start;padding:22px 12px;border-bottom:1px solid rgba(255,255,255,0.055);border-radius:12px;transition:background 0.25s; }
         .svc-row:last-child { border-bottom:none; } .svc-row:hover { background:rgba(255,255,255,0.025); }
@@ -300,6 +331,9 @@
 
         .other-grid { display:grid;grid-template-columns:1fr 1fr;gap:20px; }
         @media (max-width:600px) { .other-grid { grid-template-columns:1fr; } }
+        @media (max-width:800px) { .esenler-carousel__slide { flex-basis:72%; } }
+        @media (max-width:900px) { .esenler-route { grid-template-columns:1fr 1fr; } }
+        @media (max-width:600px) { .esenler-grid { grid-template-columns:1fr; } }
         .other-item { padding:34px 28px;border-radius:18px;border:1px solid rgba(255,255,255,0.07);background:rgba(255,255,255,0.02);transition:0.3s;display:flex;flex-direction:column;gap:12px; }
         .other-item:hover { background:rgba(0,242,254,0.02);border-color:rgba(0,242,254,0.18); }
         .oi-icon { width:50px;height:50px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0; }
@@ -329,7 +363,7 @@
         hr.neon { border:none;height:1px;background:linear-gradient(to right,transparent,rgba(0,242,254,0.25),transparent);margin:0; }
         address { font-style:normal; }
         
-        @media (max-width:480px) { .hero-btns { flex-direction:column;align-items:center; } .btn-outline { width:100%;max-width:300px;text-align:center; } }
+        @media (max-width:480px) { .hero-btns { flex-direction:column;align-items:center; } .btn-outline { width:100%;max-width:300px;text-align:center; }.esenler-carousel__head { align-items:flex-start;flex-direction:column; }.esenler-carousel__slide { flex-basis:92%; }.esenler-carousel__controls { align-self:flex-end; }.esenler-route { grid-template-columns:1fr; } }
     </style>
 
     <script type="application/ld+json">
@@ -453,11 +487,13 @@
 
         <!-- HERO -->
         <section class="hero-area wrap">
-            <h1>Esenler Reklamcı<br>İşletmenizi Görünür Kılan Reklam Çözümleri</h1>
+            <h1>Esenler Reklamcı<br>Dijital Baskı, Matbaa ve Tabela</h1>
             <p>
-                Mağazanız, ofisiniz veya markanız için tasarım, baskı ve uygulamayı tek noktada
-                birleştiriyoruz. <strong>Branda</strong>, <strong>tabela</strong>, folyo,
-                cam reklamı, afiş ve kurumsal baskı çözümleriyle Esenler'de hızlı teklif sunuyoruz.
+                Esenler'deki mağaza, atölye, ofis, klinik ve toptan satış işletmelerine
+                <strong>dijital baskı</strong>, <strong>folyo baskı</strong>, <strong>branda</strong>,
+                <strong>tabela</strong>, afiş, kurumsal matbaa ve uyarı levhası hizmetleri sunuyoruz.
+                Davutpaşa, Menderes, Nişanca, Atışalanı ve çevrede tasarım, baskı ve uygulama kapsamını
+                yüzey, ölçü ve kullanım amacıyla birlikte planlıyoruz.
             </p>
             <p style="margin-top:16px;font-size:.9rem;">İlgili hizmetler: <a href="/folyo-baski">Folyo baskı</a>, <a href="/branda-baski">Branda baskı</a>, <a href="/afis-baski">Afiş baskı</a>, <a href="/matbaa">Matbaa</a> ve <a href="/levha">Levha</a>.</p>
             <div class="hero-btns">
@@ -478,56 +514,84 @@
 
         <hr class="neon">
 
-        <!-- FOLYO & CAM KAPLAMA -->
-        <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="folyo-baslik">
+        <!-- ESENLER UYGULAMA GALERİSİ -->
+        <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="esenler-galeri-h">
+            <div class="wrap">
+                <div class="esenler-carousel">
+                    <div class="esenler-carousel__head">
+                        <div>
+                            <h2 id="esenler-galeri-h">Esenler Reklam Uygulama Örnekleri</h2>
+                            <p>Vitrin, cam, tabela, branda ve mağaza içi reklam uygulamalarına ait örnek görseller.</p>
+                        </div>
+                        <div class="esenler-carousel__controls">
+                            <button class="esenler-carousel__control" type="button" data-esenler-carousel-prev aria-label="Önceki görsel">‹</button>
+                            <button class="esenler-carousel__control" type="button" data-esenler-carousel-next aria-label="Sonraki görsel">›</button>
+                        </div>
+                    </div>
+                    <div class="esenler-carousel__track" data-esenler-carousel-track tabindex="0" aria-label="Esenler uygulama görsel carousel'i">
+                        <figure class="esenler-carousel__slide">
+                            <img src="images/AABkmLf1wsCgal0EFdJl7SVCdi6T_DWZ.webp" alt="Çoklu mağaza vitrinlerinde tabela ve cam reklam uygulaması" width="1024" height="768" loading="lazy">
+                            <figcaption class="esenler-carousel__caption">Çoklu vitrin ve cam reklam uygulaması</figcaption>
+                        </figure>
+                        <figure class="esenler-carousel__slide">
+                            <img src="images/AABkmLcRBvHGY7MqDfw5HMizZG7kcX5S.webp" alt="Miss Poem mağaza vitrini için büyük tabela ve cam reklamı" width="819" height="768" loading="lazy">
+                            <figcaption class="esenler-carousel__caption">Mağaza cephesi ve vitrin uygulama örneği</figcaption>
+                        </figure>
+                        <figure class="esenler-carousel__slide">
+                            <img src="images/AABkmLdE2hda_mscNLycgdgpExis_K0k.webp" alt="Mağaza cephesine yerleştirilmiş kırmızı indirim branda baskısı" width="1024" height="768" loading="lazy">
+                            <figcaption class="esenler-carousel__caption">Dış mekan duyuru branda baskısı</figcaption>
+                        </figure>
+                        <figure class="esenler-carousel__slide">
+                            <img src="images/AABkmLe58BKFT5y2UHutPzrAOKLapyvs.webp" alt="Paket Chef catering için hazırlanan turuncu dış mekan reklam panosu" width="1081" height="768" loading="lazy">
+                            <figcaption class="esenler-carousel__caption">Dış mekan reklam panosu örneği</figcaption>
+                        </figure>
+                        <figure class="esenler-carousel__slide">
+                            <img src="images/AABkmLeJIA4Oo79V6VU4BciXo7mxf_Um.webp" alt="Mağaza içindeki Miss Poem indirim kampanyası için yerleştirilen baskılı stand" width="768" height="1024" loading="lazy">
+                            <figcaption class="esenler-carousel__caption">Mağaza içi kampanya standı baskı örneği</figcaption>
+                        </figure>
+                    </div>
+                    <div class="esenler-carousel__dots" data-esenler-carousel-dots aria-label="Carousel sayfa seçimi"></div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="neon">
+
+        <!-- ESENLER İHTİYAÇ HARİTASI -->
+        <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="esenler-yol-haritasi-h">
             <div class="wrap">
                 <div class="cat-header">
-                    <span class="cat-label lc">Vitrin ve Cam Reklamları</span>
-                    <h2 id="folyo-baslik">İlk İzlenimi Vitrininiz Başlatsın</h2>
-                    <p>Cam yüzeylerinizi markanızın renkleriyle buluşturuyor, ölçüden uygulamaya kadar düzenli ve temiz bir hizmet sunuyoruz.</p>
+                    <span class="cat-label lc">Esenler'e Özel İhtiyaç Haritası</span>
+                    <h2 id="esenler-yol-haritasi-h">İhtiyacınızdan Uygulamaya Esenler Reklam Yol Haritası</h2>
+                    <p>Mağaza, atölye, ofis ve toptan satış işletmelerinin yüzey ihtiyacına göre baskı, folyo, tabela veya matbaa ürününü seçiyoruz.</p>
                 </div>
-                <div class="svc-list">
-                    <div class="svc-row">
-                        <div class="svc-icon-wrap ic">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00f2fe" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18"/><circle cx="12" cy="12" r="3"/></svg>
-                        </div>
-                        <div class="svc-body">
-                            <h3>Vitrin İçin One Way Vision</h3>
-                            <p>Dışarıdan güçlü bir reklam yüzeyi, içeriden daha kontrollü bir görüş alanı sağlar. <strong>One way vision</strong> ve delikli folyo; mağaza, showroom ve araç camlarında etkili bir çözümdür.</p>
-                        </div>
-                        <div class="svc-tags"><span class="svc-tag tc">Vitrin</span><span class="svc-tag tc">Araç Camı</span></div>
-                    </div>
-                    <div class="svc-row">
-                        <div class="svc-icon-wrap ip">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M4 4h16"/><path d="M8 4v16M16 4v16"/><path d="M4 12h16" stroke-dasharray="3 3"/></svg>
-                        </div>
-                        <div class="svc-body">
-                            <h3>Ofisler İçin Kumlu Folyo</h3>
-                            <p>Toplantı odaları ve cam bölmelerde hem mahremiyet hem de kurumsal bir görünüm elde edin. <strong>Kumlu folyo</strong>, sade tasarımı ve kolay yenilenebilmesiyle öne çıkar.</p>
-                        </div>
-                        <div class="svc-tags"><span class="svc-tag tp">Ofis Bölmesi</span><span class="svc-tag tp">Mağaza Camı</span></div>
-                    </div>
-                    <div class="svc-row">
-                        <div class="svc-icon-wrap ic">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00f2fe" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18"/></svg>
-                        </div>
-                        <div class="svc-body">
-                            <h3>Markaya Özel Folyo Baskı</h3>
-                            <p>Logo, kampanya ve yönlendirme tasarımlarınızı farklı ölçülerde folyo baskıya dönüştürüyoruz. İç ve dış mekâna uygun malzeme seçimiyle yüzeyde net ve dikkat çekici sonuç alırsınız.</p>
-                        </div>
-                        <div class="svc-tags"><span class="svc-tag tc">UV Dayanımlı</span><span class="svc-tag tc">Özel Boyut</span></div>
-                    </div>
-                    <div class="svc-row">
-                        <div class="svc-icon-wrap ip">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E1306C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="M2 8h20"/><path d="M8 3v18"/></svg>
-                        </div>
-                        <div class="svc-body">
-                            <h3>Yerinde Cam Kaplama Uygulaması</h3>
-                            <p>Paylaşılan ölçü ve yüzey bilgisine göre uygun baskı malzemesini belirliyor, <strong>camlara folyo kaplama</strong> hizmetini Esenler ve yakın çevresine sunuyoruz. Montaj gerekiyorsa uygulama tarihini ayrıca planlıyoruz.</p>
-                        </div>
-                        <div class="svc-tags"><span class="svc-tag tp">Yerinde Uygulama</span><span class="svc-tag tp">Anahtar Teslim</span></div>
-                    </div>
+                <div class="esenler-route">
+                    <article class="esenler-route__item">
+                        <span class="esenler-route__label">Mağaza &amp; vitrini</span>
+                        <h3>Görünürlük ve kampanya</h3>
+                        <p>Vitrin camı, giriş kapısı ve mağaza içi yüzeylerde markayı dışarıdan okunur hale getiriyoruz.</p>
+                        <span class="esenler-route__product">Önerilen: One way vision, folyo baskı, afiş</span>
+                    </article>
+                    <article class="esenler-route__item">
+                        <span class="esenler-route__label">Atölye &amp; üretim</span>
+                        <h3>Cephe ve saha tanıtımı</h3>
+                        <p>Üretim alanı, depo ve atölye cephelerinde ölçüye göre branda, tabela ve yönlendirme baskısı hazırlıyoruz.</p>
+                        <span class="esenler-route__product">Önerilen: Branda, vinil, levha, tabela</span>
+                    </article>
+                    <article class="esenler-route__item">
+                        <span class="esenler-route__label">Ofis &amp; klinik</span>
+                        <h3>Mahremiyet ve kurumsal kimlik</h3>
+                        <p>Cam bölme, toplantı odası ve kliniklerde mahremiyet, logo kesimi ve yönlendirme için uygun yüzey seçiyoruz.</p>
+                        <span class="esenler-route__product">Önerilen: Kumlu folyo, logo kesim, uyarı levhası</span>
+                    </article>
+                    <article class="esenler-route__item">
+                        <span class="esenler-route__label">Toptan &amp; satış</span>
+                        <h3>Satış ekibine kurumsal araçlar</h3>
+                        <p>Ürün tanıtımı, fiyat bilgisi ve saha iletişimi için basılı kurumsal dokümanları tek düzen içinde hazırlıyoruz.</p>
+                        <span class="esenler-route__product">Önerilen: Broşür, kartvizit, etiket, magnet</span>
+                    </article>
                 </div>
+                <p class="esenler-note">Esenler'de yüzey fotoğrafı, yaklaşık ölçü ve kullanım amacı paylaşıldığında ürün seçimi ile tasarım, baskı ve montaj kapsamı birlikte netleştirilir.</p>
             </div>
         </section>
 
@@ -539,8 +603,8 @@
                 <div class="feature-split">
                     <div class="feature-text">
                         <span class="cat-label lp">Dijital Baskı &amp; Branda</span>
-                        <h2 id="dijital-baslik">Uzak Mesafeden Okunan, Yakından Etkileyen Baskılar</h2>
-                        <p>İşletmenizin cephesi ve etkinlik alanları için dayanıklı, canlı dijital baskı hizmeti sunuyoruz. Dosyanızı gönderin; malzeme, ölçü ve teslim sürecini birlikte netleştirelim.</p>
+                        <h2 id="dijital-baslik">Esenler Dijital Baskı Ürünleri</h2>
+                        <p>Mağaza, atölye, şantiye, etkinlik ve dış mekan projeleri için <strong>Esenler dijital baskı</strong> hizmetinde afiş, branda, vinil, folyo, roll-up, banner ve levha baskısını yüzey, ölçü ve kullanım süresine göre planlıyoruz.</p>
                         <ul class="feature-checklist">
                             <li>Branda ve bina cephe baskıları</li>
                             <li>Kampanya afişi ve poster baskısı</li>
@@ -563,13 +627,35 @@
 
         <hr class="neon">
 
+        <!-- ESENLER DİJİTAL BASKI ÜRÜNLERİ -->
+        <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="esenler-baski-h">
+            <div class="wrap">
+                <div class="cat-header">
+                    <span class="cat-label lc">Geniş Format ve Yüzey Baskıları</span>
+                    <h2 id="esenler-baski-h">Esenler'de Kullanım Alanına Göre Dijital Baskı</h2>
+                    <p>İç ve dış mekan yüzeyleri için baskı malzemesi, renk, ölçü, adet ve uygulama yöntemi birlikte belirlenir.</p>
+                </div>
+                <div class="esenler-grid">
+                    <article class="esenler-card"><h3>Esenler Branda Baskı</h3><p>Cephe, açılış, şantiye ve etkinlik için ölçüye göre branda baskı; kenar, ilik, gözenek ve montaj detayı yüzeyin yapısına göre planlanır.</p></article>
+                    <article class="esenler-card"><h3>Esenler Afiş ve Poster Baskı</h3><p>Kampanya, mağaza içi ve etkinlik duyuruları için afiş, poster ve geniş format baskı; kağıt veya dış mekan malzemesi kullanım yerine göre seçilir.</p></article>
+                    <article class="esenler-card"><h3>Esenler Folyo Baskı</h3><p>Vitrin, cam, kapı, duvar ve uygun yüzeylerde tam renk folyo baskı; one way vision, kumlu folyo ve örtücü folyo seçenekleriyle hazırlanır.</p></article>
+                    <article class="esenler-card"><h3>Roll-up, X-Banner ve Banner</h3><p>Fuar, açılış, mağaza içi ve organizasyonlar için taşınabilir sistem ölçüsüne uygun roll-up, X-banner ve banner baskısı hazırlanır.</p></article>
+                    <article class="esenler-card"><h3>Vinil ve Cephe Baskısı</h3><p>Dış mekan, bina, panel ve geçici reklam yüzeyleri için vinil baskı; hava şartları, kullanım süresi ve montaj yöntemiyle planlanır.</p></article>
+                    <article class="esenler-card"><h3>Levha ve Tabela Baskısı</h3><p>PVC, dekota, foreks ve alüminyum levha üzerine tabela, yönlendirme, totem ve bilgilendirme baskısı; yüzey ölçüsüne göre hazırlanır.</p></article>
+                </div>
+                <p class="esenler-note"><a href="/dijital-baski" style="color:#00f2fe;">Esenler dijital baskı hizmetleri</a> için malzeme, ölçü, adet, tasarım ve uygulama seçeneklerini ayrıntılı inceleyebilirsiniz.</p>
+            </div>
+        </section>
+
+        <hr class="neon">
+
         <!-- MATBAA & KURUMSAL -->
         <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="matbaa-baslik">
             <div class="wrap">
                 <div class="cat-header">
                     <span class="cat-label lc">Kurumsal Baskı Ürünleri</span>
-                    <h2 id="matbaa-baslik">Markanızın Her Temasında Aynı Kimlik</h2>
-                    <p>Basılı iletişim malzemelerinizi marka dilinize uygun, düzenli ve profesyonel şekilde hazırlıyoruz.</p>
+                    <h2 id="matbaa-baslik">Esenler Matbaa Ürünleri</h2>
+                    <p>Kurumsal iletişim, satış, dağıtım ve tanıtım ihtiyaçlarınız için kartvizit, broşür, katalog, etiket, sticker, magnet ve el ilanı baskılarını adet, kâğıt, kaplama ve kesim seçenekleriyle planlıyoruz.</p>
                 </div>
                 <div class="matbaa-grid">
                     <div class="matbaa-item">
@@ -590,7 +676,46 @@
                         <p>Dağıtımı kolay ve akılda kalıcı magnet baskılar; araç, iş yeri ve promosyon kullanımlarına göre hazırlanır. Renkli baskı ve farklı ebat seçenekleriyle markanızı günlük hayata taşır.</p>
                         <div class="m-tags"><span class="m-tag tc">Araç Magneti</span><span class="m-tag tc">Buzdolabı</span></div>
                     </div>
+                    <div class="matbaa-item">
+                        <span class="matbaa-num">04</span>
+                        <h3>Fiyat Listesi ve Katalog Baskı</h3>
+                        <p>Ürün ve fiyat bilgileriniz için okunaklı katalog, fiyat listesi ve kurumsal tanıtım dokümanları; sayfa düzeni, kâğıt ve ciltleme seçeneğine göre hazırlanır.</p>
+                        <div class="m-tags"><span class="m-tag tp">Katalog</span><span class="m-tag tp">Fiyat Listesi</span></div>
+                    </div>
+                    <div class="matbaa-item">
+                        <span class="matbaa-num">05</span>
+                        <h3>Etiket ve Sticker Baskı</h3>
+                        <p>Ürün, paketleme, barkod ve sevkiyat bilgileriniz için özel kesim etiket ve sticker baskısı; yüzey uyumu, yapışkan tipi ve okunabilirlik kontrol edilir.</p>
+                        <div class="m-tags"><span class="m-tag tc">Özel Kesim</span><span class="m-tag tc">Barkod</span></div>
+                    </div>
+                    <div class="matbaa-item">
+                        <span class="matbaa-num">06</span>
+                        <h3>El İlanı ve Davetiye Baskı</h3>
+                        <p>Kampanya, açılış, fuar ve özel etkinlikler için el ilanı, davetiye ve duyuru baskısı; ölçü, kâğıt gramajı ve adet bilgisine göre hazırlanır.</p>
+                        <div class="m-tags"><span class="m-tag tp">El İlanı</span><span class="m-tag tp">Davetiye</span></div>
+                    </div>
                 </div>
+                <p class="esenler-note"><a href="/matbaa" style="color:#00f2fe;">Esenler matbaa hizmetleri</a> için tasarım, kâğıt, kaplama, kesim ve adet seçeneklerini birlikte planlıyoruz.</p>
+            </div>
+        </section>
+
+        <hr class="neon">
+
+        <!-- ESENLER UYARI LEVHALARI -->
+        <section style="padding:clamp(40px,7vw,75px) 0;" aria-labelledby="uyari-baslik">
+            <div class="wrap">
+                <div class="cat-header">
+                    <span class="cat-label lp">İş Güvenliği ve Yönlendirme</span>
+                    <h2 id="uyari-baslik">Esenler Uyarı Levhası ve İş Güvenliği Levhaları</h2>
+                    <p>İşveren veya iş güvenliği sorumlusunun belirlediği metin, sembol ve ölçüye göre yangın, acil çıkış, uyarı ve yönlendirme levhalarını iç/dış mekan kullanımına uygun malzemeyle hazırlıyoruz.</p>
+                </div>
+                <div class="esenler-grid">
+                    <article class="esenler-card"><h3>Yangın ve Acil Çıkış Levhaları</h3><p>Yangın alarmı, söndürme ekipmanı, acil çıkış, kaçış yönü ve tahliye bilgileri için ölçüye göre levha baskısı hazırlanır.</p></article>
+                    <article class="esenler-card"><h3>İş Güvenliği Uyarı Levhaları</h3><p>Koruyucu donanım, ekipman, yetki ve tehlike uyarıları için okunaklı, dayanıklı iş güvenliği levhaları hazırlanır.</p></article>
+                    <article class="esenler-card"><h3>Yönlendirme ve Tahliye Levhaları</h3><p>Kat, kapı, depo, üretim alanı, güvenli bölge ve tahliye yönü için yönlendirme levhaları ve acil durum kroki baskıları.</p></article>
+                    <article class="esenler-card"><h3>Özel Ölçü Levha ve Montaj</h3><p>Standart ölçülerin yanı sıra yüzey ölçüsüne göre özel levha; gerekirse montaj ve yerinde uygulama planlanır.</p></article>
+                </div>
+                <p class="esenler-note">Levha metni, sembol ve ölçü; iş güvenliği sorumlusu veya ilgili uzman tarafından onaylanmalıdır. Ayrıntılar için <a href="/levha" style="color:#00f2fe;">levha hizmetleri</a> sayfasını inceleyebilirsiniz.</p>
             </div>
         </section>
 
@@ -780,7 +905,7 @@
     <div class="v-footer-flex">
 
         <div class="v-footer-col v-footer-col--wide">
-            <img src="/images/team-9.png" alt="Valexira Dijital Logo" class="v-footer-logo" loading="lazy" width="180">
+            <img src="images/team-9.png" alt="Valexira Dijital Logo" class="v-footer-logo" loading="lazy" decoding="async" width="180" height="69">
             <p class="v-footer-desc">
                 Profesyonel <strong>grafik tasarım</strong>, yüksek kaliteli <strong>dijital baskı</strong> ve kurumsal <strong>matbaa</strong> çözümleriyle markanızı geleceğe taşıyoruz.
             </p>
@@ -812,11 +937,11 @@
             <ul class="v-footer-list v-footer-list--sm">
                 <li><a class="v-footer-link" href="/aksaray-reklamci">Aksaray</a></li>
                 <li><a class="v-footer-link" href="/bagcilar-reklamci">Bağcılar</a></li>
-                <li><a class="v-footer-link" href="/zeytinburnu-reklamci">Zeytinburnu</a></li>
+                <li><a class="v-footer-link" href="/besiktas-reklamci">Beşiktaş</a></li>
                 <li><a class="v-footer-link" href="/bakirkoy-reklamci">Bakırköy</a></li>
                 <li><a class="v-footer-link" href="/esenler-reklamci">Esenler</a></li>
                 <li><a class="v-footer-link" href="/ikitelli-reklamci">İkitelli</a></li>
-                <li><a class="v-footer-link" href="/kadikoy-reklamci">Kadıköy</a></li>
+                <li><a class="v-footer-link" href="/mecidiyekoy-reklamci">Mecidiyeköy</a></li>
                 <li><a class="v-footer-link" href="/sirinevler-reklamci">Şirinevler</a></li>
             </ul>
         </nav>
@@ -848,6 +973,56 @@ document.addEventListener('click', function(e) {
         btn.setAttribute('aria-expanded','false');
     }
 });
+
+(function() {
+    var track = document.querySelector('[data-esenler-carousel-track]');
+    var slides = track ? Array.prototype.slice.call(track.querySelectorAll('.esenler-carousel__slide')) : [];
+    var dotsWrap = document.querySelector('[data-esenler-carousel-dots]');
+    var prev = document.querySelector('[data-esenler-carousel-prev]');
+    var next = document.querySelector('[data-esenler-carousel-next]');
+    if (!track || !slides.length || !dotsWrap) return;
+
+    slides.forEach(function(slide, index) {
+        var dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'esenler-carousel__dot';
+        dot.setAttribute('aria-label', (index + 1) + '. görsele git');
+        dot.addEventListener('click', function() {
+            slide.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        });
+        dotsWrap.appendChild(dot);
+    });
+
+    var dots = Array.prototype.slice.call(dotsWrap.querySelectorAll('.esenler-carousel__dot'));
+    function updateDots() {
+        var trackRect = track.getBoundingClientRect();
+        var trackCenter = trackRect.left + trackRect.width / 2;
+        var closest = 0;
+        var distance = Infinity;
+        slides.forEach(function(slide, index) {
+            var slideRect = slide.getBoundingClientRect();
+            var slideCenter = slideRect.left + slideRect.width / 2;
+            var nextDistance = Math.abs(trackCenter - slideCenter);
+            if (nextDistance < distance) {
+                distance = nextDistance;
+                closest = index;
+            }
+        });
+        dots.forEach(function(dot, index) {
+            dot.setAttribute('aria-current', index === closest ? 'true' : 'false');
+        });
+    }
+    function move(direction) {
+        var current = dots.findIndex(function(dot) { return dot.getAttribute('aria-current') === 'true'; });
+        var target = current < 0 ? 0 : (current + direction + slides.length) % slides.length;
+        slides[target].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    }
+    if (prev) prev.addEventListener('click', function() { move(-1); });
+    if (next) next.addEventListener('click', function() { move(1); });
+    track.addEventListener('scroll', updateDots, { passive: true });
+    window.addEventListener('resize', updateDots);
+    updateDots();
+})();
 </script>
 </body>
 </html>
