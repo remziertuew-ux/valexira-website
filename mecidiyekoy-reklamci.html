@@ -330,7 +330,17 @@
         .cta-wa:hover { transform:scale(1.04); }
 
         hr.neon { border:none;height:1px;background:linear-gradient(to right,transparent,rgba(0,242,254,0.25),transparent);margin:0; }
-        address { font-style:normal; }
+        address{font-style:normal;}
+        .related-services{margin:18px 0 24px;text-align:center}
+        .related-services__label{display:block;margin-bottom:9px;color:rgba(255,255,255,.58);font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+        .related-services__list{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}
+        .related-services__list li{min-width:0;max-width:100%}
+        .related-services__list a{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:36px;padding:8px 13px;border:1px solid rgba(0,242,254,.24);border-radius:999px;background:rgba(0,242,254,.055);color:rgba(255,255,255,.88);font-size:.76rem;font-weight:600;line-height:1.35;text-align:center;overflow-wrap:anywhere;text-decoration:none;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+        .related-services__list li:nth-child(even) a{border-color:rgba(225,48,108,.28);background:rgba(225,48,108,.055)}
+        .related-services__list a:hover{border-color:#00f2fe;background:rgba(0,242,254,.12);transform:translateY(-2px)}
+        .related-services__list li:nth-child(even) a:hover{border-color:#E1306C;background:rgba(225,48,108,.12)}
+        .related-services__list a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+        @media(max-width:600px){.related-services__list{gap:7px}.related-services__list a{min-height:34px;padding:7px 10px;font-size:.72rem}}
 
         @media (max-width:480px) { .hero-btns { flex-direction:column;align-items:center; } .btn-outline { width:100%;max-width:300px;text-align:center; } }
     </style>
@@ -499,7 +509,16 @@
                 <span class="cat-label lp">Mecidiyeköy · Uyarı levhaları · Dijital baskı · Matbaa</span>
                 <h1>Mecidiyeköy Reklamcı: Uyarı Levhaları, Dijital Baskı ve Matbaa Ürünleri</h1>
                 <p>Mecidiyeköy'deki ofis, mağaza, klinik ve atölyeler için <strong>uyarı levhaları</strong>, <strong>dijital baskı ürünleri</strong> ve <strong>matbaa ürünleri</strong> hazırlıyoruz. İş güvenliği, yönlendirme, vitrin tanıtımı ve kurumsal basılı ürünleri tek proje planında birleştiriyoruz.</p>
-                <p style="margin-top:16px;font-size:.9rem;">İlgili hizmetler: <a href="/is-guvenligi-uyari-levhalari">İş güvenliği levhaları</a>, <a href="/dijital-baski">Dijital baskı</a>, <a href="/matbaa">Matbaa ürünleri</a>, <a href="/levha">Levha</a> ve <a href="/tasarim">Tasarım</a>.</p>
+                <nav class="related-services" aria-label="İlgili hizmetler">
+                    <span class="related-services__label">İlgili hizmetler</span>
+                    <ul class="related-services__list">
+                        <li><a href="/is-guvenligi-uyari-levhalari">İş güvenliği levhaları</a></li>
+                        <li><a href="/dijital-baski">Dijital baskı</a></li>
+                        <li><a href="/matbaa">Matbaa ürünleri</a></li>
+                        <li><a href="/levha">Levha</a></li>
+                        <li><a href="/tasarim">Tasarım</a></li>
+                    </ul>
+                </nav>
                 <div class="kd-btns">
                     <a class="btn-outline btn-cyan" href="https://wa.me/905427412994?text=Merhaba%2C%20Mecidiyek%C3%B6y%20i%C3%A7in%20uyar%C4%B1%20levhas%C4%B1%2C%20dijital%20bask%C4%B1%20ve%20matbaa%20%C3%BCr%C3%BCnleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp'tan Teklif Al</a>
                     <a class="btn-outline btn-pink" href="#hizmetler">Hizmetleri Gör</a>

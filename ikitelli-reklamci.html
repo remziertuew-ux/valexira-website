@@ -117,6 +117,16 @@
         .hero-area{text-align:center;padding:clamp(40px,8vw,80px) 20px clamp(30px,5vw,55px);}
         .hero-area h1{font-size:clamp(2rem,7vw,3.8rem);font-weight:900;line-height:1.15;margin:0 0 16px;background:linear-gradient(90deg,#fcc40e 10%,#00e5ff 45%,#E1306C 70%,#ff9c07 95%);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:shine 5s linear infinite;}
         .hero-area p{font-size:clamp(0.95rem,2.5vw,1.15rem);color:rgba(255,255,255,0.75);max-width:680px;margin:0 auto 28px;line-height:1.7;}
+        .related-services{margin:18px 0 24px;text-align:center}
+        .related-services__label{display:block;margin-bottom:9px;color:rgba(255,255,255,.58);font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+        .related-services__list{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}
+        .related-services__list li{min-width:0;max-width:100%}
+        .related-services__list a{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-height:36px;padding:8px 13px;border:1px solid rgba(0,242,254,.24);border-radius:999px;background:rgba(0,242,254,.055);color:rgba(255,255,255,.88);font-size:.76rem;font-weight:600;line-height:1.35;text-align:center;overflow-wrap:anywhere;text-decoration:none;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+        .related-services__list li:nth-child(even) a{border-color:rgba(225,48,108,.28);background:rgba(225,48,108,.055)}
+        .related-services__list a:hover{border-color:#00f2fe;background:rgba(0,242,254,.12);transform:translateY(-2px)}
+        .related-services__list li:nth-child(even) a:hover{border-color:#E1306C;background:rgba(225,48,108,.12)}
+        .related-services__list a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+        @media(max-width:600px){.related-services__list{gap:7px}.related-services__list a{min-height:34px;padding:7px 10px;font-size:.72rem}}
         .hero-btns{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;}
         .btn-outline{padding:13px 32px;border-radius:50px;font-weight:700;font-size:0.95rem;text-decoration:none;color:#fff;transition:.3s;font-family:'Poppins',sans-serif;}
         .btn-cyan{border:2px solid #00f2fe;} .btn-cyan:hover{background:#00f2fe;color:#0a0020;}
@@ -413,7 +423,16 @@
                 <p>İkitelli’de üretim hattı, depo kapısı, showroom vitrini ve satış ofisi birbirinden farklı yüzey gerektirir. Masko, İstoç, OSB, Başakşehir ve Halkalı hattındaki işletmeler için <strong>cephe baskısı</strong>, <strong>cam folyosu</strong>, <strong>tabela</strong>, ürün etiketi, katalog ve iş güvenliği levhalarını tek iş planında birleştiriyoruz. Ölçü, erişim ve tekrar sipariş ihtiyacı netleşmeden baskı üretimine geçmiyoruz.</p>
                 <div class="ik-btns"><a class="btn-outline btn-cyan" href="https://wa.me/905427412994?text=Merhaba%2C%20%C4%B0kitelli%20i%C3%A7in%20bask%C4%B1%20ve%20reklam%20hizmetleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer">WhatsApp'tan Teklif Al</a><a class="btn-outline btn-pink" href="#sss">Sık Sorulanlar</a></div>
             </div>
-            <p style="margin-top:16px;font-size:.9rem;">İkitelli iş planı: <a href="/folyo-baski">Cam folyosu</a>, <a href="/branda-baski">Cephe brandası</a>, <a href="/afis-baski">Ürün afişi</a>, <a href="/matbaa">Kurumsal baskı</a> ve <a href="/levha">İş güvenliği levhası</a>.</p>
+            <nav class="related-services" aria-label="İlgili hizmetler">
+                <span class="related-services__label">İlgili hizmetler</span>
+                <ul class="related-services__list">
+                    <li><a href="/folyo-baski">Cam folyosu</a></li>
+                    <li><a href="/branda-baski">Cephe brandası</a></li>
+                    <li><a href="/afis-baski">Ürün afişi</a></li>
+                    <li><a href="/matbaa">Kurumsal baskı</a></li>
+                    <li><a href="/levha">İş güvenliği levhası</a></li>
+                </ul>
+            </nav>
             <nav class="ik-strip" aria-label="İkitelli hizmet grupları"><a href="#cam"><b>01</b>Showroom yüzeyi</a><a href="#cephe"><b>02</b>Fabrika &amp; depo</a><a href="#katalog"><b>03</b>Ürün &amp; sevkiyat</a><a href="#guvenlik"><b>04</b>İş güvenliği</a></nav>
         </section>
 
