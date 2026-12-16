@@ -882,14 +882,14 @@ function closeLightbox() {
         hiddenQuery.value = word.slice(0, charIndex);
 
         if (deleting) {
-            charIndex--;
-            if (charIndex < 0) {
+            if (charIndex <= 1) {
                 deleting = false;
                 wordIndex = (wordIndex + 1) % words.length;
-                charIndex = 0;
+                charIndex = 1;
                 timer = window.setTimeout(tick, 280);
                 return;
             }
+            charIndex--;
             timer = window.setTimeout(tick, 38);
             return;
         }
