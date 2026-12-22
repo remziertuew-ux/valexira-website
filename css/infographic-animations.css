@@ -8,9 +8,9 @@
 
 #vx-info .vx-process-card {
   position: relative;
-  border-color: rgba(181, 140, 255, .24);
+  border-color: #493867;
   border-top-color: var(--process-accent);
-  background: linear-gradient(155deg, rgba(48, 35, 68, .98), rgba(27, 20, 43, .98));
+  background: #24183f;
   box-shadow: 0 14px 36px rgba(0, 0, 0, .16);
   transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
 }
@@ -26,21 +26,11 @@
   min-height: 166px;
   padding: 8px 18px;
   border-bottom-color: rgba(197, 173, 255, .1);
-  background-color: #1d162d;
+  background-color: #2b2044;
   background-image:
-    linear-gradient(rgba(197, 173, 255, .055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(197, 173, 255, .055) 1px, transparent 1px),
-    radial-gradient(ellipse at 50% 100%, rgba(181, 140, 255, .12), transparent 68%);
-  background-size: 20px 20px, 20px 20px, auto;
-}
-
-#vx-info .vx-process-diagram::after {
-  position: absolute;
-  inset: auto 0 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--process-accent), transparent);
-  content: "";
-  opacity: .7;
+    linear-gradient(rgba(197, 173, 255, .12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(197, 173, 255, .12) 1px, transparent 1px);
+  background-size: 24px 24px;
 }
 
 #vx-info .vx-process-diagram svg {
