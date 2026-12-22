@@ -229,6 +229,7 @@
 
     <!-- Harici CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/infographic-animations.css">
 
 
     <script type="application/ld+json">
@@ -505,7 +506,7 @@
 
 <section id="vx-info" aria-labelledby="vx-title">
  <header class="vx-head">
-  <div><span class="vx-kicker">VALEXİRA DİJİTAL BASKI SÜRECİ</span><h2 id="vx-title">Reklam &amp; Matbaa Süreci</h2></div>
+  <div><span class="vx-kicker">VALEXİRA DİJİTAL ÜRETİM AKIŞI</span><h2 id="vx-title">Tasarımdan Teslimata</h2></div>
   <div class="vx-badge">Baskı Yöntemi: <b>Eko-Solvent</b></div>
  </header>
 
@@ -514,26 +515,28 @@
    <h3>Grafik &amp; Malzeme Seçimi</h3>
    <p>Tasarımı ve ölçüleri netleştirir, uygulama alanına uygun folyo, branda veya kâğıdı seçeriz.</p>
    <div class="vx-process-diagram">
-    <svg viewBox="0 0 360 150" role="img" aria-label="Renkli tasarım dosyası ve baskı malzemesi illüstrasyonu">
+    <svg viewBox="0 0 360 150" role="img" aria-label="Kod editörü görünümünde tasarım ve renk ön izlemesi">
      <defs>
-      <linearGradient id="vx-design-paper" x1="120" y1="22" x2="240" y2="130" gradientUnits="userSpaceOnUse"><stop stop-color="#563c86"/><stop offset="1" stop-color="#2a2044"/></linearGradient>
-      <linearGradient id="vx-design-art" x1="140" y1="40" x2="226" y2="112" gradientUnits="userSpaceOnUse"><stop stop-color="#79d9f5"/><stop offset=".52" stop-color="#b58cff"/><stop offset="1" stop-color="#e1306c"/></linearGradient>
+      <linearGradient id="vx-design-screen" x1="112" y1="28" x2="253" y2="125" gradientUnits="userSpaceOnUse"><stop stop-color="#312449"/><stop offset="1" stop-color="#1b142b"/></linearGradient>
+      <linearGradient id="vx-design-art" x1="224" y1="53" x2="292" y2="115" gradientUnits="userSpaceOnUse"><stop stop-color="#79d9f5"/><stop offset=".55" stop-color="#b58cff"/><stop offset="1" stop-color="#e1306c"/></linearGradient>
      </defs>
-     <ellipse cx="181" cy="78" rx="101" ry="55" fill="none" stroke="#7559a5" stroke-width="1.5" opacity=".8"/>
-     <ellipse cx="181" cy="78" rx="118" ry="66" fill="none" stroke="#544071" opacity=".7"/>
-     <g transform="rotate(-7 182 75)">
-      <rect x="115" y="18" width="132" height="116" rx="12" fill="url(#vx-design-paper)" stroke="#a788f3" stroke-width="1.5"/>
-      <rect x="126" y="29" width="110" height="94" rx="7" fill="#211833"/>
-      <path d="M132 100 158 66l20 19 18-27 34 42H132z" fill="url(#vx-design-art)"/>
-      <circle cx="207" cy="47" r="9" fill="#e1306c"/>
-      <path d="M137 38h32" stroke="#c5adff" stroke-width="3" stroke-linecap="round"/>
+     <g class="vx-anim-float">
+      <rect x="61" y="34" width="238" height="91" rx="10" fill="url(#vx-design-screen)" stroke="#705a91" stroke-width="1.5"/>
+      <path d="M61 55h238" stroke="#493867"/>
+      <path d="M71 34h218a10 10 0 0 1 10 10v11H61V44a10 10 0 0 1 10-10z" fill="#302344"/>
+      <circle cx="76" cy="45" r="3" fill="#e1306c"/><circle cx="87" cy="45" r="3" fill="#ffd36d"/><circle cx="98" cy="45" r="3" fill="#79d9f5"/>
+      <path d="M77 70h10m-10 12h18m-18 12h12m-12 12h19" stroke="#b58cff" stroke-width="3" stroke-linecap="round"/>
+      <path d="M98 70h33m-15 12h29m-36 12h24m-17 12h35" stroke="#79d9f5" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <path d="M162 70h35m-35 12h26m-26 12h34m-34 12h21" stroke="#e1306c" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+      <path d="M217 65h68v49h-68z" fill="#241a37" stroke="#594572"/>
+      <path d="m222 103 16-18 12 11 13-21 17 28z" fill="url(#vx-design-art)"/>
+      <circle cx="271" cy="75" r="4" fill="#ffd36d"/>
+      <path class="vx-anim-caret" d="M146 101v8" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
      </g>
-     <rect x="58" y="52" width="37" height="37" rx="10" fill="#33234f" stroke="#b58cff"/>
-     <circle cx="70" cy="64" r="5" fill="#79d9f5"/><circle cx="83" cy="64" r="5" fill="#b58cff"/>
-     <circle cx="70" cy="77" r="5" fill="#e1306c"/><circle cx="83" cy="77" r="5" fill="#ffd36d"/>
-     <rect x="265" y="64" width="35" height="27" rx="8" fill="#33234f" stroke="#79d9f5"/>
-     <path d="M274 77h17M282.5 68.5v17" stroke="#79d9f5" stroke-width="2" stroke-linecap="round"/>
-     <path d="m105 42 3 6 6 3-6 3-3 6-3-6-6-3 6-3 3-6zM260 34l2 4 4 2-4 2-2 4-2-4-4-2 4-2 2-4z" fill="#c5adff"/>
+     <circle class="vx-anim-orbit" cx="321" cy="58" r="12" fill="#211833" stroke="#79d9f5"/>
+     <path d="m316 58 4 4 7-8" fill="none" stroke="#79d9f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+     <circle cx="43" cy="104" r="4" fill="#e1306c"/>
+     <path d="M48 104h17" stroke="#705a91" stroke-dasharray="3 4"/>
     </svg>
    </div>
   </li>
@@ -542,21 +545,31 @@
    <h3>Baskı &amp; Kesim</h3>
    <p>Onaylanan tasarımı eko-solvent yöntemiyle basar, ölçüsüne göre kesim ve son işlemleri tamamlarız.</p>
    <div class="vx-process-diagram">
-    <svg viewBox="0 0 360 150" role="img" aria-label="Dijital baskı makinesi ve renkli baskı tabakası illüstrasyonu">
+    <svg viewBox="0 0 360 150" role="img" aria-label="Üretim komutları ve ilerleme göstergesi bulunan dijital baskı makinesi">
      <defs>
-      <linearGradient id="vx-print-paper" x1="145" y1="20" x2="226" y2="94" gradientUnits="userSpaceOnUse"><stop stop-color="#79d9f5"/><stop offset=".52" stop-color="#b58cff"/><stop offset="1" stop-color="#e1306c"/></linearGradient>
-      <linearGradient id="vx-print-body" x1="83" y1="71" x2="277" y2="132" gradientUnits="userSpaceOnUse"><stop stop-color="#493365"/><stop offset="1" stop-color="#29203c"/></linearGradient>
+      <linearGradient id="vx-print-paper" x1="145" y1="23" x2="223" y2="74" gradientUnits="userSpaceOnUse"><stop stop-color="#79d9f5"/><stop offset=".52" stop-color="#b58cff"/><stop offset="1" stop-color="#e1306c"/></linearGradient>
+      <linearGradient id="vx-print-body" x1="82" y1="74" x2="279" y2="134" gradientUnits="userSpaceOnUse"><stop stop-color="#493365"/><stop offset="1" stop-color="#29203c"/></linearGradient>
      </defs>
-     <path d="M117 25h126v75H117z" fill="#f3edff" stroke="#b58cff" stroke-width="2"/>
-     <path d="M129 37h102v53H129z" fill="url(#vx-print-paper)"/>
-     <path d="m133 82 25-27 18 17 20-25 31 35H133z" fill="#34234f" opacity=".82"/>
-     <rect x="80" y="69" width="200" height="65" rx="15" fill="url(#vx-print-body)" stroke="#a788f3" stroke-width="2"/>
-     <path d="M105 69v-8c0-15 12-27 27-27h96c15 0 27 12 27 27v8" fill="none" stroke="#79d9f5" stroke-width="4" stroke-linecap="round"/>
+     <rect x="95" y="18" width="170" height="52" rx="9" fill="#1c152d" stroke="#69558a" stroke-width="1.5"/>
+     <path d="M95 35h170" stroke="#493867"/>
+     <circle cx="108" cy="27" r="2.5" fill="#e1306c"/><circle cx="117" cy="27" r="2.5" fill="#ffd36d"/><circle cx="126" cy="27" r="2.5" fill="#79d9f5"/>
+     <text x="140" y="30" fill="#b9aacd" font-size="8" font-family="monospace">RENDER JOB / 04</text>
+     <path d="M111 47h8m7 0h62m-77 11h20m7 0h50" stroke="#b58cff" stroke-width="2" stroke-linecap="round" opacity=".85"/>
+     <circle cx="237" cy="49" r="4" fill="#79d9f5"/>
+     <g class="vx-anim-float">
+      <path d="M131 73h98v39h-98z" fill="#f3edff" stroke="#b58cff" stroke-width="1.5"/>
+      <path d="M141 81h78v23h-78z" fill="url(#vx-print-paper)"/>
+      <path d="m144 100 17-13 12 9 13-12 19 20h-61z" fill="#34234f" opacity=".82"/>
+     </g>
+     <rect x="82" y="69" width="196" height="65" rx="15" fill="url(#vx-print-body)" stroke="#a788f3" stroke-width="2"/>
+     <path d="M107 69v-7c0-15 12-27 27-27h92c15 0 27 12 27 27v7" fill="none" stroke="#79d9f5" stroke-width="4" stroke-linecap="round"/>
      <rect x="105" y="91" width="150" height="26" rx="8" fill="#1e1730" stroke="#69558a"/>
-     <path d="M119 104h63" stroke="#b58cff" stroke-width="3" stroke-linecap="round"/>
-     <circle cx="232" cy="104" r="6" fill="#79d9f5"/>
-     <circle cx="91" cy="119" r="4" fill="#e1306c"/><circle cx="269" cy="119" r="4" fill="#e1306c"/>
-     <path d="m62 51 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7zM299 43l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5 2.5-5.5z" fill="#c5adff"/>
+     <path d="M119 104h52" stroke="#b58cff" stroke-width="3" stroke-linecap="round"/>
+     <circle cx="238" cy="104" r="5" fill="#79d9f5"/>
+     <rect x="119" y="121" width="122" height="3" rx="1.5" fill="#1e1730"/>
+     <rect class="vx-anim-progress" x="119" y="121" width="122" height="3" rx="1.5" fill="#79d9f5"/>
+     <circle cx="93" cy="119" r="4" fill="#e1306c"/><circle cx="267" cy="119" r="4" fill="#e1306c"/>
+     <path d="m65 79 4 4-4 4-4-4zM296 84l4 4-4 4-4-4z" fill="#b58cff"/>
     </svg>
    </div>
   </li>
@@ -565,26 +578,32 @@
    <h3>Montaj &amp; Teslimat</h3>
    <p>Uygulama gereken işleri yerinde monte eder, baskınızı tamamlanmış şekilde teslim ederiz.</p>
    <div class="vx-process-diagram">
-    <svg viewBox="0 0 360 150" role="img" aria-label="Yerinde tabela montajı ve teslimat kutusu illüstrasyonu">
+    <svg viewBox="0 0 360 150" role="img" aria-label="Başarılı teslimat onayı ve konum işareti içeren üretim panosu">
      <defs>
-      <linearGradient id="vx-delivery-panel" x1="69" y1="36" x2="232" y2="117" gradientUnits="userSpaceOnUse"><stop stop-color="#543879"/><stop offset="1" stop-color="#302243"/></linearGradient>
-      <linearGradient id="vx-delivery-box" x1="230" y1="77" x2="302" y2="133" gradientUnits="userSpaceOnUse"><stop stop-color="#b58cff"/><stop offset="1" stop-color="#7656b6"/></linearGradient>
+      <linearGradient id="vx-delivery-panel" x1="62" y1="27" x2="246" y2="122" gradientUnits="userSpaceOnUse"><stop stop-color="#302344"/><stop offset="1" stop-color="#1b142b"/></linearGradient>
+      <linearGradient id="vx-delivery-box" x1="230" y1="78" x2="302" y2="135" gradientUnits="userSpaceOnUse"><stop stop-color="#b58cff"/><stop offset="1" stop-color="#7656b6"/></linearGradient>
      </defs>
-     <path d="M42 117h277" stroke="#78659b" stroke-width="2" stroke-linecap="round"/>
-     <rect x="62" y="34" width="174" height="82" rx="9" fill="url(#vx-delivery-panel)" stroke="#a788f3" stroke-width="2"/>
-     <rect x="74" y="46" width="150" height="58" rx="5" fill="#211833" stroke="#69558a"/>
-     <path d="M82 61h134" stroke="#79d9f5" stroke-width="4" stroke-linecap="round"/>
-     <path d="M82 74h91" stroke="#c5adff" stroke-width="3" stroke-linecap="round"/>
-     <path d="M82 86h112" stroke="#e1306c" stroke-width="3" stroke-linecap="round"/>
-     <path d="M60 34h178l-14-17H74z" fill="#493365" stroke="#b58cff" stroke-width="2"/>
-     <path d="M94 18v16M130 18v16M166 18v16M202 18v16" stroke="#79d9f5" stroke-width="3" opacity=".9"/>
-     <path d="m235 82 34-18 34 18-34 18z" fill="#d0bcff" stroke="#b58cff" stroke-width="2"/>
-     <path d="M235 82v37l34 19V100z" fill="url(#vx-delivery-box)" stroke="#b58cff" stroke-width="2"/>
-     <path d="M303 82v37l-34 19V100z" fill="#7656b6" stroke="#b58cff" stroke-width="2"/>
-     <path d="M269 100v38M253 73l34 18" stroke="#e4d7ff" stroke-width="2"/>
-     <circle cx="279" cy="47" r="15" fill="#33234f" stroke="#e1306c" stroke-width="2"/>
-     <path d="M279 38c-5 0-8 4-8 8 0 6 8 13 8 13s8-7 8-13c0-4-3-8-8-8z" fill="none" stroke="#ffc2d5" stroke-width="1.7"/>
-     <circle cx="279" cy="46" r="2.5" fill="#ffc2d5"/>
+     <g class="vx-anim-float">
+      <rect x="48" y="27" width="202" height="98" rx="10" fill="url(#vx-delivery-panel)" stroke="#705a91" stroke-width="1.5"/>
+      <path d="M48 48h202" stroke="#493867"/>
+      <circle cx="62" cy="38" r="3" fill="#e1306c"/><circle cx="73" cy="38" r="3" fill="#ffd36d"/><circle cx="84" cy="38" r="3" fill="#79d9f5"/>
+      <text x="101" y="41" fill="#b9aacd" font-size="8" font-family="monospace">DELIVERY / STATUS</text>
+      <path d="M65 64h12m-12 15h12m-12 15h12" stroke="#b58cff" stroke-width="2" stroke-linecap="round"/>
+      <path d="M85 64h52m-52 15h76m-76 15h61" stroke="#79d9f5" stroke-width="2.5" stroke-linecap="round" opacity=".8"/>
+      <rect x="182" y="59" width="53" height="23" rx="11.5" fill="#17383b" stroke="#4bc8a7"/>
+      <circle cx="194" cy="70.5" r="3" fill="#4bc8a7"/>
+      <text x="202" y="73" fill="#9ce7d4" font-size="8" font-weight="700" font-family="monospace">READY</text>
+      <path d="M65 111h145" stroke="#493867"/>
+     </g>
+     <path class="vx-anim-route" d="M215 106c19 0 18-18 34-18s14 20 30 20" fill="none" stroke="#e1306c" stroke-width="1.5" stroke-dasharray="4 5"/>
+     <g class="vx-anim-float">
+      <path d="m239 91 29-15 29 15-29 16z" fill="#d0bcff" stroke="#b58cff" stroke-width="1.5"/>
+      <path d="M239 91v30l29 17v-31z" fill="url(#vx-delivery-box)" stroke="#b58cff" stroke-width="1.5"/>
+      <path d="M297 91v30l-29 17v-31z" fill="#7656b6" stroke="#b58cff" stroke-width="1.5"/>
+      <path d="M268 107v31M254 83l29 17" stroke="#e4d7ff" stroke-width="1.5"/>
+     </g>
+     <circle class="vx-anim-pulse" cx="286" cy="52" r="15" fill="#33234f" stroke="#e1306c" stroke-width="1.5"/>
+     <path d="m279 52 5 5 9-11" fill="none" stroke="#ffc2d5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
    </div>
   </li>

@@ -1,0 +1,138 @@
+#vx-info {
+  scroll-margin-top: clamp(128px, 16vh, 160px);
+}
+
+#vx-info .vx-process-grid {
+  gap: clamp(14px, 1.8vw, 22px);
+}
+
+#vx-info .vx-process-card {
+  position: relative;
+  border-color: rgba(181, 140, 255, .24);
+  border-top-color: var(--process-accent);
+  background: linear-gradient(155deg, rgba(48, 35, 68, .98), rgba(27, 20, 43, .98));
+  box-shadow: 0 14px 36px rgba(0, 0, 0, .16);
+  transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
+}
+
+#vx-info .vx-process-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--process-accent);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, .26), 0 0 20px rgba(181, 140, 255, .12);
+}
+
+#vx-info .vx-process-diagram {
+  position: relative;
+  min-height: 166px;
+  padding: 8px 18px;
+  border-bottom-color: rgba(197, 173, 255, .1);
+  background-color: #1d162d;
+  background-image:
+    linear-gradient(rgba(197, 173, 255, .055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(197, 173, 255, .055) 1px, transparent 1px),
+    radial-gradient(ellipse at 50% 100%, rgba(181, 140, 255, .12), transparent 68%);
+  background-size: 20px 20px, 20px 20px, auto;
+}
+
+#vx-info .vx-process-diagram::after {
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--process-accent), transparent);
+  content: "";
+  opacity: .7;
+}
+
+#vx-info .vx-process-diagram svg {
+  position: relative;
+  z-index: 1;
+  height: 166px;
+  max-width: 390px;
+}
+
+#vx-info .vx-process-card h3 {
+  padding: 17px 19px 0;
+  letter-spacing: -.02em;
+}
+
+#vx-info .vx-process-card p {
+  padding: 7px 19px 19px;
+  color: #c9bed9;
+}
+
+#vx-info .vx-anim-float {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: vx-infographic-float 4s ease-in-out infinite;
+}
+
+#vx-info .vx-process-card--print .vx-anim-float {
+  animation-delay: -.8s;
+}
+
+#vx-info .vx-process-card--delivery .vx-anim-float {
+  animation-delay: -1.5s;
+}
+
+#vx-info .vx-anim-caret {
+  animation: vx-infographic-blink 1s steps(2, start) infinite;
+}
+
+#vx-info .vx-anim-orbit {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: vx-infographic-pulse 2.8s ease-in-out infinite;
+}
+
+#vx-info .vx-anim-progress {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: vx-infographic-progress 3s ease-in-out infinite;
+}
+
+#vx-info .vx-anim-route {
+  animation: vx-infographic-route 3s linear infinite;
+}
+
+#vx-info .vx-anim-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: vx-infographic-pulse 2.2s ease-in-out infinite;
+}
+
+@keyframes vx-infographic-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes vx-infographic-blink {
+  0%, 48% { opacity: 1; }
+  49%, 100% { opacity: 0; }
+}
+
+@keyframes vx-infographic-pulse {
+  0%, 100% { opacity: .78; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+
+@keyframes vx-infographic-progress {
+  0% { transform: scaleX(.18); opacity: .55; }
+  65%, 100% { transform: scaleX(1); opacity: 1; }
+}
+
+@keyframes vx-infographic-route {
+  to { stroke-dashoffset: -27; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #vx-info .vx-process-card,
+  #vx-info .vx-anim-float,
+  #vx-info .vx-anim-caret,
+  #vx-info .vx-anim-orbit,
+  #vx-info .vx-anim-progress,
+  #vx-info .vx-anim-route,
+  #vx-info .vx-anim-pulse {
+    animation: none;
+    transition: none;
+  }
+}
