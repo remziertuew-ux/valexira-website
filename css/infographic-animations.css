@@ -74,12 +74,6 @@
   animation: vx-infographic-pulse 2.8s ease-in-out infinite;
 }
 
-#vx-info .vx-anim-progress {
-  transform-box: fill-box;
-  transform-origin: left center;
-  animation: vx-infographic-progress 3s ease-in-out infinite;
-}
-
 #vx-info .vx-anim-route {
   animation: vx-infographic-route 3s linear infinite;
 }
@@ -88,6 +82,15 @@
   transform-box: fill-box;
   transform-origin: center;
   animation: vx-infographic-pulse 2.2s ease-in-out infinite;
+}
+
+#vx-info .vx-anim-printhead {
+  transform-box: fill-box;
+  animation: vx-infographic-printhead 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes vx-infographic-printhead {
+  to { transform: translateX(66px); }
 }
 
 @keyframes vx-infographic-float {
@@ -105,11 +108,6 @@
   50% { opacity: 1; transform: scale(1.08); }
 }
 
-@keyframes vx-infographic-progress {
-  0% { transform: scaleX(.18); opacity: .55; }
-  65%, 100% { transform: scaleX(1); opacity: 1; }
-}
-
 @keyframes vx-infographic-route {
   to { stroke-dashoffset: -27; }
 }
@@ -119,9 +117,9 @@
   #vx-info .vx-anim-float,
   #vx-info .vx-anim-caret,
   #vx-info .vx-anim-orbit,
-  #vx-info .vx-anim-progress,
   #vx-info .vx-anim-route,
-  #vx-info .vx-anim-pulse {
+  #vx-info .vx-anim-pulse,
+  #vx-info .vx-anim-printhead {
     animation: none;
     transition: none;
   }
