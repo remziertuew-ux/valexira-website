@@ -86,7 +86,7 @@
 
 #vx-info .vx-anim-printhead {
   transform-box: fill-box;
-  animation: vx-infographic-printhead 1.5s ease-in-out infinite alternate;
+  animation: vx-infographic-printhead 1.8s ease-in-out infinite alternate;
 }
 
 @keyframes vx-infographic-printhead {
